@@ -1,0 +1,117 @@
+{
+  "schema_version": 2,
+  "digest_date": "2026-11-29",
+  "generated_at": "2026-11-29T12:03:25.112969+09:00",
+  "generator": {
+    "application": "security-digest",
+    "model": "gemini-2.5-flash",
+    "article_prompt_version": "article-analysis-v8",
+    "brief_prompt_version": "today-brief-extractive-v2"
+  },
+  "run": {
+    "status": "success",
+    "overwrite_policy": "replace",
+    "total_items": 1,
+    "ai_attempted_count": 1,
+    "ai_success_count": 1,
+    "ai_fallback_count": 0,
+    "ai_failed_count": 0,
+    "ai_not_attempted_count": 0,
+    "policy_excluded_count": 0,
+    "ai_eligible_count": 1
+  },
+  "counts": {
+    "importance": {
+      "高": 0,
+      "中": 1,
+      "低": 0,
+      "未判定": 0
+    },
+    "urgency": {
+      "本日確認": 0,
+      "今週確認": 1,
+      "参考": 0,
+      "未判定": 0
+    },
+    "category": {
+      "脆弱性・パッチ": 0,
+      "攻撃・脅威動向": 0,
+      "インシデント": 1,
+      "規制・ガバナンス": 0,
+      "クラウド・サプライチェーン": 0,
+      "AI・新技術リスク": 0,
+      "その他": 0,
+      "未判定": 0
+    }
+  },
+  "brief": {
+    "status": "success",
+    "model": "deterministic-extractive",
+    "prompt_version": "today-brief-extractive-v2",
+    "overview": "Brief対象1件｜重要度「高」0件｜本日確認0件｜今週確認1件\nBrief対象の記事では、緊急の確認対象はありません。今週確認の対象が1件あり、計画的な確認が必要です。",
+    "important_highlights": [],
+    "discussion_points": [
+      "クロスプラットフォームのパスワードマネージャー「pCloud Pass」がサイバー攻撃を受け、一部ユーザーのメールアドレスが流出し、アカウントへの不正ログイン試行が確認されました。pCloudチームは攻撃を迅速に封じ込めたと発表しています。\n金融機関がpCloud Passを従業員向けに利用している場合、または顧客が個人で利用している場合に、情報流出や不正ログインのリスクに関係します。直接的な影響は限定的です。"
+    ],
+    "check_items": [
+      "pCloud Passの利用有無を棚卸しし、利用している場合はベンダーからの追加情報を確認する",
+      "pCloud Passを利用しているユーザーに対し、パスワード変更と多要素認証の有効化を推奨する"
+    ],
+    "error_type": null
+  },
+  "items": [
+    {
+      "id": "sha256:98be6a877e81694765a1c6c3c55fc93493eb2c1034fc174acba8ee529aa9ec94",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "canonical_url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "published_at": "2026-11-28T17:08:11+09:00",
+      "fetched_at": "2026-11-29T12:03:07.726916+09:00",
+      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "raw_title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "raw_excerpt": null,
+      "content_hash": "sha256:60ead705b88d3c512e093b845d461526795e1c5a33a718a5fd939fbf4d33df99",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-11-29T12:03:10.112635+09:00",
+        "category": "インシデント",
+        "category_version": "v1",
+        "category_reason": "pCloud Passがサイバー攻撃を受け、ユーザー情報が流出したインシデントが主題であるため。",
+        "tags": [
+          "インシデント",
+          "情報漏えい",
+          "認証"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "クロスプラットフォームのパスワードマネージャー「pCloud Pass」がサイバー攻撃を受け、一部ユーザーのメールアドレスが流出し、アカウントへの不正ログイン試行が確認されました。pCloudチームは攻撃を迅速に封じ込めたと発表しています。",
+        "financial_impact": "金融機関がpCloud Passを従業員向けに利用している場合、または顧客が個人で利用している場合に、情報流出や不正ログインのリスクに関係します。直接的な影響は限定的です。",
+        "recommended_actions": [
+          "pCloud Passの利用有無を棚卸しし、利用している場合はベンダーからの追加情報を確認する",
+          "pCloud Passを利用しているユーザーに対し、パスワード変更と多要素認証の有効化を推奨する"
+        ],
+        "reason": "重要度は、金融機関での利用が限定的である可能性があり、直接的な影響が不確実なため「中」です。確認目安は、インシデント発生の報告であり、即時対応を要する具体的な期限や進行中の攻撃の記述がないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    }
+  ]
+}
