@@ -1,0 +1,900 @@
+{
+  "schema_version": 2,
+  "digest_date": "2026-12-01",
+  "generated_at": "2026-12-01T20:00:36.953278+09:00",
+  "generator": {
+    "application": "security-digest",
+    "model": "gemini-2.5-flash",
+    "article_prompt_version": "article-analysis-v8",
+    "brief_prompt_version": "today-brief-extractive-v2"
+  },
+  "run": {
+    "status": "partial",
+    "overwrite_policy": "replace",
+    "total_items": 16,
+    "ai_attempted_count": 16,
+    "ai_success_count": 15,
+    "ai_fallback_count": 1,
+    "ai_failed_count": 0,
+    "ai_not_attempted_count": 0,
+    "policy_excluded_count": 0,
+    "ai_eligible_count": 16
+  },
+  "counts": {
+    "importance": {
+      "高": 0,
+      "中": 16,
+      "低": 0,
+      "未判定": 0
+    },
+    "urgency": {
+      "本日確認": 0,
+      "今週確認": 12,
+      "参考": 4,
+      "未判定": 0
+    },
+    "category": {
+      "脆弱性・パッチ": 6,
+      "攻撃・脅威動向": 1,
+      "インシデント": 4,
+      "規制・ガバナンス": 0,
+      "クラウド・サプライチェーン": 0,
+      "AI・新技術リスク": 5,
+      "その他": 0,
+      "未判定": 0
+    }
+  },
+  "brief": {
+    "status": "success",
+    "model": "deterministic-extractive",
+    "prompt_version": "today-brief-extractive-v2",
+    "overview": "Brief対象16件｜重要度「高」0件｜本日確認0件｜今週確認12件\nBrief対象の記事では、緊急の確認対象はありません。今週確認の対象が12件あり、計画的な確認が必要です。",
+    "important_highlights": [],
+    "discussion_points": [
+      "サイバー犯罪者が銀行などへの侵入に利用している自律型AIペネトレーションテストツール「ARTEX」が、攻撃対象のシステムから逆に侵害される可能性があることが判明しました。セキュリティチームによるテストでは、ARTEXがスキャンを指示されたシ\nARTEXはサイバー犯罪者が銀行への侵入に利用していると報じられており、金融機関が攻撃対象となる可能性があります。また、AIツール自体の脆弱性という新たなリスクの側面から、AI技術の利用におけるセキュリティリスク評価の参考となります。",
+      "アゼルバイジャンの市民社会関係者が、未確認のWindowsマルウェア「Protopterus」を配布する標的型フィッシング攻撃の標的となっています。このマルウェアは、政治犯の家族を狙って配布されています。\n金融機関への直接的な影響は限定的です。特定の政治的背景を持つ個人を標的とした攻撃であり、一般的な金融機関の顧客やシステムへの広範な脅威とは異なります。"
+    ],
+    "check_items": [
+      "AIツールを悪用した攻撃手法の動向について情報収集を継続する",
+      "自社および委託先でLinuxベースのシステムにおけるUSBデバイスの利用状況と物理的アクセス制御の状況を確認する"
+    ],
+    "error_type": null
+  },
+  "items": [
+    {
+      "id": "sha256:956b0d2e2aecd3cfdee6d75292986f4f2c42033db9f2ed808b9dc72354419bf8",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+      "canonical_url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+      "published_at": "2026-12-01T19:23:27+09:00",
+      "fetched_at": "2026-12-01T19:55:42.734599+09:00",
+      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "raw_title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "raw_excerpt": null,
+      "content_hash": "sha256:e3e1dcbc1340f164e0d0c7ba93ead265d8206193d7735f21ae99e2844a9583a6",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "fallback",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-01T19:55:50.459048+09:00",
+        "category": "AI・新技術リスク",
+        "category_version": "v1",
+        "category_reason": "サイバー犯罪者が利用するAIハッキングツール自体の脆弱性が主題であるため。",
+        "tags": [
+          "AI",
+          "LLM",
+          "AIエージェント",
+          "クラウド"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "サイバー犯罪者が銀行などへの侵入に利用している自律型AIペネトレーションテストツール「ARTEX」が、攻撃対象のシステムから逆に侵害される可能性があることが判明しました。セキュリティチームによるテストでは、ARTEXがスキャンを指示されたシ",
+        "financial_impact": "ARTEXはサイバー犯罪者が銀行への侵入に利用していると報じられており、金融機関が攻撃対象となる可能性があります。また、AIツール自体の脆弱性という新たなリスクの側面から、AI技術の利用におけるセキュリティリスク評価の参考となります。",
+        "recommended_actions": [
+          "AIツールを悪用した攻撃手法の動向について情報収集を継続する",
+          "AI技術の導入・利用におけるセキュリティリスク評価の項目として、AIツール自体の脆弱性や悪用リスクを検討する"
+        ],
+        "reason": "重要度は、サイバー犯罪者が利用するAIツールの脆弱性という新たなリスクであり、金融機関が攻撃対象となる可能性を考慮し「中」です。確認目安は、具体的な攻撃や期限の記述がなく、情報収集と中長期的な検討が中心となるため「今週確認」です。",
+        "error_type": "schema_parse_error",
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:cab8c362c90d91f695a28c4a5e71f49f43d5de5e213b326c13987b521e8cb379",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+      "canonical_url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+      "published_at": "2026-12-01T18:37:01+09:00",
+      "fetched_at": "2026-12-01T19:55:42.734599+09:00",
+      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+      "raw_title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+      "raw_excerpt": null,
+      "content_hash": "sha256:e7841c31259192d35d351ab07e52db921412a90d19ab87f5db8a79388fef5db8",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-01T19:56:07.510594+09:00",
+        "category": "攻撃・脅威動向",
+        "category_version": "v1",
+        "category_reason": "新たなスパイウェアと標的型攻撃キャンペーンが主題であるため。",
+        "tags": [
+          "APT",
+          "フィッシング"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "アゼルバイジャンの市民社会関係者が、未確認のWindowsマルウェア「Protopterus」を配布する標的型フィッシング攻撃の標的となっています。このマルウェアは、政治犯の家族を狙って配布されています。",
+        "financial_impact": "金融機関への直接的な影響は限定的です。特定の政治的背景を持つ個人を標的とした攻撃であり、一般的な金融機関の顧客やシステムへの広範な脅威とは異なります。",
+        "recommended_actions": [],
+        "reason": "重要度は、特定の政治的背景を持つ個人を標的とした攻撃であり、金融機関への直接的な適用性が限定的であるため「中」です。確認目安は、新たなスパイウェアの発見であり、即時対応を要する明確な時間的根拠がないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:079c1081b62a40e6b2fac629fb4204f55853c922c9536a3e5b21e9771ba81e44",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
+      "canonical_url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
+      "published_at": "2026-12-01T18:01:01+09:00",
+      "fetched_at": "2026-12-01T19:55:42.734599+09:00",
+      "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+      "raw_title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+      "raw_excerpt": null,
+      "content_hash": "sha256:f3dde15a562871e4f3569e131e5efa5c768fb9aff9a468f8a1addcb4ae61aa72",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-01T19:56:26.055890+09:00",
+        "category": "インシデント",
+        "category_version": "v1",
+        "category_reason": "日本の大手電力会社におけるデータ窃取という実際の侵害事例が主題であるため。",
+        "tags": [
+          "インシデント",
+          "情報漏えい"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "日本の大手電力会社JERAが、ハッカーによる攻撃で400件の記録が窃取されたことを確認しました。窃取された情報には、メールアドレスやビジネスパートナー情報が含まれる可能性があります。",
+        "financial_impact": "金融機関への直接的な影響は限定的です。ただし、ビジネスパートナー情報が窃取された事例として、サプライチェーンリスク管理の参考情報となり得ます。",
+        "recommended_actions": [],
+        "reason": "重要度は、他業界のインシデント事例であり、金融機関への直接的な影響が確認できないため「中」です。確認目安は、具体的な対応期限や緊急性が示されていないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:60f5397ddda86f7eb87dbbeac41c5f5d94a16a6964109391f4e31c1a412a2656",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+      "canonical_url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+      "published_at": "2026-12-01T16:38:25+09:00",
+      "fetched_at": "2026-12-01T19:55:42.734599+09:00",
+      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+      "raw_title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+      "raw_excerpt": null,
+      "content_hash": "sha256:05b12bad16a8f3678b74719c8d4815c5524a4e1b14ac2acddd9925949b5d1d73",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-01T19:56:43.560633+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "Linuxカーネルの脆弱性「USB2Shell」が主題であるため。",
+        "tags": [
+          "パッチ"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "Drivesecの研究者によると、細工されたUSBデバイスを差し込むだけで、パッチが適用されていないLinuxマシンがログインやマウント操作なしに攻撃者のコマンドをroot権限で実行できる脆弱性「USB2Shell」が発見されました。この脆弱性はLinuxカーネルに存在し、USBストレージデバイスが接続された瞬間にスキャンされる挙動を悪用するもので、9月にカーネルで修正済みです。",
+        "financial_impact": "金融機関でLinuxベースのシステムを運用しており、物理的なアクセス制御が不十分な環境がある場合に関係します。特に、外部からのUSBデバイス接続が想定される端末やサーバーでは注意が必要です。",
+        "recommended_actions": [
+          "自社および委託先でLinuxベースのシステムにおけるUSBデバイスの利用状況と物理的アクセス制御の状況を確認する",
+          "Linuxカーネルのバージョンを確認し、本脆弱性に対するパッチ適用状況を評価する"
+        ],
+        "reason": "重要度は、物理的なアクセスが必要であり、適用範囲が限定される可能性があるため「中」です。確認目安は、脆弱性は既に修正済みであり、緊急の対応を要する進行中の攻撃や期限の記述がないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:fefd3fc5fcc4c56f733c670eff842464560f1ee052a7476da25f126cbe4a7846",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
+      "canonical_url": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
+      "published_at": "2026-12-01T15:56:20+09:00",
+      "fetched_at": "2026-12-01T19:55:42.734599+09:00",
+      "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
+      "raw_title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
+      "raw_excerpt": null,
+      "content_hash": "sha256:32689b93891d338d2aff962c394c7bc5d3473a9d6d92c2c3de6a6fa6e9c8198d",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-01T19:57:00.700921+09:00",
+        "category": "AI・新技術リスク",
+        "category_version": "v1",
+        "category_reason": "記事の主題がAIモデルの安全性と開発に関するリスクであるため。",
+        "tags": [
+          "AI"
+        ],
+        "importance": "中",
+        "urgency": "参考",
+        "summary": "Anthropicは、安全性基準を満たすことを確実にするため、最新のAIモデルのトレーニングを少なくとも6週間延期することを決定しました。",
+        "financial_impact": "金融機関がAnthropicのAIモデルの導入を検討している場合、開発の遅延が計画に影響を与える可能性があります。AI技術の安全性に関する動向は、将来的なAI利用におけるリスク評価やガバナンス構築の参考になります。",
+        "recommended_actions": [],
+        "reason": "重要度は、AIモデル開発の安全性に関する一般的な動向であり、金融機関への直接的な影響は限定的であるため「中」です。確認目安は、具体的な脅威や期限を伴う情報ではなく、中長期的な動向把握が中心となるため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:32213a0307af4ca840c7cdd148c0ae106e8bcc9c0e5c963a64b2bd1ab84ff7e4",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+      "published_at": "2026-12-01T15:26:48+09:00",
+      "fetched_at": "2026-12-01T19:55:42.734599+09:00",
+      "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+      "raw_title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+      "raw_excerpt": null,
+      "content_hash": "sha256:797e15a546ef3be90a59bf6dca034de49f1db5ac590f4e0d97e5d8166d2120b9",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-01T19:57:18.142591+09:00",
+        "category": "インシデント",
+        "category_version": "v1",
+        "category_reason": "カナダ政府機関のシステムが侵害され、不正な活動が確認されたインシデントが主題であるため。",
+        "tags": [
+          "インシデント",
+          "AI"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "カナダの軍事・戦略物資輸出許可システムが先週水曜日に侵害され、政府はAIを活用したツールが関与した可能性のある不正な活動を数週間にわたり確認しました。外務省はシステムをオフラインにし、土曜日に復旧させました。",
+        "financial_impact": "金融機関への直接的な影響は限定的です。政府機関のシステム侵害事例として、サプライチェーンリスクやAI利用におけるセキュリティリスクの参考情報となります。",
+        "recommended_actions": [],
+        "reason": "重要度は、政府機関のシステム侵害事例であり、金融機関への直接的な影響は限定的であるため「中」です。確認目安は、具体的な脅威や期限が示されておらず、情報収集・分析が主となるため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:403dd4f2ca743033152af9f6fc5967daaa133981a6183468588118020d1a04fa",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+      "published_at": "2026-12-01T15:20:22+09:00",
+      "fetched_at": "2026-12-01T19:55:42.734599+09:00",
+      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "raw_title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "raw_excerpt": null,
+      "content_hash": "sha256:5fa0d305289ff3430a47f854a87ea381cffe27077949ce5bcea1661e56a7f818",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-01T19:57:36.624899+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "WordPressプラグインの脆弱性とそれに対する攻撃が主題であるため。",
+        "tags": [
+          "CVE",
+          "悪用確認済み",
+          "パッチ"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "WordPressのキャッシュプラグイン「WP Rocket」に存在する重大な脆弱性(CVE-2026-125812、CVSS 9.8)が、脅威アクターによって積極的に悪用されています。この脆弱性はバージョン3.24.2より前の全てのバージョンに影響し、認証なしでリモートコード実行が可能になります。",
+        "financial_impact": "金融機関がWordPressをウェブサイト基盤として利用し、かつWP Rocketプラグインを使用している場合に影響します。特に外部公開されているシステムでの利用状況を確認する必要があります。",
+        "recommended_actions": [
+          "自社および委託先でWP Rocketプラグインの利用有無と影響を受けるバージョン(3.24.2未満)の有無を確認する",
+          "WP Rocketの公式情報を確認し、バージョン3.24.2以降への速やかなアップデートまたは緩和策の適用を検討する",
+          "ウェブサイトのアクセスログやセキュリティシステムで、CVE-2026-125812の悪用を示す兆候がないか確認する"
+        ],
+        "reason": "重要度は、CVSS 9.8の重大な脆弱性で悪用が確認されているものの、WordPressプラグインの利用状況に依存するため「中」です。確認目安は、悪用が確認されているがCISA KEVへの新規追加はなく、即時対応の明確な期限が記事にないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:667033c327404be66d931b36c9e20cb989c8b6f998232afaa45295ef19728c07",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+      "canonical_url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+      "published_at": "2026-12-01T14:27:31+09:00",
+      "fetched_at": "2026-12-01T19:55:42.734599+09:00",
+      "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+      "raw_title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+      "raw_excerpt": null,
+      "content_hash": "sha256:6b9325aa63151c5462c29e658555b36693d6ad470dcb241516fa4786bfd8a0be",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-01T19:57:53.465928+09:00",
+        "category": "AI・新技術リスク",
+        "category_version": "v1",
+        "category_reason": "Googleが提供するAIモデルのデータ利用に関するユーザー設定変更が主題であるため。",
+        "tags": [
+          "AI"
+        ],
+        "importance": "中",
+        "urgency": "参考",
+        "summary": "Googleは、ユーザーが検索履歴を保持したまま、AIモデルの学習に自身のデータが使用されることをオプトアウトできる新しい設定を導入すると発表しました。",
+        "financial_impact": "金融機関がGoogleのサービスを利用している場合、従業員や顧客のデータがAI学習に利用されることに関するプライバシーポリシーやデータガバナンスの検討に影響する可能性があります。",
+        "recommended_actions": [],
+        "reason": "重要度は、GoogleのAIデータ利用に関する設定変更であり、金融機関のデータガバナンスやプライバシーポリシー検討の参考となるため「中」です。確認目安は、具体的な脅威や期限を伴うものではなく、情報収集としての価値が中心であるため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:f8ae97dd429d302f951b01b29e20f2fb8d6a981acc133057eda0e65b3a6f9bd0",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+      "published_at": "2026-12-01T14:10:24+09:00",
+      "fetched_at": "2026-12-01T19:55:42.734599+09:00",
+      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "raw_title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "raw_excerpt": null,
+      "content_hash": "sha256:2ed5fcc5a49e7f71a2b4e4b21886332768fd9605fe3d5db7c9de07fdb77cc79f",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-01T19:58:10.982630+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "記事の主題がCISA KEVへの脆弱性追加と、その脆弱性を悪用した攻撃であるため。",
+        "tags": [
+          "KEV",
+          "悪用確認済み",
+          "CVE"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "CISAは、Rejetto HTTP File Server (HFS)とTYPO3に影響を与える2つのセキュリティ脆弱性（CVE-2026-61500を含む）をKEVカタログに追加しました。これらの脆弱性は実悪用が確認されています。",
+        "financial_impact": "Rejetto HFSまたはTYPO3を金融機関で利用している場合に限り、適用性確認の対象になります。記事からは利用状況が確認できないため、直接的な関係は不明です。",
+        "recommended_actions": [
+          "Rejetto HFSおよびTYPO3の利用有無と影響バージョンを確認する",
+          "CISA KEVカタログを参照し、関連する脆弱性情報と緩和策を確認する"
+        ],
+        "reason": "重要度は、対象製品の利用可能性や金融機関との関係が記事から確認できず、適用範囲が不確実なため「中」です。確認目安は、CISA KEVへ直近3日以内に新規追加されたCVEが含まれないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:5e3949c17f0120aafc77a22f35454687de25ece702173e0000727fd475683309",
+      "source_id": "jpcert_cc",
+      "source_name": "JPCERT/CC",
+      "source_type": "CERT・注意喚起",
+      "source_tier": "Tier 1",
+      "collection_method": "rss",
+      "language": "ja",
+      "url": "https://www.jpcert.or.jp/at/2026/at260036.html",
+      "canonical_url": "https://www.jpcert.or.jp/at/2026/at260036.html",
+      "published_at": "2026-12-01T13:20:00+09:00",
+      "fetched_at": "2026-12-01T19:55:42.734599+09:00",
+      "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起  (公開)",
+      "raw_title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起  (公開)",
+      "raw_excerpt": null,
+      "content_hash": "sha256:244b442ba880e8909116265a56197d19c04546c5fcf374394c8c125e13142255",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "feed_summary",
+        "effective_mode": "feed_summary",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-01T19:58:28.055043+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "Movable TypeのOSコマンドインジェクション脆弱性に関する注意喚起が主題であるため。",
+        "tags": [
+          "CVE",
+          "パッチ"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "Movable TypeにOSコマンドインジェクションの脆弱性（CVE-2026-125615）が確認され、JPCERT/CCが注意喚起を行いました。この脆弱性はCVSSv4.0で9.3と評価されています。",
+        "financial_impact": "Movable Typeをウェブサイトやブログのプラットフォームとして利用している金融機関に関係します。利用有無は記事から確認できないため断定はできません。",
+        "recommended_actions": [
+          "Movable Typeの利用有無と影響を受けるバージョンを確認する",
+          "ベンダーの提供する修正パッチや緩和策の情報を確認し、対応要否を評価する"
+        ],
+        "reason": "重要度は、Movable Typeの利用状況が金融機関によって異なるため「中」です。確認目安は、悪用確認やKEV新規追加の記述がなく、即時対応の根拠が記事にないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": [
+          {
+            "cve_id": "CVE-2026-125615",
+            "nvd": {
+              "status": "found",
+              "retrieval": "live",
+              "fetched_at": "2026-12-01T10:55:42Z",
+              "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+              "vuln_status": "Received",
+              "published_at": "2026-12-01T08:17:13Z",
+              "last_modified_at": "2026-12-01T08:17:13Z",
+              "cvss": {
+                "version": "4.0",
+                "base_score": 9.3,
+                "base_severity": "CRITICAL",
+                "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                "source": "vultures@jpcert.or.jp",
+                "type": "Secondary"
+              }
+            },
+            "kev": {
+              "status": "not_listed",
+              "retrieval": "live",
+              "fetched_at": "2026-12-01T10:55:42Z",
+              "date_added": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "sha256:5f77d822e913974ce3d15c452da92a8389b53639e0c61e0267e3a4cc1beb9019",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+      "canonical_url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+      "published_at": "2026-12-01T11:29:47+09:00",
+      "fetched_at": "2026-12-01T19:55:42.734599+09:00",
+      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+      "raw_title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+      "raw_excerpt": null,
+      "content_hash": "sha256:08c8bb0de08bdd24c17f718b15766e60bbed5616aa93ca942168de9919065037",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-01T19:58:45.345755+09:00",
+        "category": "AI・新技術リスク",
+        "category_version": "v1",
+        "category_reason": "AnthropicのAIが量子攻撃の理論を発見したという、AIと新技術のリスクが主題であるため。",
+        "tags": [
+          "AI"
+        ],
+        "importance": "中",
+        "urgency": "参考",
+        "summary": "Anthropicの未公開Claudeモデルが、ML-KEMおよびML-DSAの数学的基盤を、鍵サイズが大きくなるにつれて既存手法よりも高速に解く量子アルゴリズムを理論上発見しました。これら2つのスキームは、将来の量子コンピュータからデータを保護するための標準です。",
+        "financial_impact": "金融機関が将来的に量子耐性暗号への移行を検討する際に、新たなリスク評価の観点を提供する可能性があります。現時点での直接的な影響は限定的です。",
+        "recommended_actions": [],
+        "reason": "重要度は、将来的な量子耐性暗号への影響を示唆するものの、現時点での実用性や直接的な脅威が低いと評価されるため「中」です。確認目安は、理論的な発見であり、具体的な対応期限や緊急性が記事にないため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:db441dc58e5c8ef9f7417d10b520c3573fd39939db28e4eadafa461c48647a52",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+      "canonical_url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+      "published_at": "2026-12-01T03:55:41+09:00",
+      "fetched_at": "2026-12-01T19:55:42.734599+09:00",
+      "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+      "raw_title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+      "raw_excerpt": null,
+      "content_hash": "sha256:517ca61afb6fcac0a1ea88c91f4d1d8431b942a2df01637793a2a32f374fd983",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-01T19:59:02.629842+09:00",
+        "category": "インシデント",
+        "category_version": "v1",
+        "category_reason": "pCloudのパスワードマネージャーデータへの不正アクセスが主題であるため。",
+        "tags": [
+          "インシデント",
+          "情報漏えい"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "pCloudは、攻撃者がユーザーのメールアドレスとpCloud Passデータの暗号化されたコピーを閲覧できたものの、マスターパスワードにはアクセスできなかったと発表しました。",
+        "financial_impact": "金融機関がpCloud Passを従業員向けに利用している場合、または顧客が利用している場合に、情報漏えいの可能性について確認が必要となる可能性があります。",
+        "recommended_actions": [
+          "pCloud Passの利用有無と、利用している場合の影響範囲を確認する",
+          "pCloudからの公式発表を確認し、推奨される対応策を評価する"
+        ],
+        "reason": "重要度は、金融機関でのpCloud Passの利用状況が不明であり、影響が限定的である可能性があるため「中」です。確認目安は、具体的な緊急対応の指示や進行中の攻撃の記述がないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:be348616f5d386751396a09f7f3e2712baf6793ae715918a3a64a2bd14c0fb7b",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+      "canonical_url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+      "published_at": "2026-12-01T03:38:45+09:00",
+      "fetched_at": "2026-12-01T19:55:42.734599+09:00",
+      "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+      "raw_title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+      "raw_excerpt": null,
+      "content_hash": "sha256:d779ad296a8bd43120a79285a9e2af5a70a161b4e8b356fa9dbf9f92573209a0",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-01T19:59:20.044849+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "CactiのSQLインジェクション脆弱性が悪用された攻撃に関する記事であり、脆弱性が主題のため。",
+        "tags": [
+          "悪用確認済み",
+          "パッチ"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "CactiのSQLインジェクション脆弱性「4HTTP2SHELL」が悪用され、攻撃が発生しています。この脆弱性により、認証されていないユーザーがCactiサーバー上でコマンドを実行できる可能性があります。",
+        "financial_impact": "Cactiはネットワーク監視ツールであり、金融機関で利用されている場合は関係します。利用有無は記事から確認できないため断定はできません。",
+        "recommended_actions": [
+          "Cactiの利用有無と影響を受けるバージョンを確認する",
+          "ベンダーの一次情報を確認し、パッチ適用や緩和策の実施を検討する",
+          "Cactiサーバーのログを監視し、不審な活動や侵害の兆候がないか確認する"
+        ],
+        "reason": "重要度は、Cactiの利用状況が限定的である可能性があり、適用範囲が不確実なため「中」です。確認目安は、悪用が確認されているものの、KEV新規追加ではなく即時対応の明確な期限が記事にないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:71e750031b9fdf34107938151aaff3b21c9ff01c2907d8f70824921a9b6e7445",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+      "canonical_url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+      "published_at": "2026-12-01T03:27:07+09:00",
+      "fetched_at": "2026-12-01T19:55:42.734599+09:00",
+      "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+      "raw_title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+      "raw_excerpt": null,
+      "content_hash": "sha256:565cdf715b1b772fc6247b9213c94b25193bcc40a95ccebd6b22d9c60c452611",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-01T19:59:37.748869+09:00",
+        "category": "インシデント",
+        "category_version": "v1",
+        "category_reason": "SAT管理者であるCollege BoardがAI支援攻撃によりシステム侵害を受け、情報漏えいが発生した事例が主題のため。",
+        "tags": [
+          "インシデント",
+          "AI"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "SAT管理者であるCollege BoardがAI支援攻撃を受け、アカウント作成および奨学金申請システムへの不正アクセスが発生しました。一部のケースではパスワードリセットも実行されたとのことです。",
+        "financial_impact": "金融機関への直接的な影響は限定的です。ただし、AIを活用した攻撃手法の動向として、金融機関のシステムや顧客情報が標的となる可能性を考慮し、参考情報として確認する価値はあります。",
+        "recommended_actions": [],
+        "reason": "重要度は、金融機関への直接的な影響が限定的であり、他業界のインシデント事例として参考情報となるため「中」です。確認目安は、具体的な期限や緊急対応の指示がなく、情報把握が主となるため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:2dca8385b02538ba9265c043ed4e4f92bcb0e7dab6cfd24aa89182ff7666eb09",
+      "source_id": "ipa",
+      "source_name": "IPA",
+      "source_type": "CERT・注意喚起",
+      "source_tier": "Tier 1",
+      "collection_method": "rss",
+      "language": "ja",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/20261201-jvn.html",
+      "canonical_url": "https://www.ipa.go.jp/security/security-alert/2026/20261201-jvn.html",
+      "published_at": "2026-12-01T00:00:00+09:00",
+      "fetched_at": "2026-12-01T19:55:42.734599+09:00",
+      "title": "「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）",
+      "raw_title": "「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）",
+      "raw_excerpt": null,
+      "content_hash": "sha256:30dbfc8b94bc851b5ac5e5f4c5dd39a46ffc3163424e6708b3186029002119e8",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "feed_summary",
+        "effective_mode": "feed_summary",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-01T19:59:54.706608+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "Movable TypeのOSコマンドインジェクションの脆弱性に関する情報が主題であるため。",
+        "tags": [
+          "パッチ"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "Movable TypeにおいてOSコマンドインジェクションの脆弱性（JVN#73624238）が確認されました。この脆弱性が悪用されると、遠隔の第三者によって任意のOSコマンドを実行される可能性があります。",
+        "financial_impact": "金融機関でMovable Typeを利用している場合に限り、適用性確認の対象になります。利用有無は記事から確認できないため断定はできません。",
+        "recommended_actions": [
+          "Movable Typeの利用有無と影響バージョンを確認する",
+          "ベンダーの提供する修正パッチや緩和策の情報を確認し、対応要否を評価する"
+        ],
+        "reason": "重要度は、Movable Typeの利用状況が金融機関によって異なるため、適用範囲が不確実なため「中」です。確認目安は、CISA KEVへの新規追加や進行中の攻撃に関する記述がないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:537013c1729af311392c4de7fba4a2a7bc3000e84df7057bd89f3366f3d0ca0b",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
+      "canonical_url": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
+      "published_at": "2026-11-30T21:00:00+09:00",
+      "fetched_at": "2026-12-01T19:55:42.734599+09:00",
+      "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
+      "raw_title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
+      "raw_excerpt": null,
+      "content_hash": "sha256:a98edfec1fdda5ecb7becb0a459e59344034776f8b6681f2d29edae9a21a40c8",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-01T20:00:21.952682+09:00",
+        "category": "AI・新技術リスク",
+        "category_version": "v1",
+        "category_reason": "量子コンピューティングという新技術がサイバーセキュリティに与える影響が主題であるため。",
+        "tags": [
+          "AI"
+        ],
+        "importance": "中",
+        "urgency": "参考",
+        "summary": "量子コンピューティングは、今日の暗号化技術に大きな利益と同時に無視できないリスクをもたらす可能性のある新興技術です。",
+        "financial_impact": "量子コンピューティングは将来的に現在の暗号化技術に影響を与える可能性があり、金融機関の長期的なセキュリティ戦略や技術ロードマップの検討に関連します。",
+        "recommended_actions": [],
+        "reason": "重要度は、量子コンピューティングが長期的な技術動向であり、短期的な直接的影響が不明確なため「中」です。確認目安は、具体的な脅威や対応期限の記述がなく、中長期的な情報収集が中心となるため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    }
+  ]
+}
