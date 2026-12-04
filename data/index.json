@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-04T06:38:02.925149+09:00",
+  "updated_at": "2026-12-04T20:08:19.885935+09:00",
   "digests": [
     {
       "digest_date": "2026-12-04",
       "path": "data/2026-12-04.json",
-      "generated_at": "2026-12-04T06:38:02.925149+09:00",
-      "total_items": 21,
-      "high_count": 2,
-      "ai_run_status": "partial",
+      "generated_at": "2026-12-04T20:08:19.885935+09:00",
+      "total_items": 19,
+      "high_count": 6,
+      "ai_run_status": "success",
       "archive_path": "docs/archive/2026-12-04.html"
     },
     {
