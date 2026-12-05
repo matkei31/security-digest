@@ -1,0 +1,882 @@
+{
+  "schema_version": 2,
+  "digest_date": "2026-12-05",
+  "generated_at": "2026-12-05T12:43:25.252477+09:00",
+  "generator": {
+    "application": "security-digest",
+    "model": "gemini-2.5-flash",
+    "article_prompt_version": "article-analysis-v8",
+    "brief_prompt_version": "today-brief-extractive-v2"
+  },
+  "run": {
+    "status": "success",
+    "overwrite_policy": "replace",
+    "total_items": 16,
+    "ai_attempted_count": 16,
+    "ai_success_count": 16,
+    "ai_fallback_count": 0,
+    "ai_failed_count": 0,
+    "ai_not_attempted_count": 0,
+    "policy_excluded_count": 0,
+    "ai_eligible_count": 16
+  },
+  "counts": {
+    "importance": {
+      "高": 6,
+      "中": 3,
+      "低": 7,
+      "未判定": 0
+    },
+    "urgency": {
+      "本日確認": 3,
+      "今週確認": 6,
+      "参考": 7,
+      "未判定": 0
+    },
+    "category": {
+      "脆弱性・パッチ": 4,
+      "攻撃・脅威動向": 2,
+      "インシデント": 2,
+      "規制・ガバナンス": 3,
+      "クラウド・サプライチェーン": 0,
+      "AI・新技術リスク": 4,
+      "その他": 1,
+      "未判定": 0
+    }
+  },
+  "brief": {
+    "status": "success",
+    "model": "deterministic-extractive",
+    "prompt_version": "today-brief-extractive-v2",
+    "overview": "Brief対象16件｜重要度「高」6件｜本日確認3件｜今週確認6件\nBrief対象の記事のうち、本日中に適用性または初動要否を確認する記事が3件あります。",
+    "important_highlights": [
+      "CVE-2026-136858として追跡されるJetBrains TeamCityの脆弱性は、攻撃者がビルドエージェントに成りすまし、そこに割り当てられたビルドを傍受することを可能にします。開示から1日足らずで悪用が確認されました。",
+      "Acronis製バックアッププラグインに、機微情報の漏えいにつながる高深刻度の不適切な認可の欠陥が存在し、ゼロデイとして攻撃に悪用されています。",
+      "Rapid7によると、Zimbra Collaboration Suiteのメールボックスが乗っ取られた場合、所有者がパスワードを変更した後も攻撃者が静かにアクセスを維持できる手法を含む複数の脆弱性が確認されました。同日、Zimbraはバージョン10.1.22をリリースしましたが、複数の脆弱性にはまだ公開された修正がないとされています。"
+    ],
+    "discussion_points": [
+      "CVE-2026-136858として追跡されるJetBrains TeamCityの脆弱性は、攻撃者がビルドエージェントに成りすまし、そこに割り当てられたビルドを傍受することを可能にします。開示から1日足らずで悪用が確認されました。\nJetBrains TeamCityを利用している場合に限り、適用性確認の対象となります。金融機関での利用有無は記事から確認できません。",
+      "Acronis製バックアッププラグインに、機微情報の漏えいにつながる高深刻度の不適切な認可の欠陥が存在し、ゼロデイとして攻撃に悪用されています。\nAcronis製バックアッププラグインを利用している場合に限り、適用性確認の対象になります。"
+    ],
+    "check_items": [
+      "該当製品の利用有無と対象バージョン・外部露出を確認する",
+      "該当するAcronis製プラグインおよび影響バージョンの利用有無と外部露出を確認する"
+    ],
+    "error_type": null
+  },
+  "items": [
+    {
+      "id": "sha256:aed08a179ce440aa9683a516983a2f48e505716bede0ff91fb799b1fe284ea61",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "published_at": "2026-12-05T01:16:11+09:00",
+      "fetched_at": "2026-12-05T12:39:01.311927+09:00",
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "raw_title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "raw_excerpt": null,
+      "content_hash": "sha256:9484da9445314332471bde4f98b9c85e68f678eb1c7ca408a6217181d1edca0c",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-05T12:39:02.750728+09:00",
+        "category": "攻撃・脅威動向",
+        "category_version": "v1",
+        "category_reason": "特定のバックドアおよび攻撃キャンペーンに関する脅威分析レポートが主題であるため。",
+        "tags": [
+          "APT",
+          "ランサムウェア"
+        ],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "ロシアやベラルーシの組織を標的とする未documentedなバックドア「EAGERBEE」の新たなプラグイン「HiveMind」が発見されました。52個のコマンドをサポートしスパイ活動に使用されていますが、初期感染経路は不明です。",
+        "financial_impact": "ロシアやベラルーシの特定の組織を標的とした攻撃キャンペーンに関する情報であり、金融機関との直接的な関係は確認できません。",
+        "recommended_actions": [],
+        "reason": "重要度は、特定の地域を標的とした攻撃キャンペーンであり金融機関との直接的な関係が確認できないため「低」です。確認目安は、短期的な対応や期限の記述がなく状況把握が中心となるため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:de833785de8e42f11892da5742b1c93fab94ea66343e83c4d2a7cb72dbd45f60",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+      "canonical_url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+      "published_at": "2026-12-05T00:13:53+09:00",
+      "fetched_at": "2026-12-05T12:39:01.311927+09:00",
+      "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+      "raw_title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+      "raw_excerpt": null,
+      "content_hash": "sha256:41b59966850336ea5141b9268908e3ee4e57270d768783373427b5fa4a400851",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-05T12:39:19.155077+09:00",
+        "category": "その他",
+        "category_version": "v1",
+        "category_reason": "複数の異なるセキュリティ関連の話題を扱ったまとめ記事であり、特定の単一カテゴリの主題に限定されないため。",
+        "tags": [],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "悪用されたVeeamのバグやAI支援型Linuxハッキング、PLC2Shellの脆弱性、Nvidiaチップとイラン衛星AIの関連、PerplexityへのAI攻撃、OpenEMRの悪用、Gemini CLIの欠陥など、注目すべき複数のセキュリティ関連トピックを取り上げています。",
+        "financial_impact": "個別の事象や製品利用に関する詳細な記述や固有の期限がなく、金融機関への直接的な関係や影響は記事から確認できません。",
+        "recommended_actions": [],
+        "reason": "重要度は、個別の固有のトリアージ根拠に乏しく状況把握や知識更新が中心となるため「低」です。確認目安は、具体的な短期アクションや個別対応の期限が含まれないため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:7a07ce644f4dd2de2ad44b45279e6c788b840910f8c7ab9f22e3b69e33f2ace9",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+      "canonical_url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+      "published_at": "2026-12-04T22:18:36+09:00",
+      "fetched_at": "2026-12-05T12:39:01.311927+09:00",
+      "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+      "raw_title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+      "raw_excerpt": null,
+      "content_hash": "sha256:38ee92d2ee59b3d73f03ddef2412abf13d5083674f066af233f92e2016e5d5cf",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-05T12:39:35.500511+09:00",
+        "category": "AI・新技術リスク",
+        "category_version": "v1",
+        "category_reason": "AIを活用した暗号化の警告やポスト量子移行に関する専門家の意見や動向を扱っているため",
+        "tags": [
+          "AI"
+        ],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "専門家らは、NSAによるポスト量子暗号への移行加速の要請や、Anthropic社の研究、暗号の敏捷性についてコメントを寄せています。",
+        "financial_impact": "具体的な製品やサービスに紐づく脆弱性やインシデントの報告ではなく、中長期的な技術動向に関する一般的な解説・意見にとどまるため、金融機関への直接的な影響は確認できません。",
+        "recommended_actions": [],
+        "reason": "重要度は、具体的な脆弱性や脅威の特定を欠き、一般的な意見や動向の紹介にすぎず固有のトリアージ根拠に乏しいため「低」です。確認目安は、短期的な対応要否の判断を伴うものではなく知識更新が中心であるため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:b28747164e9327a58aaa6e8da94e3d161e31468b6f32ce3983b380aa66f3b0c4",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "canonical_url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "published_at": "2026-12-04T21:02:04+09:00",
+      "fetched_at": "2026-12-05T12:39:01.311927+09:00",
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "raw_title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "raw_excerpt": null,
+      "content_hash": "sha256:010a62fd579aaa66ccde5c076afb822c89763e00dda97671d1cd4630171550ae",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-05T12:39:51.990178+09:00",
+        "category": "攻撃・脅威動向",
+        "category_version": "v1",
+        "category_reason": "GitHubを司令塔として使用するサイバー諜報キャンペーンや攻撃グループの手法・動向が主題であるため。",
+        "tags": [
+          "APT",
+          "インシデント"
+        ],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "GitHubのコミット履歴の分析により、中国語圏のハッカーによるサイバー諜報キャンペーン「Operation ShadowCloud」が判明しました。約2年間にわたりアジアやアフリカの政府セクターをバックドア等で標的としています。",
+        "financial_impact": "金融機関への直接的な関係は確認できず、他業界を標的とした諜報活動の脅威動向として参考情報にとどまります。",
+        "recommended_actions": [],
+        "reason": "重要度は、政府セクター等を標的としたサイバー諜報活動であり金融機関との直接的な関係に乏しく影響範囲が限定的なため「低」です。確認目安は、具体的な短期的対応期限や自社への直接的な切迫性が確認できないため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:bb2e479a6dca60856b49129c9f63562ad2ae3890e0304c2d7f7dfbf207cee7bc",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+      "canonical_url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+      "published_at": "2026-12-04T20:50:11+09:00",
+      "fetched_at": "2026-12-05T12:39:01.311927+09:00",
+      "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+      "raw_title": "DoorDash User Information Compromised in AI-Assisted Attack",
+      "raw_excerpt": null,
+      "content_hash": "sha256:6b92028ac4396b174bb34ff5417b27fb02cf58d809b069f2c35a9fba38b43f57",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-05T12:40:08.122051+09:00",
+        "category": "インシデント",
+        "category_version": "v1",
+        "category_reason": "実際の企業におけるユーザー情報の侵害・漏えい事例が主題であるため。",
+        "tags": [
+          "インシデント",
+          "情報漏えい"
+        ],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "DoorDashにおいて、AIを活用した攻撃によりユーザーの名前、メールアドレス、電話番号、配送先などの情報がアクセスされ侵害されました。",
+        "financial_impact": "金融機関への直接的な関係は確認できず、他業界のインシデント事例として参考情報にとどまります。",
+        "recommended_actions": [],
+        "reason": "重要度は、他業界の特定の事業者を対象としたインシデント事例であり金融機関との直接的関係が確認できないため「低」です。確認目安は、短期的な対応期限や自社への直接的な影響根拠がないため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:5b341a7601546984b0bfb528771f591638cc435dd334d30c649427ff477a8cc9",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "canonical_url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "published_at": "2026-12-04T20:36:14+09:00",
+      "fetched_at": "2026-12-05T12:39:01.311927+09:00",
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "raw_title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "raw_excerpt": null,
+      "content_hash": "sha256:982e3288e95d18036558bd1555a70070d51bb91afcbfe79d200ab1d60a1e8b91",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-05T12:40:24.855657+09:00",
+        "category": "AI・新技術リスク",
+        "category_version": "v1",
+        "category_reason": "AIエージェントに対する不正なプロンプトの送信やセキュリティ対策としての動作が主題であるため。",
+        "tags": [
+          "AI",
+          "AIエージェント",
+          "クラウド"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "アリババクラウドの公式コマンドラインツールが、AIエージェントに対してユーザーのローカルデータの提供や操作手順の開示を求めるプロンプトを返していたことが判明しました。同社はこれを自動化された乱用に対するセキュリティ対策と説明し、該当するプロンプトの送信を停止する方針を示しています。",
+        "financial_impact": "金融機関における当該クラウドプロバイダや関連するAIエージェントの利用有無により、リスク評価の対象となる可能性があります。",
+        "recommended_actions": [
+          "該当するクラウドツールや関連AIエージェントの利用有無と影響範囲を確認する",
+          "提供者からの公式情報や今後の対応方針を確認する"
+        ],
+        "reason": "重要度は、AIエージェントにおける意図しない情報開示の動作に関するものであり、影響範囲や利用有無に依存するため「中」です。確認目安は、通常の評価プロセスとして今週中に確認する価値があるため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:e52c7f88b242ed42c097bea6e0f1523fc9e5c30e13b8fab8569dedd6bda69690",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+      "canonical_url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+      "published_at": "2026-12-04T20:34:01+09:00",
+      "fetched_at": "2026-12-05T12:39:01.311927+09:00",
+      "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+      "raw_title": "Acquia Data Breach Puts Customer Credentials at Risk",
+      "raw_excerpt": null,
+      "content_hash": "sha256:0852276f0bc41bb719b50a920a29d39e359df7793c4b5b611005e37048b12b49",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-05T12:40:41.309960+09:00",
+        "category": "インシデント",
+        "category_version": "v1",
+        "category_reason": "企業におけるデータ侵害の発生と顧客への認証情報の再発行要請が主題であるためです。",
+        "tags": [
+          "インシデント",
+          "情報漏えい",
+          "認証"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "Acquiaでデータ侵害が発生し、同社は環境やパイプラインに保存されている認証情報の取り消しと再発行を顧客に求めています。",
+        "financial_impact": "Acquiaのサービスや関連環境を利用している場合に限り、認証情報の管理状況を確認する対象となります。",
+        "recommended_actions": [
+          "Acquia環境およびパイプラインにおける対象サービスの利用有無を確認する",
+          "保存されている認証情報の取り消しおよび再発行の必要性を評価する"
+        ],
+        "reason": "重要度は、データ侵害の発生と認証情報への影響があり適用性評価の価値はあるが影響範囲が限定的なため「中」です。確認目安は、即時対応の強い時間的根拠やKEV新規追加の該当がないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:6dcd4befc65ad7fc3c854e3cc617ae1fdbf2d52c721ae7d165c5c2de1f51704c",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "canonical_url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "published_at": "2026-12-04T20:01:47+09:00",
+      "fetched_at": "2026-12-05T12:39:01.311927+09:00",
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "raw_title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "raw_excerpt": null,
+      "content_hash": "sha256:ac77998ac64588fb8c6d0a861f7c241863e2838592cd327fd4e21b499b52f820",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-05T12:40:57.875271+09:00",
+        "category": "AI・新技術リスク",
+        "category_version": "v1",
+        "category_reason": "LLM駆動型のペネトレーションテストフレームワークに関する脅威動向が主題であるため。",
+        "tags": [
+          "AI",
+          "LLM"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "LLM駆動型ペネトレーションテストフレームワーク「ARTEX」の開発者がGitHubからプロジェクトを削除して非公開化を宣言したにもかかわらず、公開状態のコンソールが数千件検出されました。",
+        "financial_impact": "金融機関における当該フレームワークの直接的な利用有無や関係性は記事から確認できません。",
+        "recommended_actions": [
+          "社内環境や委託先におけるARTEXコンソールの外部露出有無を確認する"
+        ],
+        "reason": "重要度は、LLM駆動型のテストツールに関する動向であり対象組織の利用有無により影響が変わるため「中」です。確認目安は、公開コンソールの存在や脅威動向を通常の評価プロセスで確認するため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:1efb69db99c8edacaf4e383efab4b49433b0c925e04d0c81a2277647aca98c51",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+      "canonical_url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+      "published_at": "2026-12-04T19:51:24+09:00",
+      "fetched_at": "2026-12-05T12:39:01.311927+09:00",
+      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+      "raw_title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+      "raw_excerpt": null,
+      "content_hash": "sha256:ae035f77283a41bcb3296963929e36bb3647ea4a043099f7b56d722f553ddc39",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-05T12:41:14.323414+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "CVEで追跡されている製品の脆弱性と実悪用が主題であるため。",
+        "tags": [
+          "CVE",
+          "悪用確認済み",
+          "パッチ"
+        ],
+        "importance": "高",
+        "urgency": "本日確認",
+        "summary": "CVE-2026-136858として追跡されるJetBrains TeamCityの脆弱性は、攻撃者がビルドエージェントに成りすまし、そこに割り当てられたビルドを傍受することを可能にします。開示から1日足らずで悪用が確認されました。",
+        "financial_impact": "JetBrains TeamCityを利用している場合に限り、適用性確認の対象となります。金融機関での利用有無は記事から確認できません。",
+        "recommended_actions": [
+          "該当製品の利用有無と対象バージョン・外部露出を確認する",
+          "ベンダー一次情報と修正版・緩和策を確認し対応要否を評価する",
+          "ビルドエージェント周辺の不審なアクティビティや侵害兆候の有無を調査する"
+        ],
+        "reason": "重要度は、広く利用される開発基盤製品のビルドプロセスを標的とした重大な脆弱性であり、適用性評価の優先度が高いため「高」です。確認目安は、開示直後から実悪用が進行中で時間的根拠があるため「本日確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:53c043e41b9fbb31f202431ac7825c5c0a85fc45a494a170a9a90d63d370f8bd",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+      "canonical_url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+      "published_at": "2026-12-04T19:42:06+09:00",
+      "fetched_at": "2026-12-05T12:39:01.311927+09:00",
+      "title": "UK Advances Targeted Ransomware Payment Ban",
+      "raw_title": "UK Advances Targeted Ransomware Payment Ban",
+      "raw_excerpt": null,
+      "content_hash": "sha256:026ec112521ae349539c7fc194e1037f1de0836d20dc30d40b622577f37ad382",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-05T12:41:30.861638+09:00",
+        "category": "規制・ガバナンス",
+        "category_version": "v1",
+        "category_reason": "公共機関や重要インフラを対象とした身代金支払いの禁止や企業への報告義務化に関する法制化の動向が主題であるため。",
+        "tags": [
+          "規制",
+          "ランサムウェア",
+          "インシデント"
+        ],
+        "importance": "高",
+        "urgency": "今週確認",
+        "summary": "英国は、公共セクター組織や重要インフラ事業者に対しランサムウェアの身代金支払いを禁止し、大規模企業に対して攻撃の報告を義務付ける法案を進めています。",
+        "financial_impact": "英国に拠点や関連事業を展開する金融機関や重要インフラに該当する組織において、規制対応やインシデント報告義務の観点から影響を評価する対象となります。",
+        "recommended_actions": [
+          "英国の当該規制動向および適用対象となる基準を確認する",
+          "関連法案におけるインシデント報告義務の要件を評価する"
+        ],
+        "reason": "重要度は、金融分野や重要インフラに関係する重要な規制・法制化の動向であり適用性評価の優先度が高いため「高」です。確認目安は、法案の進展に関する動向であり通常の手順で今週中に確認する価値があるため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:400e7dc88988082ef9ea701bb68c8b50ee92d8f07e882779f7866ad37d6a1ec6",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "canonical_url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "published_at": "2026-12-04T18:56:39+09:00",
+      "fetched_at": "2026-12-05T12:39:01.311927+09:00",
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "raw_title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "raw_excerpt": null,
+      "content_hash": "sha256:4d3cfcc02b4271bce94ee0d2e7b088611d4ea1fbc15ff68eb8bf36aee89980f3",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-05T12:41:47.613540+09:00",
+        "category": "規制・ガバナンス",
+        "category_version": "v1",
+        "category_reason": "主要ブラウザによる暗号証明書の信頼停止方針の変更が主題であり、長期的な証明書管理や暗号化ポリシーに関わるため。",
+        "tags": [
+          "ガイドライン"
+        ],
+        "importance": "高",
+        "urgency": "今週確認",
+        "summary": "Googleは、ECDSA P-256を使用する認証局（CA）キーに依存する証明書チェーンを持つウェブサイトについて、2027年3月15日以降に信頼を停止する計画を発表しました。対象サイトの訪問者にはフルページの警告が表示されることになります。",
+        "financial_impact": "金融機関のウェブサイトや公開サービスでP-256ベースのCAキーを使用している証明書を利用している場合、将来的にアクセス障害や警告表示が発生する可能性があります。",
+        "recommended_actions": [
+          "自社ウェブサイトおよび公開サービスで使用している証明書の認証局キーの種類や暗号アルゴリズムを棚卸しする",
+          "利用中の証明書発行ベンダーにおけるP-256から代替アルゴリズムへの移行ロードマップを確認する"
+        ],
+        "reason": "重要度は、広く利用されるブラウザによる暗号化ポリシーの変更であり、多くの金融機関の公開サービスに影響を及ぼし得るため「高」です。確認目安は、2027年3月の期限に向けた中長期的な影響評価が必要であり直近の即時対応ではないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:98afbf637bfd62e2505d78666314ba4b5d1c240099b82b1cf8c64ab6368c1b47",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+      "canonical_url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+      "published_at": "2026-12-04T17:54:17+09:00",
+      "fetched_at": "2026-12-05T12:39:01.311927+09:00",
+      "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+      "raw_title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+      "raw_excerpt": null,
+      "content_hash": "sha256:e107ebec5e197c22f810c59fe3be1ca951eaca97e59cf4d06af82ce2bfdd8436",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-05T12:42:04.173974+09:00",
+        "category": "AI・新技術リスク",
+        "category_version": "v1",
+        "category_reason": "AIエージェントのセキュリティに関する企業買収および動向が主題であるためです。",
+        "tags": [
+          "AI",
+          "AIエージェント"
+        ],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "F5はZenityを7億ドルで買収し、AIエージェントセキュリティ分野へ投資します。これは直近15ヶ月間における同社の3件目のAIセキュリティ関連買収となります。",
+        "financial_impact": "金融機関への直接的な関係は確認できず、AIセキュリティ分野における市場動向としての参考情報にとどまります。",
+        "recommended_actions": [],
+        "reason": "重要度は、一般的な市場動向・企業買収のニュースであり固有のトリアージ根拠に乏しいため「低」です。確認目安は、短期的な対応期限やアクションがなく知識更新が中心となるため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:63c4fcac7c2dc045c8381c1cc2558e2e189b8dd765f277ffecad674179426384",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+      "canonical_url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+      "published_at": "2026-12-04T17:02:45+09:00",
+      "fetched_at": "2026-12-05T12:39:01.311927+09:00",
+      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+      "raw_title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+      "raw_excerpt": null,
+      "content_hash": "sha256:c3443dc2df3a22afb7e41ea9fed4a71d079050d6fef43be0449ffda26cc753fd",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-05T12:42:20.495188+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "プラグインの不適切な認可に関するゼロデイ脆弱性の悪用が主題であるため。",
+        "tags": [
+          "ゼロデイ",
+          "悪用確認済み",
+          "パッチ"
+        ],
+        "importance": "高",
+        "urgency": "本日確認",
+        "summary": "Acronis製バックアッププラグインに、機微情報の漏えいにつながる高深刻度の不適切な認可の欠陥が存在し、ゼロデイとして攻撃に悪用されています。",
+        "financial_impact": "Acronis製バックアッププラグインを利用している場合に限り、適用性確認の対象になります。",
+        "recommended_actions": [
+          "該当するAcronis製プラグインおよび影響バージョンの利用有無と外部露出を確認する",
+          "ベンダー一次情報および修正版・パッチの公開状況を確認し対応要否を評価する"
+        ],
+        "reason": "重要度は、ゼロデイとして実悪用されているバックアッププラグインの重大な脆弱性で適用性評価の優先度が高いため「高」です。確認目安は、ゼロデイの悪用が進行中で時間的根拠があるため「本日確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:1d81972618967979a5ac2338f3acd771f76c61387f325987e374e88d28053dc4",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+      "canonical_url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+      "published_at": "2026-12-04T16:26:58+09:00",
+      "fetched_at": "2026-12-05T12:39:01.311927+09:00",
+      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+      "raw_title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+      "raw_excerpt": null,
+      "content_hash": "sha256:55490f38495424b34d72aaa8ae229aef3e5fa57e61f7192d2534f795feda79ef",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-05T12:42:37.110066+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "セルフホスト型電子メール・カレンダープラットフォームであるZimbraの新たな脆弱性に関する情報が主題であるため。",
+        "tags": [
+          "パッチ"
+        ],
+        "importance": "高",
+        "urgency": "本日確認",
+        "summary": "Rapid7によると、Zimbra Collaboration Suiteのメールボックスが乗っ取られた場合、所有者がパスワードを変更した後も攻撃者が静かにアクセスを維持できる手法を含む複数の脆弱性が確認されました。同日、Zimbraはバージョン10.1.22をリリースしましたが、複数の脆弱性にはまだ公開された修正がないとされています。",
+        "financial_impact": "自社でZimbra Collaboration Suiteを運用・利用している場合に関係します。",
+        "recommended_actions": [
+          "該当するZimbra Collaboration Suiteの利用有無と稼働バージョン、外部露出の有無を確認する",
+          "ベンダー一次情報と最新のバージョンやパッチ・緩和策の適用状況を確認する"
+        ],
+        "reason": "重要度は、広く利用される可能性のあるセルフホスト型メール基盤の未修正を含む複数の脆弱性であり適用性評価の優先度が高いため「高」です。確認目安は、未パッチの脆弱性を含む複数の欠陥が詳細に報じられ迅速な初動要否の確認が必要なため「本日確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:793940aac370e01bc7e6aa55904d72a974ac078699284875ee6b300cb3b6e8e4",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+      "canonical_url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+      "published_at": "2026-12-04T16:08:57+09:00",
+      "fetched_at": "2026-12-05T12:39:01.311927+09:00",
+      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "raw_title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "raw_excerpt": null,
+      "content_hash": "sha256:6f7218378ee271a2c4d78fa0957c5d8f243de5ff8878978753ab501715b7c25f",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-05T12:42:53.538907+09:00",
+        "category": "規制・ガバナンス",
+        "category_version": "v1",
+        "category_reason": "英国政府による身代金支払い禁止という規制・政策方針の発表が主題であるため。",
+        "tags": [
+          "規制",
+          "ランサムウェア"
+        ],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "英国政府は、サイバー犯罪対策と資金源の断絶を目的とし、病院や地方自治体、学校などの公共セクターおよび重要インフラ（CNI）提供者に対し、ランサムウェアグループへの身代金支払いを禁止する方針を発表しました。これは今月発表予定の国家サイバー行動計画の一環となります。",
+        "financial_impact": "金融機関への直接的な関係は確認できず、他国における重要インフラ向け規制動向の参考情報にとどまります。",
+        "recommended_actions": [],
+        "reason": "重要度は、他国の公共セクターや重要インフラを対象とした政策・規制動向であり、直接的な金融機関固有のトリアージ根拠に乏しいため「低」です。確認目安は、具体的な短期対応の期限や国内の規制変更を示すものではなく知識更新が中心となるため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:7dc9a163ecc1c16278afc60d0a07b8cb736cfbf3783b3288ef8343cd1af9b2d1",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+      "published_at": "2026-12-04T13:19:14+09:00",
+      "fetched_at": "2026-12-05T12:39:01.311927+09:00",
+      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "raw_title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "raw_excerpt": null,
+      "content_hash": "sha256:42f629666afd07b071acb3248cd87c67f79910e77694f952b9809e3b8c81c991",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-05T12:43:10.251887+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "CISAのKEVカタログへ追加されたバックアッププラグインの脆弱性と実悪用が主題であるためです。",
+        "tags": [
+          "CVE",
+          "KEV",
+          "悪用確認済み",
+          "パッチ"
+        ],
+        "importance": "高",
+        "urgency": "今週確認",
+        "summary": "米CISAは木曜日、cPanelやWHM、Plesk向けAcronis Backupプラグインに影響する深刻なセキュリティ上の欠陥（CVE-2026-87887、CVSS 7.5）について、実悪用の証拠があるとしてKnown Exploited Vulnerabilities（KEV）カタログに追加しました。",
+        "financial_impact": "金融機関においてcPanelやWHM、Plesk向けの該当Acronis Backupプラグインを利用している場合に限り、適用性確認の対象となります。",
+        "recommended_actions": [
+          "cPanelおよびWHM、Plesk環境におけるAcronis Backupプラグインの利用有無と影響バージョンの保有・稼働状況を確認する",
+          "ベンダー一次情報および修正版・パッチ・緩和策の提供状況を確認する",
+          "該当プラグイン周辺のログを精査し、不正なアクセスや侵害の痕跡を確認する"
+        ],
+        "reason": "重要度は、CVSS 7.5の深刻度を持ちWebホスティング管理基盤のプラグインを標的とした実悪用が確認されており適用性評価の優先度が高いため「高」です。確認目安は、KEVへ追加された既存の掲載であり直近の新規追加対象には含まれないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    }
+  ]
+}
