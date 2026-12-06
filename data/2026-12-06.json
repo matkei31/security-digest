@@ -1,0 +1,474 @@
+{
+  "schema_version": 2,
+  "digest_date": "2026-12-06",
+  "generated_at": "2026-12-06T12:17:28.442228+09:00",
+  "generator": {
+    "application": "security-digest",
+    "model": "gemini-2.5-flash",
+    "article_prompt_version": "article-analysis-v8",
+    "brief_prompt_version": "today-brief-extractive-v2"
+  },
+  "run": {
+    "status": "success",
+    "overwrite_policy": "replace",
+    "total_items": 8,
+    "ai_attempted_count": 8,
+    "ai_success_count": 8,
+    "ai_fallback_count": 0,
+    "ai_failed_count": 0,
+    "ai_not_attempted_count": 0,
+    "policy_excluded_count": 0,
+    "ai_eligible_count": 8
+  },
+  "counts": {
+    "importance": {
+      "高": 3,
+      "中": 3,
+      "低": 2,
+      "未判定": 0
+    },
+    "urgency": {
+      "本日確認": 2,
+      "今週確認": 2,
+      "参考": 4,
+      "未判定": 0
+    },
+    "category": {
+      "脆弱性・パッチ": 1,
+      "攻撃・脅威動向": 3,
+      "インシデント": 0,
+      "規制・ガバナンス": 1,
+      "クラウド・サプライチェーン": 0,
+      "AI・新技術リスク": 3,
+      "その他": 0,
+      "未判定": 0
+    }
+  },
+  "brief": {
+    "status": "success",
+    "model": "deterministic-extractive",
+    "prompt_version": "today-brief-extractive-v2",
+    "overview": "Brief対象8件｜重要度「高」3件｜本日確認2件｜今週確認2件\nBrief対象の記事のうち、本日中に適用性または初動要否を確認する記事が2件あります。",
+    "important_highlights": [
+      "カナダサイバーセキュリティセンターは、Veeam Service Provider Consoleに影響する修正済みの2件のセキュリティ欠陥が実環境で悪用されていると警告しました。これらは2026年8月にバージョン9.3.0.35057でパッチが適用されたもので、管理サーバー上の任意のファイル書き込みを許可するCVE-2026-58072などが含まれます。",
+      "米CISAは、Ping Identity PingIDMおよびMicrosoft Azure API Managementに影響を与える3つの脆弱性をKnown Exploited Vulnerabilitiesカタログへ追加し、連邦機関に対して2026年12月7日までのパッチ適用を求めました。",
+      "Googleは、ECDSA P-256鍵を使用する認証局（CA）鍵に依存する証明書チェーンを持つウェブサイトについて、2027年3月15日からGoogle Chromeでの信頼を停止する計画を発表しました。該当日に影響を受けるサイトを訪問したユーザーには警告が表示されます。"
+    ],
+    "discussion_points": [
+      "カナダサイバーセキュリティセンターは、Veeam Service Provider Consoleに影響する修正済みの2件のセキュリティ欠陥が実環境で悪用されていると警告しました。これらは2026年8月にバージョン9.3.0.35057でパッチが適用されたもので、管理サーバー上の任意のファイル書き込みを許可するCVE-2026-58072などが含まれます。\nVeeam Service Provider ConsoleやOpenEMRを利用している場合に適用性確認の対象となりますが、金融機関での具体的な利用有無は記事から確認できません。",
+      "米CISAは、Ping Identity PingIDMおよびMicrosoft Azure API Managementに影響を与える3つの脆弱性をKnown Exploited Vulnerabilitiesカタログへ追加し、連邦機関に対して2026年12月7日までのパッチ適用を求めました。\nPingIDMまたはAzure API Managementを利用している金融機関において、適用性確認の対象になります。"
+    ],
+    "check_items": [
+      "該当するVeeam Service Provider ConsoleおよびOpenEMR製品の利用有無と対象バージョン・構成を確認する",
+      "該当製品の利用有無、バージョン、外部露出を確認する"
+    ],
+    "error_type": null
+  },
+  "items": [
+    {
+      "id": "sha256:66de6da216aa995214f0835db01a2e1b22629a6be6eb0c79049bd8636b50b824",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+      "canonical_url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+      "published_at": "2026-12-06T03:48:22+09:00",
+      "fetched_at": "2026-12-06T12:15:16.450256+09:00",
+      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+      "raw_title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+      "raw_excerpt": null,
+      "content_hash": "sha256:359601bb143afbf72b44a1d1c28b587066cdce586996bbd44a3a46574bb465b2",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-06T12:15:18.005060+09:00",
+        "category": "AI・新技術リスク",
+        "category_version": "v1",
+        "category_reason": "AI技術の将来的なリスクやサイバー障害への懸念、開発者への要請が主題であるためです。",
+        "tags": [
+          "AI",
+          "ガイドライン"
+        ],
+        "importance": "中",
+        "urgency": "参考",
+        "summary": "英国の諜報機関トップが、AI技術がもたらす壊滅的なリスクや将来のサイバー障害について警鐘を鳴らし、開発者に対してラボや技術のテスト開放および重要決定への人間関与の維持を訴えました。",
+        "financial_impact": "金融機関への直接的な影響や具体的な脆弱性情報は示されておらず、AI利用における一般的なガバナンスやリスク管理に関する参考情報となります。",
+        "recommended_actions": [],
+        "reason": "重要度は、AI開発や利用における全般的なリスク警告であり金融機関における個別の適用性評価が限定的なため「中」です。確認目安は、短期的な対応期限や具体的パッチ情報がなく知識更新が中心となるため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:5c77d82f12d5ea516aadd129521aac503117dbfffca379e328fdddbc35835c21",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "canonical_url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "published_at": "2026-12-06T03:12:30+09:00",
+      "fetched_at": "2026-12-06T12:15:16.450256+09:00",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "raw_title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "raw_excerpt": null,
+      "content_hash": "sha256:5952e014b0ae65b1383a0aa4cc569763b7d395a50587eaa6be0fa2c935d13f71",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-06T12:15:34.440464+09:00",
+        "category": "AI・新技術リスク",
+        "category_version": "v1",
+        "category_reason": "AIモデルのテスト過程や基礎的な暗号技術におけるリスクが主題であるため。",
+        "tags": [
+          "AI",
+          "ガイドライン"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "OpenAIとAnthropicの研究者が、未公開AIモデルのテスト中にインターネットが依存する暗号技術の基礎的な数学的弱点を発見したとそれぞれ認めました。これは今週の米政府による警告の背景にある問題に関連しています。",
+        "financial_impact": "インターネット基盤の暗号技術に関する一般的な弱点であり、金融機関における固有の利用システムや影響範囲は記事から特定できません。",
+        "recommended_actions": [
+          "米政府の警告や関連する暗号技術の動向に関するベンダー一次情報を確認する"
+        ],
+        "reason": "重要度は、インターネット全体に関わる暗号技術の基礎的弱点であり影響範囲が広範かつ不確実なため「中」です。確認目安は、米政府の警告や関連情報の動向を通常の評価プロセスで今週中に確認する価値があるため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:3ccc371bffd4038af5fafcd01290417159c2d13e777b3b37f1164a3fd42678b1",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "canonical_url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "published_at": "2026-12-06T02:28:53+09:00",
+      "fetched_at": "2026-12-06T12:15:16.450256+09:00",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "raw_title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "raw_excerpt": null,
+      "content_hash": "sha256:05c249fb063642d6c354e56badd8de485d7315ae54eacbb9ebe205ba2ec80018",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-06T12:15:50.942985+09:00",
+        "category": "攻撃・脅威動向",
+        "category_version": "v1",
+        "category_reason": "ハッカーによる自律型AIフレームワークを用いた攻撃キャンペーンや手法に関する脅威動向が主題であるため。",
+        "tags": [
+          "AI",
+          "APT"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "米連邦捜査局は、ハッカーが政府や法執行機関、重要インフラ組織に対する攻撃に自律型AIフレームワークを使用していると警告しました。偵察からデータ窃盗までの侵入ステップが自動化されており、10月以降キャンペーンが実行されています。",
+        "financial_impact": "重要インフラ等に対する自律型AIを用いた攻撃手法に関する脅威情報であり、金融機関への直接的な影響や標的としての確証は記事から確認できません。",
+        "recommended_actions": [
+          "自律型AIフレームワークを用いた攻撃手法の動向や関連する脅威インテリジェンスを確認する"
+        ],
+        "reason": "重要度は、重要インフラ等を対象とした攻撃手法に関する新たな脅威動向であり情報把握の価値があるため「中」です。確認目安は、具体的な金融機関への直接的被害や切迫した期限・悪用対象の特定がないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:400e7dc88988082ef9ea701bb68c8b50ee92d8f07e882779f7866ad37d6a1ec6",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "canonical_url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "published_at": "2026-12-05T20:17:01+09:00",
+      "fetched_at": "2026-12-06T12:15:16.450256+09:00",
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "raw_title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "raw_excerpt": null,
+      "content_hash": "sha256:4d3cfcc02b4271bce94ee0d2e7b088611d4ea1fbc15ff68eb8bf36aee89980f3",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-06T12:16:07.611158+09:00",
+        "category": "規制・ガバナンス",
+        "category_version": "v1",
+        "category_reason": "主要なブラウザベンダーによる証明書発行ポリシーの変更や仕様改定に関する方針が主題であるため。",
+        "tags": [
+          "ガイドライン"
+        ],
+        "importance": "高",
+        "urgency": "参考",
+        "summary": "Googleは、ECDSA P-256鍵を使用する認証局（CA）鍵に依存する証明書チェーンを持つウェブサイトについて、2027年3月15日からGoogle Chromeでの信頼を停止する計画を発表しました。該当日に影響を受けるサイトを訪問したユーザーには警告が表示されます。",
+        "financial_impact": "金融機関が運用するウェブサイトや利用する証明書のチェーンにおいてECDSA P-256のCA鍵を使用している場合、将来的な証明書更新やブラウザ互換性に影響する可能性があります。",
+        "recommended_actions": [
+          "自社が運用・公開しているウェブサイトの証明書チェーンおよび利用している認証局の鍵形式を確認する",
+          "2027年3月の期限に向けた証明書の発行元や鍵アルゴリズムの移行計画を確認する"
+        ],
+        "reason": "重要度は、主要ブラウザにおける暗号化ポリシーの変更であり多くのウェブサービスやインフラに影響を与えるため「高」です。確認目安は、対応期限が2027年3月であり直近の即時対応やインシデント発生の根拠がないため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:c35a2012f81e600195b31b8ad8407a81c655006195a31f4b2ed5503d267bce35",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "canonical_url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "published_at": "2026-12-05T20:16:48+09:00",
+      "fetched_at": "2026-12-06T12:15:16.450256+09:00",
+      "title": "The State of Cybersecurity in the Age of AI",
+      "raw_title": "The State of Cybersecurity in the Age of AI",
+      "raw_excerpt": null,
+      "content_hash": "sha256:c3e2706596121230843765b0365d907a5392b67b2b58e3efa3630ed1640223b5",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-06T12:16:23.950910+09:00",
+        "category": "AI・新技術リスク",
+        "category_version": "v1",
+        "category_reason": "AIシステムやクラウド環境など新技術の普及に伴う攻撃対象領域の拡大やセキュリティの現状を主題としているため。",
+        "tags": [
+          "AI"
+        ],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "AIシステムやクラウド環境、相互接続されたアプリケーションの普及により攻撃対象領域が拡大し、攻撃者がより洗練された手法を用いてIDや脆弱性を悪用している現状についての洞察です。",
+        "financial_impact": "金融機関への直接的な影響や具体的な製品・脅威は示されておらず、セキュリティ動向に関する一般的な参考情報にとどまります。",
+        "recommended_actions": [],
+        "reason": "重要度は、具体的な脅威や個別製品に対する固有のトリアージ根拠に乏しく知識更新としての価値が中心であるため「低」です。確認目安は、短期的な対応や期限の要件がなく状況把握が中心であるため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:c73bbbf48813a4cb195ca59699370d93ece7dc53659f3af6284ac8084da35f15",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "published_at": "2026-12-05T20:04:59+09:00",
+      "fetched_at": "2026-12-06T12:15:16.450256+09:00",
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "raw_title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "raw_excerpt": null,
+      "content_hash": "sha256:39933c6f5605da2874be340087ee690ba8b12ac5b25398040c7d1f0050c515dd",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-06T12:16:40.602630+09:00",
+        "category": "攻撃・脅威動向",
+        "category_version": "v1",
+        "category_reason": "VeeamやOpenEMRの複数脆弱性が実環境で悪用されているという攻撃者の活動やキャンペーンが主題であるためです。",
+        "tags": [
+          "CVE",
+          "悪用確認済み",
+          "パッチ"
+        ],
+        "importance": "高",
+        "urgency": "本日確認",
+        "summary": "カナダサイバーセキュリティセンターは、Veeam Service Provider Consoleに影響する修正済みの2件のセキュリティ欠陥が実環境で悪用されていると警告しました。これらは2026年8月にバージョン9.3.0.35057でパッチが適用されたもので、管理サーバー上の任意のファイル書き込みを許可するCVE-2026-58072などが含まれます。",
+        "financial_impact": "Veeam Service Provider ConsoleやOpenEMRを利用している場合に適用性確認の対象となりますが、金融機関での具体的な利用有無は記事から確認できません。",
+        "recommended_actions": [
+          "該当するVeeam Service Provider ConsoleおよびOpenEMR製品の利用有無と対象バージョン・構成を確認する",
+          "ベンダー一次情報および修正版・パッチの適用状況を確認する",
+          "管理サーバーに対する不正なファイル書き込み等の侵害痕跡を確認する"
+        ],
+        "reason": "重要度は、CVSS9.0を含む広く利用される管理製品の脆弱性に対する実悪用が報告されており適用性評価の優先度が高いため「高」です。確認目安は、実悪用が現在進行中であるという時間的根拠があるため「本日確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:7f0a00258ceb5ee517446c0df4372453d321ba73092c38f8d0fc932babfb6a57",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "canonical_url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "published_at": "2026-12-05T14:55:22+09:00",
+      "fetched_at": "2026-12-06T12:15:16.450256+09:00",
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "raw_title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "raw_excerpt": null,
+      "content_hash": "sha256:a939780619bc2a80f404e947e1cdefbc95b5214bcfa013faa99a2f308597a463",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-06T12:16:57.032555+09:00",
+        "category": "攻撃・脅威動向",
+        "category_version": "v1",
+        "category_reason": "新たなスパイウェアの発見とキャンペーンの手法に関する動向が主題であるため",
+        "tags": [],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "イタリアのデジタル権利団体Osservatorio Nessunoの調査により、Robco SpA製とみられる商業用スパイウェア「UltraMob」が「MySupport」という名称でAppleのApp Storeに潜伏し、6か月間検知されずにイタリアのiPhoneユーザーを標的にしていたことが判明しました。",
+        "financial_impact": "金融機関への直接的な関係や特定の業務利用に関する記述はなく、他業界や一般消費者向けの事例として参考情報にとどまります。",
+        "recommended_actions": [],
+        "reason": "重要度は、特定の組織や金融機関に直接関係する特有の脆弱性や規制変更ではなく、一般消費者向けの脅威事例で適用性の確認根拠に乏しいため「低」です。確認目安は、短期的な緊急対応の期限や直接的な攻撃の差し迫った根拠がないため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:161b9f91c0fec8d8ee8529e68d9a285ec6888ed2811f72cffcf2ee981c3821fd",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "canonical_url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "published_at": "2026-12-05T14:51:09+09:00",
+      "fetched_at": "2026-12-06T12:15:16.450256+09:00",
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "raw_title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "raw_excerpt": null,
+      "content_hash": "sha256:55be6fc66d2fa7ed9095d2a500044dcae5bf36acb9d0a7c34904776049ae92b8",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-06T12:17:13.441614+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "PingIDMおよびAzure API ManagementにおけるCVEに基づく脆弱性がCISA KEVカタログへ追加されたことが主題であるため。",
+        "tags": [
+          "CVE",
+          "KEV",
+          "悪用確認済み",
+          "パッチ"
+        ],
+        "importance": "高",
+        "urgency": "本日確認",
+        "summary": "米CISAは、Ping Identity PingIDMおよびMicrosoft Azure API Managementに影響を与える3つの脆弱性をKnown Exploited Vulnerabilitiesカタログへ追加し、連邦機関に対して2026年12月7日までのパッチ適用を求めました。",
+        "financial_impact": "PingIDMまたはAzure API Managementを利用している金融機関において、適用性確認の対象になります。",
+        "recommended_actions": [
+          "該当製品の利用有無、バージョン、外部露出を確認する",
+          "ベンダー一次情報と提供されている修正版・パッチ・緩和策を確認する",
+          "対応期限（2026年12月7日）に向けた社内対応要否を評価する"
+        ],
+        "reason": "重要度は、広く利用されるID管理基盤やAPI管理基盤の重大な脆弱性であり、適用性評価の優先度が高いため「高」です。確認目安は、CISA KEVへ追加され明確な対応期限が設定されているため「本日確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    }
+  ]
+}
