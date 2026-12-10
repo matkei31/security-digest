@@ -1,0 +1,1209 @@
+{
+  "schema_version": 2,
+  "digest_date": "2026-12-10",
+  "generated_at": "2026-12-10T19:30:10.726561+09:00",
+  "generator": {
+    "application": "security-digest",
+    "model": "gemini-2.5-flash",
+    "article_prompt_version": "article-analysis-v8",
+    "brief_prompt_version": "today-brief-extractive-v2"
+  },
+  "run": {
+    "status": "success",
+    "overwrite_policy": "replace",
+    "total_items": 21,
+    "ai_attempted_count": 18,
+    "ai_success_count": 18,
+    "ai_fallback_count": 0,
+    "ai_failed_count": 0,
+    "ai_not_attempted_count": 0,
+    "policy_excluded_count": 3,
+    "ai_eligible_count": 18
+  },
+  "counts": {
+    "importance": {
+      "高": 9,
+      "中": 4,
+      "低": 5,
+      "未判定": 0
+    },
+    "urgency": {
+      "本日確認": 7,
+      "今週確認": 6,
+      "参考": 5,
+      "未判定": 0
+    },
+    "category": {
+      "脆弱性・パッチ": 12,
+      "攻撃・脅威動向": 3,
+      "インシデント": 2,
+      "規制・ガバナンス": 0,
+      "クラウド・サプライチェーン": 0,
+      "AI・新技術リスク": 0,
+      "その他": 1,
+      "未判定": 0
+    }
+  },
+  "brief": {
+    "status": "success",
+    "model": "deterministic-extractive",
+    "prompt_version": "today-brief-extractive-v2",
+    "overview": "Brief対象18件｜重要度「高」9件｜本日確認7件｜今週確認6件\nBrief対象の記事のうち、本日中に適用性または初動要否を確認する記事が7件あります。",
+    "important_highlights": [
+      "Apache HTTP ServerのHTTP/2モジュールに、リモートからメモリ破壊や子プロセスのクラッシュ、およびリモートコード実行を引き起こす可能性のある重大な欠陥が確認されました。HTTP/2が有効であり、かつクライアントアドレスの逆引き（リバースDNSルックアップ）を行うサーバーが影響を受け、修正版のバージョン2.4.72が公開されました。",
+      "Previdianの脅威インテリジェンスによると、Ivanti IT Service Management（ITSM）のパッチ公開からわずか1日後、任意のコード実行を狙った悪用試行がグローバルなハニーポットネットワークで観測されました。",
+      "F5は、BIG-IP Access Policy ManagerやAI Guardrailsなどに関連する2件の脆弱性が実悪用を受けていると警告しました。そのうち1件のCVE-2026-144435は、AI Guardrails等のWebインターフェースに影響を与えます。"
+    ],
+    "discussion_points": [
+      "Apache HTTP ServerのHTTP/2モジュールに、リモートからメモリ破壊や子プロセスのクラッシュ、およびリモートコード実行を引き起こす可能性のある重大な欠陥が確認されました。HTTP/2が有効であり、かつクライアントアドレスの逆引き（リバースDNSルックアップ）を行うサーバーが影響を受け、修正版のバージョン2.4.72が公開されました。\nApache HTTP Serverを運用し、かつHTTP/2とリバースDNS引き当てを有効にしているシステムを利用している場合に関係します。",
+      "Previdianの脅威インテリジェンスによると、Ivanti IT Service Management（ITSM）のパッチ公開からわずか1日後、任意のコード実行を狙った悪用試行がグローバルなハニーポットネットワークで観測されました。\nIvanti ITSM製品を利用している場合に限り、適用性確認の対象となります。"
+    ],
+    "check_items": [
+      "該当するApache HTTP ServerのバージョンとHTTP/2およびリバースDNS引き当ての設定有無を確認する",
+      "Ivanti ITSMの利用有無・バージョンおよび外部露出状況を確認する"
+    ],
+    "error_type": null
+  },
+  "items": [
+    {
+      "id": "sha256:427d1018360b91a14f2aea5f0cb7582118ccf8698d1d9329a8e5797873dc0d1e",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+      "canonical_url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+      "published_at": "2026-12-10T16:40:54+09:00",
+      "fetched_at": "2026-12-10T19:24:40.938917+09:00",
+      "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+      "raw_title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+      "raw_excerpt": null,
+      "content_hash": "sha256:cb1c43b5768543d8c1a6f8f76fa9bb17d4523486edee8332bdd4180709ddea86",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-10T19:24:42.687771+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "シスコのメールゲートウェイ製品における脆弱性と悪用の警告が主題であるため。",
+        "tags": [
+          "CVE",
+          "悪用確認済み",
+          "パッチ"
+        ],
+        "importance": "高",
+        "urgency": "今週確認",
+        "summary": "シスコは、セキュアメールゲートウェイに存在するCVE-2026-131530について警告を発しました。認証不要の遠隔攻撃者がルート権限で任意のコードを実行できる脆弱性であり、実悪用が確認されています。",
+        "financial_impact": "金融機関においてシスコ製セキュアメールゲートウェイ製品を利用している場合に限り、適用性確認の対象となります。",
+        "recommended_actions": [
+          "該当するシスコ製メールゲートウェイ製品の利用有無と対象バージョン・外部露出を確認する",
+          "ベンダー一次情報および修正版・パッチの提供状況を確認し対応要否を評価する"
+        ],
+        "reason": "重要度は、認証不要でルート権限の任意のコードを実行可能であり、広く利用されるメールゲートウェイ製品の重大な脆弱性で適用性評価の優先度が高いため「高」です。確認目安は、確認済みのCVEに対する直近のKEV新規追加には含まれないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:162952dfcef95f7afa2a19df0584cea62573fe067cb48446b59f8cc5c8814750",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "canonical_url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "published_at": "2026-12-10T16:27:01+09:00",
+      "fetched_at": "2026-12-10T19:24:40.938917+09:00",
+      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+      "raw_title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+      "raw_excerpt": null,
+      "content_hash": "sha256:55fecec6101ea0750d9c6a402a53aa4574a93108c48201fed49291566291c117",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-10T19:24:59.369536+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "Apache HTTP ServerのHTTP/2モジュールに存在する重大な脆弱性とパッチリリースが主題であるため。",
+        "tags": [
+          "パッチ"
+        ],
+        "importance": "高",
+        "urgency": "本日確認",
+        "summary": "Apache HTTP ServerのHTTP/2モジュールに、リモートからメモリ破壊や子プロセスのクラッシュ、およびリモートコード実行を引き起こす可能性のある重大な欠陥が確認されました。HTTP/2が有効であり、かつクライアントアドレスの逆引き（リバースDNSルックアップ）を行うサーバーが影響を受け、修正版のバージョン2.4.72が公開されました。",
+        "financial_impact": "Apache HTTP Serverを運用し、かつHTTP/2とリバースDNS引き当てを有効にしているシステムを利用している場合に関係します。",
+        "recommended_actions": [
+          "該当するApache HTTP ServerのバージョンとHTTP/2およびリバースDNS引き当ての設定有無を確認する",
+          "バージョン2.4.72へのアップデートやベンダー一次情報のパッチ・緩和策を確認する"
+        ],
+        "reason": "重要度は、広く利用されるWebサーバーの重大なリモートコード実行の脆弱性であり適用性評価の優先度が高いため「高」です。確認目安は、修正版のパッチが公開され直ちに対応要否を判断する合理的根拠があるため「本日確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:db4fe53b2c017818b379b70e6e48aa4158fd185dc5893853f147d456d148be9d",
+      "source_id": "jpcert_cc",
+      "source_name": "JPCERT/CC",
+      "source_type": "CERT・注意喚起",
+      "source_tier": "Tier 1",
+      "collection_method": "rss",
+      "language": "ja",
+      "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
+      "canonical_url": "https://www.jpcert.or.jp/at/2026/at260039.html",
+      "published_at": "2026-12-10T15:56:00+09:00",
+      "fetched_at": "2026-12-10T19:24:40.938917+09:00",
+      "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (公開)",
+      "raw_title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (公開)",
+      "raw_excerpt": null,
+      "content_hash": "sha256:31ac9e3850181eedcd3c13fe2dd73e8051b2f21f5c6ab70a9f2e8190f3baf9f4",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "feed_summary",
+        "effective_mode": "metadata_only",
+        "ai_eligible": false,
+        "downgrade_reason": "output_length_violation",
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "not_attempted",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": null,
+        "category": null,
+        "category_version": "v1",
+        "category_reason": null,
+        "tags": [],
+        "importance": null,
+        "urgency": null,
+        "summary": null,
+        "financial_impact": null,
+        "recommended_actions": [],
+        "reason": null,
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": [
+          {
+            "cve_id": "CVE-2026-142748",
+            "nvd": {
+              "status": "found",
+              "retrieval": "live",
+              "fetched_at": "2026-12-10T10:24:40Z",
+              "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+              "vuln_status": "Analyzed",
+              "published_at": "2026-12-08T18:23:30Z",
+              "last_modified_at": "2026-12-10T05:19:50Z",
+              "cvss": {
+                "version": "3.1",
+                "base_score": 9.8,
+                "base_severity": "CRITICAL",
+                "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                "source": "secure@microsoft.com",
+                "type": "Secondary"
+              }
+            },
+            "kev": {
+              "status": "listed",
+              "retrieval": "live",
+              "fetched_at": "2026-12-10T10:24:40Z",
+              "date_added": "2026-12-09"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "sha256:5e3949c17f0120aafc77a22f35454687de25ece702173e0000727fd475683309",
+      "source_id": "jpcert_cc",
+      "source_name": "JPCERT/CC",
+      "source_type": "CERT・注意喚起",
+      "source_tier": "Tier 1",
+      "collection_method": "rss",
+      "language": "ja",
+      "url": "https://www.jpcert.or.jp/at/2026/at260036.html",
+      "canonical_url": "https://www.jpcert.or.jp/at/2026/at260036.html",
+      "published_at": "2026-12-10T15:50:00+09:00",
+      "fetched_at": "2026-12-10T19:24:40.938917+09:00",
+      "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起  (更新)",
+      "raw_title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起  (更新)",
+      "raw_excerpt": null,
+      "content_hash": "sha256:c75b53824d1cb23ab504a2647e6c42e3a975f023b532cc845145e28d0c5593b6",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "feed_summary",
+        "effective_mode": "metadata_only",
+        "ai_eligible": false,
+        "downgrade_reason": "output_length_violation",
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "not_attempted",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": null,
+        "category": null,
+        "category_version": "v1",
+        "category_reason": null,
+        "tags": [],
+        "importance": null,
+        "urgency": null,
+        "summary": null,
+        "financial_impact": null,
+        "recommended_actions": [],
+        "reason": null,
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": [
+          {
+            "cve_id": "CVE-2026-125615",
+            "nvd": {
+              "status": "found",
+              "retrieval": "live",
+              "fetched_at": "2026-12-10T10:24:40Z",
+              "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+              "vuln_status": "Deferred",
+              "published_at": "2026-12-01T08:17:13Z",
+              "last_modified_at": "2026-12-09T09:18:11Z",
+              "cvss": {
+                "version": "4.0",
+                "base_score": 9.3,
+                "base_severity": "CRITICAL",
+                "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                "source": "vultures@jpcert.or.jp",
+                "type": "Secondary"
+              }
+            },
+            "kev": {
+              "status": "not_listed",
+              "retrieval": "live",
+              "fetched_at": "2026-12-10T10:24:40Z",
+              "date_added": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "sha256:37d2927d0d8237573a14c7464723db51d43034c756ac582202d9a98c8bc4b1f2",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+      "canonical_url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+      "published_at": "2026-12-10T15:41:22+09:00",
+      "fetched_at": "2026-12-10T19:24:40.938917+09:00",
+      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+      "raw_title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+      "raw_excerpt": null,
+      "content_hash": "sha256:dd71b9dd8a6c83c958b2e8c0a6d5d20a00e35baf1c0fb7cca530754f3cfb0d4d",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-10T19:25:48.882877+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "Ivanti ITSM製品における脆弱性を標的とした攻撃観測が主題であるため。",
+        "tags": [
+          "ゼロデイ",
+          "悪用確認済み",
+          "パッチ"
+        ],
+        "importance": "高",
+        "urgency": "本日確認",
+        "summary": "Previdianの脅威インテリジェンスによると、Ivanti IT Service Management（ITSM）のパッチ公開からわずか1日後、任意のコード実行を狙った悪用試行がグローバルなハニーポットネットワークで観測されました。",
+        "financial_impact": "Ivanti ITSM製品を利用している場合に限り、適用性確認の対象となります。",
+        "recommended_actions": [
+          "Ivanti ITSMの利用有無・バージョンおよび外部露出状況を確認する",
+          "ベンダーから提供されているパッチおよび一次情報を確認し対応要否を評価する",
+          "HTTP POSTリクエストなどによる不正なアクセスの痕跡がないかログを監視する"
+        ],
+        "reason": "重要度は、CVSS 10.0の重大なリモートコード実行の欠陥であり適用性評価の優先度が高いため「高」です。確認目安は、パッチ公開直後から実悪用が観測され進行中の時間的根拠があるため「本日確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:dfc768aefd1c474599c52840415788874406fa0be5a4be488e8bd8ce39b34fd3",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "canonical_url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "published_at": "2026-12-10T15:25:53+09:00",
+      "fetched_at": "2026-12-10T19:24:40.938917+09:00",
+      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "raw_title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "raw_excerpt": null,
+      "content_hash": "sha256:ba38736db7aee3d35215f8f5872e13335ed66037ea6a8cc3a8133075f5510855",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-10T19:26:05.428455+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "F5製品における実悪用中の脆弱性およびパッチ情報が主題であるため。",
+        "tags": [
+          "CVE",
+          "悪用確認済み",
+          "パッチ",
+          "AI"
+        ],
+        "importance": "高",
+        "urgency": "本日確認",
+        "summary": "F5は、BIG-IP Access Policy ManagerやAI Guardrailsなどに関連する2件の脆弱性が実悪用を受けていると警告しました。そのうち1件のCVE-2026-144435は、AI Guardrails等のWebインターフェースに影響を与えます。",
+        "financial_impact": "F5のBIG-IPや該当するAI関連製品を業務で利用している場合に、適用性確認の対象となります。",
+        "recommended_actions": [
+          "該当するF5製品およびバージョンの利用有無・外部露出を確認する",
+          "ベンダー一次情報と修正版・パッチ・緩和策の確認を行う",
+          "悪用・侵害痕跡の有無を確認する"
+        ],
+        "reason": "重要度は、実悪用が確認された広範に利用されるF5製品群の重大な脆弱性であり適用性評価の優先度が高いため「高」です。確認目安は、実悪用が現在進行中であるという明確な時間的根拠があるため「本日確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:35c3cef3576b1f692dfe3f92d70c26948baff9d387d3f81798466e1ec48723a2",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "published_at": "2026-12-10T15:20:08+09:00",
+      "fetched_at": "2026-12-10T19:24:40.938917+09:00",
+      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+      "raw_title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+      "raw_excerpt": null,
+      "content_hash": "sha256:872f5c50a1b819584fee629565b887241e23d80b0af8fcef99b04eed5b76ce6d",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-10T19:26:21.849189+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "CVEで追跡される製品の脆弱性とセキュリティ更新（パッチ）の公開が主題であるため。",
+        "tags": [
+          "CVE",
+          "悪用確認済み",
+          "パッチ"
+        ],
+        "importance": "高",
+        "urgency": "本日確認",
+        "summary": "Ciscoは、Secure Email Gatewayに影響する深刻な脆弱性（CVE-2026-131530）に対してセキュリティ更新を公開しました。本脆弱性は、Anti-Spamエンジンにおけるコードインジェクションの欠陥で、認証不要の遠隔攻撃者がシステムへの完全なrootアクセスを獲得可能になるものであり、実悪用が確認されています。",
+        "financial_impact": "Cisco Secure Email Gatewayを利用している金融機関において適用性評価の対象となります。",
+        "recommended_actions": [
+          "該当製品の利用有無と対象バージョン・外部露出を確認する",
+          "ベンダー一次情報と修正版・パッチの適用状況を確認する"
+        ],
+        "reason": "重要度は、認証不要でフルrootアクセスに繋がり実悪用が確認されている広く利用されるゲートウェイ製品の重大な脆弱性であり、適用性評価の優先度が高いため「高」です。確認目安は、実悪用が現在進行中であり緊急のセキュリティ更新が公開されているため「本日確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:db42679e286b9a775b33a321265d003ec40d947e041a2af37fcf02eb7ecc3be9",
+      "source_id": "cisco_talos",
+      "source_name": "Cisco Talos",
+      "source_type": "脅威インテリジェンス",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+      "canonical_url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+      "published_at": "2026-12-10T09:22:19+09:00",
+      "fetched_at": "2026-12-10T19:24:40.938917+09:00",
+      "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+      "raw_title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+      "raw_excerpt": null,
+      "content_hash": "sha256:44dedee6c9f2e0fa6624090289f4ccaa712cb9625cb71dc6e5d7ffb9206abe7e",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "metadata_only",
+        "effective_mode": "metadata_only",
+        "ai_eligible": false,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "not_attempted",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": null,
+        "category": null,
+        "category_version": "v1",
+        "category_reason": null,
+        "tags": [],
+        "importance": null,
+        "urgency": null,
+        "summary": null,
+        "financial_impact": null,
+        "recommended_actions": [],
+        "reason": null,
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:b002c16f890f4bcfc5e78c3e67da37d942597bc643820b39ef680a90ae54586a",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
+      "canonical_url": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
+      "published_at": "2026-12-10T08:00:00+09:00",
+      "fetched_at": "2026-12-10T19:24:40.938917+09:00",
+      "title": "The Hidden Cost of Bias in Cybersecurity",
+      "raw_title": "The Hidden Cost of Bias in Cybersecurity",
+      "raw_excerpt": null,
+      "content_hash": "sha256:217f4f790b1823208f626b3e761b1acdd1bf6b062d690610c3154386e6817233",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-10T19:26:38.401889+09:00",
+        "category": "その他",
+        "category_version": "v1",
+        "category_reason": "特定の脆弱性やインシデントではなく、セキュリティ運用のバイオや優先順位付けに関する一般的な課題を論じているため。",
+        "tags": [],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "不完全なテレメトリや未検証の制御、ヘッドラインに偏った優先順位付けがセキュリティチームに誤った確信を与え、組織が直面するリスクからリソースをそらしてしまう原因になると指摘しています。",
+        "financial_impact": "具体的な製品やインシデントに関する言及がなく、金融機関への直接的な関係は確認できないため、組織的な参考情報にとどまります。",
+        "recommended_actions": [],
+        "reason": "重要度は、具体的な脆弱性や脅威ではなく一般的なセキュリティ運用の啓発記事であり固有のトリアージ根拠に乏しいため「低」です。確認目安は、短期対応を要する具体的期限やイベントがなく知識更新が中心となるため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:be42a82a217addd4a94f90ec3268a65302bf4964fd0267408b94f87db91184a6",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+      "canonical_url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+      "published_at": "2026-12-10T02:28:54+09:00",
+      "fetched_at": "2026-12-10T19:24:40.938917+09:00",
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "raw_title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "raw_excerpt": null,
+      "content_hash": "sha256:788d57530a0c659fe997c18eb924a72fc06884fc719a215c278c0b0b67cfa9b3",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-10T19:26:54.791876+09:00",
+        "category": "攻撃・脅威動向",
+        "category_version": "v1",
+        "category_reason": "特定の国家支援型ハッカーグループによるサイバー諜報活動と攻撃キャンペーンが主題であるため。",
+        "tags": [
+          "APT"
+        ],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "エネルギー、防衛、政府、航空組織を標的としたロシアに関連するサイバー諜報キャンペーンの詳細が明らかになりました。Caspian Ravenと呼ばれるこの活動は、中央アジアやコーカサス地域の複数の国の組織を標的にしています。",
+        "financial_impact": "金融機関への直接的な関係は確認できず、他業界を標的とした地政学的なサイバー諜報活動として参考情報にとどまります。",
+        "recommended_actions": [],
+        "reason": "重要度は、エネルギーや防衛等の特定セクターを標的とした他業界のサイバー諜報活動であり金融機関との直接的関係に乏しいため「低」です。確認目安は、短期的な対応期限や自社に直接適用すべき具体的なアクションの記述がないため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:1a1029b73a8d63e735141a321c1df785e5d431b2345544b441a3024628972c39",
+      "source_id": "ipa",
+      "source_name": "IPA",
+      "source_type": "CERT・注意喚起",
+      "source_tier": "Tier 1",
+      "collection_method": "rss",
+      "language": "ja",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
+      "canonical_url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
+      "published_at": "2026-12-10T00:00:00+09:00",
+      "fetched_at": "2026-12-10T19:24:40.938917+09:00",
+      "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
+      "raw_title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
+      "raw_excerpt": null,
+      "content_hash": "sha256:f2a1300b626a1dee87e017c1b7ca5f4c850d6f13e2c8b5a10bdbf32ed996e9bf",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "feed_summary",
+        "effective_mode": "feed_summary",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-10T19:27:11.077891+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "Microsoft製品の定期的な脆弱性対策に関する注意喚起が主題であるため。",
+        "tags": [
+          "パッチ"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "IPAは、2026年12月のMicrosoft製品に関する脆弱性対策情報を更新し、注意喚起を実施しました。",
+        "financial_impact": "金融機関においてMicrosoft製品を利用している場合に、対象製品の確認および適用性評価の対象となります。",
+        "recommended_actions": [
+          "対象となるMicrosoft製品の利用有無とバージョンを確認する",
+          "ベンダー一次情報に基づきパッチ適用や対応要否を評価する"
+        ],
+        "reason": "重要度は、広く利用されるMicrosoft製品の定期的な脆弱性情報であり適用性評価の対象となるため「中」です。確認目安は、定期的なパッチ公開に伴う通常の手順での確認が必要であるため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:180c455b0154719c0f3fe22422fca3178bbb0b180a4d1641c025ebf7ad32cc0e",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "canonical_url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "published_at": "2026-12-09T23:54:01+09:00",
+      "fetched_at": "2026-12-10T19:24:40.938917+09:00",
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "raw_title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "raw_excerpt": null,
+      "content_hash": "sha256:cdb673b97579a8389b99f493e66f70eb38d196d1124d15d1a8cecaedefe86e8b",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-10T19:27:27.580637+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "GNU C LibraryにおけるCVEが付与された脆弱性とその修正パッチに関する情報が主題であるため。",
+        "tags": [
+          "CVE",
+          "パッチ"
+        ],
+        "importance": "高",
+        "urgency": "今週確認",
+        "summary": "GNU C Libraryに2000年11月から存在する欠陥により、ローカル攻撃者がsetuidプログラムを介して特権を昇格させるおそれがあります。UbuntuおよびDebianなどの主要Linuxディストリビューションに影響し、すでに修正パッケージが提供されています。",
+        "financial_impact": "UbuntuやDebianなどの対象バージョンのLinuxディストリビューションを利用しているサーバー環境がある場合に関係します。",
+        "recommended_actions": [
+          "該当するglibcのバージョンおよび対象OSの利用有無・稼働状況を棚卸しする",
+          "ベンダー一次情報の修正版・パッチの適用状況を確認し対応要否を評価する"
+        ],
+        "reason": "重要度は、多くのLinux環境で利用される基本ライブラリの特権昇格の脆弱性で適用性評価の優先度が高いため「高」です。確認目安は、修正パッケージがすでに提供されており直近のKEV新規追加や切迫した実悪用の時間的根拠がないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:6796bc275394c3357d7980cff01c35bffa7a9d65f6683aec72c6af2c170f108e",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+      "canonical_url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+      "published_at": "2026-12-09T23:27:04+09:00",
+      "fetched_at": "2026-12-10T19:24:40.938917+09:00",
+      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "raw_title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "raw_excerpt": null,
+      "content_hash": "sha256:9207a2f2dce2f0e43c4ba7d22cf59332bac6fa12a96bf4a352a2be574835de92",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-10T19:27:43.987464+09:00",
+        "category": "攻撃・脅威動向",
+        "category_version": "v1",
+        "category_reason": "産業用制御システムを標的とした新しいマルウェアや攻撃キャンペーンに関する動向が主題であるためです。",
+        "tags": [],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "水・下水、石油・ガス、製造業などの分野でインターネットに露出しているロックウェル・オートメーション製PLCを標的とし、警報や安全設定を変更する産業用制御システム向けマルウェア「TURNTAG」が発見されました。",
+        "financial_impact": "金融機関への直接的な関係は確認できず、他業界のインフラを標的とした産業用制御システム向け脅威事例として参考情報にとどまります。",
+        "recommended_actions": [],
+        "reason": "重要度は、水・製造業等の産業用制御システムを標的とした攻撃であり金融機関との直接的関係が限定的なため「低」です。確認目安は、短期的な対応期限や自社への直接的影響を示す情報がないため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:2f203a3eca6812756f18d78f551845320af217c747769557d63cd2368efc8b83",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
+      "canonical_url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
+      "published_at": "2026-12-09T23:23:45+09:00",
+      "fetched_at": "2026-12-10T19:24:40.938917+09:00",
+      "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
+      "raw_title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
+      "raw_excerpt": null,
+      "content_hash": "sha256:0ae2226c09e8a83d0b3939839096e0d61a3ab6583c7df5945016a75e5681b4ce",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-10T19:28:00.415678+09:00",
+        "category": "攻撃・脅威動向",
+        "category_version": "v1",
+        "category_reason": "脆弱性公表直後にハニポットで攻撃試行が観測されたという脅威動向が主題であるため。",
+        "tags": [
+          "悪用確認済み"
+        ],
+        "importance": "高",
+        "urgency": "本日確認",
+        "summary": "CVSS 10の脆弱性が開示された翌日、ハニポットがIvanti ITSMに対する悪用を試みる攻撃を捉えました。ターゲットとなった具体的な不具合の詳細はまだ明確になっていません。",
+        "financial_impact": "Ivanti ITSMを利用している場合に限り、関連する脆弱性の影響と攻撃試行の有無を確認する対象となります。",
+        "recommended_actions": [
+          "Ivanti ITSMの利用有無と対象バージョン・外部露出を確認する",
+          "ベンダー一次情報および修正版・緩和策の公開状況を確認する"
+        ],
+        "reason": "重要度は、CVSS 10の最高深刻度と公表直後の実攻撃観測により適用性評価の優先度が高いため「高」です。確認目安は、公開翌日から攻撃が観測されており時間的根拠があるため「本日確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:b3099ce5ce0aff1c56ac59af6c59de4202862bf670e5b44e1d7be022c0947104",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+      "canonical_url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+      "published_at": "2026-12-09T22:59:31+09:00",
+      "fetched_at": "2026-12-10T19:24:40.938917+09:00",
+      "title": "Australia Post Data Breach Impacts 5.3 Million People",
+      "raw_title": "Australia Post Data Breach Impacts 5.3 Million People",
+      "raw_excerpt": null,
+      "content_hash": "sha256:75a88beda56476504260f72874b32d93472890488db1415d3fc209b67d87b7d7",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-10T19:28:16.841617+09:00",
+        "category": "インシデント",
+        "category_version": "v1",
+        "category_reason": "実際のデータ侵害事例および個人情報流出の発生が主題であるため。",
+        "tags": [
+          "情報漏えい",
+          "インシデント"
+        ],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "オーストラリア・ポストにおいてハッカーによる不正アクセスが発生し、個人の連絡先や雇用情報などのデータが流出しました。なお、銀行口座やクレジットカード情報はアクセスされなかったと報じられています。",
+        "financial_impact": "金融機関への直接的な関係は確認できず、他業界のデータ侵害事例としての参考情報にとどまります。",
+        "recommended_actions": [],
+        "reason": "重要度は、他業界の個別企業におけるインシデントであり金融機関との直接的関係や固有のトリアージ根拠に乏しいため「低」です。確認目安は、短期的な対応期限や自社への緊急確認を要する根拠がないため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:3647871ee242ce3964fa43e6c81934c58d00c9f9ab0ec108af9e74f3072c7209",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
+      "canonical_url": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
+      "published_at": "2026-12-09T22:39:14+09:00",
+      "fetched_at": "2026-12-10T19:24:40.938917+09:00",
+      "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
+      "raw_title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
+      "raw_excerpt": null,
+      "content_hash": "sha256:d7cc0056f41b49b25807722aa08006a8f2325c41e70a6e4e675cb055c6334a3d",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-10T19:28:33.211122+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "産業制御システム（ICS）向けベンダーの月例パッチ公開情報が主題であるため。",
+        "tags": [
+          "パッチ"
+        ],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "シーメンスおよびシュナイダーエレクトリックは12月のパッチ火曜日に数十件のアドバイザリを公開し、一部のシーメンス製脆弱性は未修正のままとなっています。",
+        "financial_impact": "金融機関の一般的なIT環境とは直接的な関係が薄い産業制御システム（ICS）に関する内容であり、金融機関への影響は確認されません。",
+        "recommended_actions": [],
+        "reason": "重要度は、産業制御システム向けの他業界特化型製品に関するアドバイザリであり金融機関との直接的関係や固有のトリアージ根拠に乏しいため「低」です。確認目安は、短期対応を要する具体的脅威や期限が記事から確認できないため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:62cf7f55a183445d149baebac903b9bf5749865efa0a0da618b7a0ee73fe8529",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
+      "canonical_url": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
+      "published_at": "2026-12-09T21:41:11+09:00",
+      "fetched_at": "2026-12-10T19:24:40.938917+09:00",
+      "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
+      "raw_title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
+      "raw_excerpt": null,
+      "content_hash": "sha256:2b7db6aa4c85e90de0a81c9cc70489857a8d2ae8fb68842a0997f076aae14f4f",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-10T19:28:49.749045+09:00",
+        "category": "インシデント",
+        "category_version": "v1",
+        "category_reason": "Fortraで発生したセキュリティインシデントとそれに伴うCobalt Strikeライセンスの取り消しが主題であるため。",
+        "tags": [
+          "インシデント",
+          "AI"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "FortraはAI駆動型とするセキュリティインシデントを受け、メールセキュリティおよびブランド保護サービスを一時停止させるとともに、Cobalt Strikeのライセンスを取り消しました。",
+        "financial_impact": "Fortra製品やCobalt Strikeを利用している場合に影響や対応状況の確認対象となりますが、金融機関への直接的な影響は記事から確認できません。",
+        "recommended_actions": [
+          "Fortra製品の利用有無や影響を受けるサービスの稼働状況を確認する",
+          "ベンダーからの一次情報や提供者の指針に基づき対応要否を評価する"
+        ],
+        "reason": "重要度は、セキュリティ製品・サービスのインシデントであり影響範囲や利用有無を確認する価値があるため「中」です。確認目安は、即時対応を要する明確な期限や広範な悪用の時間的根拠がないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:e0e092095812203ba2ff38ae4cef5e661752e94f0f03b254b282e8c2c64f38de",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "canonical_url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "published_at": "2026-12-09T21:40:00+09:00",
+      "fetched_at": "2026-12-10T19:24:40.938917+09:00",
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "raw_title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "raw_excerpt": null,
+      "content_hash": "sha256:4017a8e921d2498986fbbcd4e1cde51180b2e66f736ca30b68653c17394e1147",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-10T19:29:06.350910+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "GoogleのオープンソースサンドボックスgVisorにおける複数の脆弱性の連鎖と修正が主題であるため。",
+        "tags": [
+          "パッチ"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "Googleが開発したオープンソースサンドボックスgVisorにおいて、悪意あるコンテナイメージからホストマシンのルート権限でコードを実行できる4つの脆弱性が発見されました。デフォルト設定でのサンドボックス脱出が可能とされ、先週最後の修正パッチが提供されています。",
+        "financial_impact": "gVisorをコンテナ基盤等で導入・運用している場合に限り、適用性確認の対象となります。金融機関における直接的な利用有無は記事から確認できません。",
+        "recommended_actions": [
+          "gVisorの利用有無と影響バージョン・適用状況を確認する",
+          "ベンダー一次情報および提供された修正版・パッチの適用状況を評価する"
+        ],
+        "reason": "重要度は、オープンソースのサンドボックス基盤の複数脆弱性で影響範囲が限定的または環境依存するため「中」です。確認目安は、先週に修正済みであり即時の時間的切迫感はないが通常のプロセスで確認が必要なため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:601afef2470b21f65493c166a8d2e30a6ade07e297a4809cc10c663543d5a711",
+      "source_id": "ncsc",
+      "source_name": "NCSC",
+      "source_type": "CERT・注意喚起",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+      "canonical_url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+      "published_at": "2026-12-09T21:00:00+09:00",
+      "fetched_at": "2026-12-10T19:24:40.938917+09:00",
+      "title": "Microsoft .NET Framework ASP.NETに影響を与える脆弱性の積極的な悪用",
+      "raw_title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+      "raw_excerpt": "The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.",
+      "content_hash": "sha256:68a3cf06f63b7cadf8830927ccd1b3077b658c9702d20be2cd2a21804c7a2613",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "structured_open",
+        "effective_mode": "structured_open",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-10T19:29:22.882178+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "Microsoft .NET Framework ASP.NETの脆弱性に対する注意喚起と悪用が主題であるためです。",
+        "tags": [
+          "CVE",
+          "KEV",
+          "悪用確認済み",
+          "パッチ"
+        ],
+        "importance": "高",
+        "urgency": "本日確認",
+        "summary": "CISAは2026年12月9日、実悪用が確認されたとして本脆弱性をKEVカタログへ追加しました。NCSCは、Microsoft .NET Framework ASP.NETに影響を与える深刻な脆弱性CVE-2026-142748への即時対応を英国組織に求めています。",
+        "financial_impact": "Microsoft .NET Framework ASP.NETを利用しているシステムやアプリケーションを保有している場合に関係します。",
+        "recommended_actions": [
+          "該当するMicrosoft .NET Framework ASP.NETの利用有無と対象バージョン・構成を棚卸しする",
+          "ベンダー一次情報と修正版パッチ・緩和策を確認し対応要否を評価する",
+          "侵害兆候が確認された場合は関連ログを照合し影響範囲を確認する"
+        ],
+        "reason": "重要度は、CVSSスコア9.8で広く利用される基盤製品の重大な脆弱性であり適用性評価の優先度が高いため「高」です。確認目安は、CISA KEVへ直近3日以内に新規追加されたため「本日確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": [
+          {
+            "cve_id": "CVE-2026-142748",
+            "nvd": {
+              "status": "found",
+              "retrieval": "live",
+              "fetched_at": "2026-12-10T10:24:40Z",
+              "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+              "vuln_status": "Analyzed",
+              "published_at": "2026-12-08T18:23:30Z",
+              "last_modified_at": "2026-12-10T05:19:50Z",
+              "cvss": {
+                "version": "3.1",
+                "base_score": 9.8,
+                "base_severity": "CRITICAL",
+                "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                "source": "secure@microsoft.com",
+                "type": "Secondary"
+              }
+            },
+            "kev": {
+              "status": "listed",
+              "retrieval": "live",
+              "fetched_at": "2026-12-10T10:24:40Z",
+              "date_added": "2026-12-09"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "sha256:1ab1508bd72f30768a5c28c0a2483162285b36ef7561210f7612c08e147966a9",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+      "canonical_url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+      "published_at": "2026-12-09T20:41:47+09:00",
+      "fetched_at": "2026-12-10T19:24:40.938917+09:00",
+      "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+      "raw_title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+      "raw_excerpt": null,
+      "content_hash": "sha256:97083ea4fda896455e5ad2b6a23cb9c101436ca4b349fa84dcbf30dfb70b8714",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-10T19:29:39.269271+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "CVEが特定された脆弱性と悪用に関する報道であるため",
+        "tags": [
+          "CVE",
+          "ゼロデイ",
+          "悪用確認済み",
+          "パッチ"
+        ],
+        "importance": "高",
+        "urgency": "本日確認",
+        "summary": "CVE-2026-142748として追跡されているセキュリティ上の欠陥により、認証されていない攻撃者がリモートでコードを実行できる可能性があります。開示から数時間以内に悪用が確認されました。",
+        "financial_impact": "マイクロソフト製品や関連基盤を利用している場合に影響を受けます。",
+        "recommended_actions": [
+          "該当製品の利用有無と影響バージョン・外部露出を確認する",
+          "ベンダー一次情報と修正版・緩和策を確認し対応要否を評価する",
+          "悪用や侵害の痕跡がないか関連ログを確認する"
+        ],
+        "reason": "重要度は、認証不要でリモートコード実行が可能な重大な脆弱性であり適用性評価の優先度が高いため「高」です。確認目安は、開示から数時間以内に悪用が確認され進行中の攻撃に対する時間的根拠があるため「本日確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:c449d995c449fd120e4289b37a3971b488520fc0c4e75cd05c48838219644524",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
+      "canonical_url": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
+      "published_at": "2026-12-09T20:30:21+09:00",
+      "fetched_at": "2026-12-10T19:24:40.938917+09:00",
+      "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+      "raw_title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+      "raw_excerpt": null,
+      "content_hash": "sha256:f963f32feae288e5761f4b9c7ddba8b6087f2f6a439af2cf9c0e7c85e58428e7",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-10T19:29:55.725766+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "ブラウザ製品における多数の脆弱性およびパッチ適用に関する情報が主題であるためです。",
+        "tags": [
+          "パッチ"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "ChromeおよびFirefoxのアップデートにより、約170件のクリティカルおよび高重要度の欠陥を含む多数の脆弱性が修正されました。現時点で野外での悪用は確認されていません。",
+        "financial_impact": "金融機関の端末等で該当するブラウザを利用している場合に、適用性確認の対象となります。",
+        "recommended_actions": [
+          "社内で利用しているChromeおよびFirefoxのバージョンや稼働状況を確認する",
+          "ベンダー一次情報に基づきパッチ適用や更新の対応要否を評価する"
+        ],
+        "reason": "重要度は、多数の脆弱性が修正されるものの個別の適用範囲や金融機関における直接的な影響範囲が限定的であるため「中」です。確認目安は、悪用が未確認であり通常のパッチ管理プロセスに沿って対応するため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    }
+  ]
+}
