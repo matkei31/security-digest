@@ -1,7 +1,16 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-11T20:39:36.469437+09:00",
+  "updated_at": "2026-12-12T20:55:45.102789+09:00",
   "digests": [
+    {
+      "digest_date": "2026-12-12",
+      "path": "data/2026-12-12.json",
+      "generated_at": "2026-12-12T20:55:45.102789+09:00",
+      "total_items": 18,
+      "high_count": 5,
+      "ai_run_status": "success",
+      "archive_path": "docs/archive/2026-12-12.html"
+    },
     {
       "digest_date": "2026-12-11",
       "path": "data/2026-12-11.json",

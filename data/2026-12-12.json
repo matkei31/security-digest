@@ -1,0 +1,958 @@
+{
+  "schema_version": 2,
+  "digest_date": "2026-12-12",
+  "generated_at": "2026-12-12T20:55:45.102789+09:00",
+  "generator": {
+    "application": "security-digest",
+    "model": "gemini-2.5-flash",
+    "article_prompt_version": "article-analysis-v8",
+    "brief_prompt_version": "today-brief-extractive-v2"
+  },
+  "run": {
+    "status": "success",
+    "overwrite_policy": "replace",
+    "total_items": 18,
+    "ai_attempted_count": 15,
+    "ai_success_count": 15,
+    "ai_fallback_count": 0,
+    "ai_failed_count": 0,
+    "ai_not_attempted_count": 0,
+    "policy_excluded_count": 3,
+    "ai_eligible_count": 15
+  },
+  "counts": {
+    "importance": {
+      "高": 5,
+      "中": 2,
+      "低": 8,
+      "未判定": 0
+    },
+    "urgency": {
+      "本日確認": 1,
+      "今週確認": 6,
+      "参考": 8,
+      "未判定": 0
+    },
+    "category": {
+      "脆弱性・パッチ": 2,
+      "攻撃・脅威動向": 4,
+      "インシデント": 3,
+      "規制・ガバナンス": 1,
+      "クラウド・サプライチェーン": 1,
+      "AI・新技術リスク": 3,
+      "その他": 1,
+      "未判定": 0
+    }
+  },
+  "brief": {
+    "status": "success",
+    "model": "deterministic-extractive",
+    "prompt_version": "today-brief-extractive-v2",
+    "overview": "Brief対象15件｜重要度「高」5件｜本日確認1件｜今週確認6件\nBrief対象の記事のうち、本日中に適用性または初動要否を確認する記事が1件あります。",
+    "important_highlights": [
+      "Previdianの脅威インテリジェンスによると、修正されたばかりのマイクロソフトHTTP.sysの脆弱性「IIS2Bleed」（CVE-2026-145705、CVSSスコア7.5）を狙ったスキャンや攻撃活動が、3200台を超えるサーバーで観測されました。",
+      "HashiCorpは、ホステッドサービスであるHCP Terraformへの不正アクセスにより一部の顧客が影響を受けたと確認しました。同社は影響を受けた少数の顧客へ直接通知を行っており、サービスは水曜日から停止状態が続いています。",
+      "Microsoftによると、NemesIIS攻撃グループはclassic ASP.NETの脆弱性を経由して侵入したサーバー上で、ARTEX AIフレームワークを悪用し、マシンキーやデータベース認証情報などの機密情報を探索しました。侵入後、コードのコンパイル直後から約21分間にわたり探索活動が実行されました。"
+    ],
+    "discussion_points": [
+      "Previdianの脅威インテリジェンスによると、修正されたばかりのマイクロソフトHTTP.sysの脆弱性「IIS2Bleed」（CVE-2026-145705、CVSSスコア7.5）を狙ったスキャンや攻撃活動が、3200台を超えるサーバーで観測されました。\nマイクロソフトのIISやHTTP.sysを利用するシステムを保有・運用している場合に適用性評価の対象となります。",
+      "HashiCorpは、ホステッドサービスであるHCP Terraformへの不正アクセスにより一部の顧客が影響を受けたと確認しました。同社は影響を受けた少数の顧客へ直接通知を行っており、サービスは水曜日から停止状態が続いています。\nHCP Terraformを利用している場合に限り、影響の有無を確認する必要があります。"
+    ],
+    "check_items": [
+      "該当するIISサーバーおよびWindowsシステムの利用有無とバージョン・外部露出を確認する",
+      "HCP Terraformの利用有無と影響を受けるテナント・環境を確認する"
+    ],
+    "error_type": null
+  },
+  "items": [
+    {
+      "id": "sha256:4e897eff3b0ce097e305dcd1682f7c34f49910d1bbd12d9524f1dc5864e09770",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "published_at": "2026-12-12T19:53:27+09:00",
+      "fetched_at": "2026-12-12T20:51:36.980890+09:00",
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "raw_title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "raw_excerpt": null,
+      "content_hash": "sha256:0f9b930e778b8a2369a45283624d97fb30e2342b67cee5cf2846d57468f61ad1",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-12T20:51:38.682126+09:00",
+        "category": "クラウド・サプライチェーン",
+        "category_version": "v1",
+        "category_reason": "クラウドベースのホステッドサービスにおけるセキュリティ侵害とそれに伴うサービス停止が主題であるため",
+        "tags": [
+          "クラウド",
+          "SaaS",
+          "サプライチェーン",
+          "インシデント",
+          "情報漏えい"
+        ],
+        "importance": "高",
+        "urgency": "今週確認",
+        "summary": "HashiCorpは、ホステッドサービスであるHCP Terraformへの不正アクセスにより一部の顧客が影響を受けたと確認しました。同社は影響を受けた少数の顧客へ直接通知を行っており、サービスは水曜日から停止状態が続いています。",
+        "financial_impact": "HCP Terraformを利用している場合に限り、影響の有無を確認する必要があります。",
+        "recommended_actions": [
+          "HCP Terraformの利用有無と影響を受けるテナント・環境を確認する",
+          "HashiCorpからの直接通知や公式インシデントページの情報を確認する"
+        ],
+        "reason": "重要度は、クラウド型インフラ管理基盤における実際の侵害およびサービス停止事案であり、適用性評価の優先度が高いため「高」です。確認目安は、侵害発生後の状況把握や影響確認を通常手順で行う必要があるため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:483f937385b5f7fd4d1c8c2382854e6b281c6bb4cf4a6f2953fb41835bfa3db7",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "canonical_url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "published_at": "2026-12-12T19:10:06+09:00",
+      "fetched_at": "2026-12-12T20:51:36.980890+09:00",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "raw_title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "raw_excerpt": null,
+      "content_hash": "sha256:448cdbefbc3034f9f584f218da9a0c132c0ee00d93fcc2dcb132d5d10fc4081b",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-12T20:51:55.347749+09:00",
+        "category": "攻撃・脅威動向",
+        "category_version": "v1",
+        "category_reason": "攻撃者がAIフレームワークを活用して機密情報を探索する手法や脅威動向が主題であるため。",
+        "tags": [
+          "APT",
+          "AI",
+          "認証",
+          "インシデント"
+        ],
+        "importance": "高",
+        "urgency": "今週確認",
+        "summary": "Microsoftによると、NemesIIS攻撃グループはclassic ASP.NETの脆弱性を経由して侵入したサーバー上で、ARTEX AIフレームワークを悪用し、マシンキーやデータベース認証情報などの機密情報を探索しました。侵入後、コードのコンパイル直後から約21分間にわたり探索活動が実行されました。",
+        "financial_impact": "classic ASP.NETを利用しているシステムやサーバーを運用している場合に関係します。",
+        "recommended_actions": [
+          "classic ASP.NETを利用するサーバーやシステムにおける稼働状況を確認する",
+          "侵害痕跡や不正な探索活動の有無を関連ログから確認する"
+        ],
+        "reason": "重要度は、広く利用されるASP.NET環境を標的とした高度なAI活用型攻撃キャンペーンであり、適用性評価の優先度が高いため「高」です。確認目安は、進行中の脅威動向に関する詳細な調査やログ確認を通常プロセスとして今週中に実施するため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:b2163ab954fde519b18f27797bfa2fd97d7accf147f53cd597d4170450e07a59",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+      "canonical_url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+      "published_at": "2026-12-12T19:06:50+09:00",
+      "fetched_at": "2026-12-12T20:51:36.980890+09:00",
+      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+      "raw_title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+      "raw_excerpt": null,
+      "content_hash": "sha256:4ac62bec80c4eb709052b111832c350a8b588aaf6d98f71c64f89f677ee39070",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-12T20:52:11.814967+09:00",
+        "category": "AI・新技術リスク",
+        "category_version": "v1",
+        "category_reason": "AIを活用した脆弱性探索やバグ報奨金プログラムの動向が主題となっているため。",
+        "tags": [
+          "AI"
+        ],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "GitHubは、今年に入ってからのバグ報奨金プログラムにおける総支払額が96万7千ドルを超えたことを発表しました。AI支援による脆弱性探索がその背景にあるとされています。",
+        "financial_impact": "金融機関への直接的な影響や具体的な技術的リスクは確認できず、参考情報にとどまります。",
+        "recommended_actions": [],
+        "reason": "重要度は、具体的なセキュリティ上の脅威や脆弱性ではなく報酬実績に関する報奨金動向であり固有のトリアージ根拠に乏しいため「低」です。確認目安は、短期対応を要する事象ではなく知識更新やトレンド把握が中心となるため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:1522aea5f2ad1804d47fb3661078734198e44e1e3d179f3681b8134276530daa",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "canonical_url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "published_at": "2026-12-12T18:44:28+09:00",
+      "fetched_at": "2026-12-12T20:51:36.980890+09:00",
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "raw_title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "raw_excerpt": null,
+      "content_hash": "sha256:ad754f5327d2ccdad7bddb9aff1067b0ef4274fa0d76e26894cb7a0be7385092",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-12T20:52:28.628992+09:00",
+        "category": "攻撃・脅威動向",
+        "category_version": "v1",
+        "category_reason": "ロシアのTurlaスパイグループが使用するWindowsバックドアの攻撃手法や脅威動向が主題であるため。",
+        "tags": [
+          "APT",
+          "インシデント"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "Microsoftは、ロシアのTurlaスパイグループによるとみられるWindowsバックドア「ShadowWraith」の詳細を公表しました。本バックドアは、攻撃者が送信したC#ソースコードを感染マシンのメモリ上でコンパイルして実行する特徴を持ちます。",
+        "financial_impact": "金融機関への直接的な影響や特定の製品利用は記事から確認できません。Windows環境における標的型攻撃の脅威動向として参考情報となります。",
+        "recommended_actions": [
+          "ベンダーが公表したIndicators of Compromise（IOC）などの情報を基に、関連する不審なプロセスや通信の有無を監視する"
+        ],
+        "reason": "重要度は、特定のAPTグループによる新たな攻撃手法の脅威動向であり、自社環境における適用性や影響範囲の確認が必要となるため「中」です。確認目安は、即時対応を要する期限や直接的な実悪用の差し迫った情報はないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:a8f80b84465a8b236d363e1b6304a062f6a695a563e6da465d338b8d01e95d08",
+      "source_id": "microsoft_security",
+      "source_name": "Microsoft Security",
+      "source_type": "ベンダー情報",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+      "canonical_url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+      "published_at": "2026-12-12T12:20:24+09:00",
+      "fetched_at": "2026-12-12T20:51:36.980890+09:00",
+      "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+      "raw_title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+      "raw_excerpt": null,
+      "content_hash": "sha256:66b87b630595a44225e02ea15cf87a7fcf63d5d75dcce1e9bcd2decc7861c153",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "metadata_only",
+        "effective_mode": "metadata_only",
+        "ai_eligible": false,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "not_attempted",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": null,
+        "category": null,
+        "category_version": "v1",
+        "category_reason": null,
+        "tags": [],
+        "importance": null,
+        "urgency": null,
+        "summary": null,
+        "financial_impact": null,
+        "recommended_actions": [],
+        "reason": null,
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:2db0cc67e94953b6f3d248efabb687c6300471b8ac6e3b96a03c4cf003ad065d",
+      "source_id": "microsoft_security",
+      "source_name": "Microsoft Security",
+      "source_type": "ベンダー情報",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+      "canonical_url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+      "published_at": "2026-12-12T06:40:18+09:00",
+      "fetched_at": "2026-12-12T20:51:36.980890+09:00",
+      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+      "raw_title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+      "raw_excerpt": null,
+      "content_hash": "sha256:222eb1d10ff058553e772f964ea74523995a0c2215b0f5f75be97ebd9c21a1a9",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "metadata_only",
+        "effective_mode": "metadata_only",
+        "ai_eligible": false,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "not_attempted",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": null,
+        "category": null,
+        "category_version": "v1",
+        "category_reason": null,
+        "tags": [],
+        "importance": null,
+        "urgency": null,
+        "summary": null,
+        "financial_impact": null,
+        "recommended_actions": [],
+        "reason": null,
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:370ab31be7e81d1b6b11ce811a6c02ba39305cb62cc00995a2706173480e99ed",
+      "source_id": "microsoft_security",
+      "source_name": "Microsoft Security",
+      "source_type": "ベンダー情報",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+      "canonical_url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+      "published_at": "2026-12-12T02:00:00+09:00",
+      "fetched_at": "2026-12-12T20:51:36.980890+09:00",
+      "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+      "raw_title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+      "raw_excerpt": null,
+      "content_hash": "sha256:2a738d4870d412c63831fd882d5d3aee30f3fc1c68462e9f6c5ee6ad3198a193",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "metadata_only",
+        "effective_mode": "metadata_only",
+        "ai_eligible": false,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "not_attempted",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": null,
+        "category": null,
+        "category_version": "v1",
+        "category_reason": null,
+        "tags": [],
+        "importance": null,
+        "urgency": null,
+        "summary": null,
+        "financial_impact": null,
+        "recommended_actions": [],
+        "reason": null,
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:05135b739b79bc5b3ed9981e41f596e94686518b81eb8ccde0e45097e21ae501",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "published_at": "2026-12-12T01:41:37+09:00",
+      "fetched_at": "2026-12-12T20:51:36.980890+09:00",
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "raw_title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "raw_excerpt": null,
+      "content_hash": "sha256:2e4874870759f9a4cc26454d908bf70211e53c7799423c0df63d44edf56c68b4",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-12T20:52:45.175800+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "フロントエンドビルドツールViteの深刻な脆弱性と悪用実態が主題であるため。",
+        "tags": [
+          "CVE",
+          "悪用確認済み",
+          "パッチ"
+        ],
+        "importance": "高",
+        "urgency": "今週確認",
+        "summary": "脅威アクターがフロントエンドビルドツールおよび開発サーバーであるViteの重大な脆弱性（CVE-2026-140097、CVSS: 9.1）を悪用し、バッテリー化学データに隠されたシェルコードローダーを介してHavoc C2フレームワークを展開していることが確認されました。",
+        "financial_impact": "開発環境やビルドパイプライン等でViteを利用している場合に影響や適用性確認の対象となります。",
+        "recommended_actions": [
+          "開発環境やCI/CDパイプラインにおけるViteの利用有無と影響バージョンの稼働状況を確認する",
+          "ベンダー一次情報および修正版・パッチの提供状況を確認する"
+        ],
+        "reason": "重要度は、CVSS9.1の重大な脆弱性であり開発環境等の共通基盤に関わるため「高」です。確認目安は、実悪用が観測されているもののKEV新規追加に含まれず即時の時間的切迫性が限定的なため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:089033926431d025583002cd8d492c9314f8c84cf83bd441a33f7954293cf2c0",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
+      "canonical_url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
+      "published_at": "2026-12-12T00:25:18+09:00",
+      "fetched_at": "2026-12-12T20:51:36.980890+09:00",
+      "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+      "raw_title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+      "raw_excerpt": null,
+      "content_hash": "sha256:80c1182addea9a6109bb875f791b3039ce60238afab5a76ab24177f3841082ae",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-12T20:53:01.625851+09:00",
+        "category": "その他",
+        "category_version": "v1",
+        "category_reason": "複数の異なるインシデントや話題を取り上げたまとめ記事であり、特定の単一カテゴリに明確に当てはまらないため。",
+        "tags": [],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "著名なdatingサイトのハッキングによる個人情報流出、空港のインストール、Mac向けマルウェアなど、複数の異なるサイバーセキュリティ関連のトピックを紹介するまとめ記事です。",
+        "financial_impact": "金融機関への直接的な関係は確認できず、他業界や一般向けのインシデント事例として参考情報にとどまります。",
+        "recommended_actions": [],
+        "reason": "重要度は、個別の具体的な対策や金融機関に関連する固有のトリアージ根拠に乏しいため「低」です。確認目安は、新しい事実や短期的な対応を要する期限がないまとめ記事であるため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:549c487fee60a859a31b521bfd68889617a7b70aa4f418ca7b20cff699627d92",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
+      "canonical_url": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
+      "published_at": "2026-12-11T23:15:00+09:00",
+      "fetched_at": "2026-12-12T20:51:36.980890+09:00",
+      "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
+      "raw_title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
+      "raw_excerpt": null,
+      "content_hash": "sha256:b6cbe46a569fb64d128790d79239cd3c650e6cb848ca74464f14f0f935c21a60",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-12T20:53:17.992387+09:00",
+        "category": "規制・ガバナンス",
+        "category_version": "v1",
+        "category_reason": "取締役会に対するセキュリティ統制や復旧時間の把握などガバナンスと経営判断が主題であるため。",
+        "tags": [],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "攻撃の防止だけでなく、防御が破られた場合に重要システムの復旧中も事業を継続できるかを取締役会が把握する必要性について論じています。",
+        "financial_impact": "金融機関への直接的な関係は確認できず、経営層や取締役会におけるレジリエンス評価の参考情報にとどまります。",
+        "recommended_actions": [],
+        "reason": "重要度は、一般的なガバナンスや啓発に関する議論であり個別の具体的な脅威や適用性根拠に乏しいため「低」です。確認目安は、短期的な対応期限や即時アクションの記述がないため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:6c6b406756454bb131822f658ad68aa4c194d153f1282f2b4ef9c97f29a37c68",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
+      "canonical_url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
+      "published_at": "2026-12-11T23:00:00+09:00",
+      "fetched_at": "2026-12-12T20:51:36.980890+09:00",
+      "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
+      "raw_title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
+      "raw_excerpt": null,
+      "content_hash": "sha256:25bf79fefddaf3c07fed31ba0953b58c1274425f95435252b346fcaa3498e87f",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-12T20:53:34.457395+09:00",
+        "category": "AI・新技術リスク",
+        "category_version": "v1",
+        "category_reason": "量子コンピューティングやポスト量子暗号の刷新など新技術リスクに関わる動向が主題であるため。",
+        "tags": [],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "AIや量子コンピューティングの進展に伴い暗号インフラの刷新圧力が強まる中、IBMがポスト量子サイバーセキュリティ関連の事業拡大を図っています。",
+        "financial_impact": "金融機関への直接的な影響や具体的な短期の対応義務は確認できず、中長期的な技術動向の参考情報にとどまります。",
+        "recommended_actions": [],
+        "reason": "重要度は、具体的な脆弱性や脅威の発生を伴わない企業の事業動向に関する一般的な報道であり固有のトリアージ根拠に乏しいため「低」です。確認目安は、短期的な対応期限や即時確認すべき事項がないため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:c88ce3ac6b979191e5cf27d05dc751d1d8177f2b214693abb47041a20180dbd2",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "published_at": "2026-12-11T22:37:18+09:00",
+      "fetched_at": "2026-12-12T20:51:36.980890+09:00",
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "raw_title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "raw_excerpt": null,
+      "content_hash": "sha256:ead4767dd64e62629f491829272a8a36b6d217f0c6469e064286f1e26b2017dd",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-12T20:53:51.163083+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "HTTP.sysの脆弱性およびそれに対する攻撃活動やスキャンが主題であるため",
+        "tags": [
+          "CVE",
+          "パッチ",
+          "悪用確認済み"
+        ],
+        "importance": "高",
+        "urgency": "本日確認",
+        "summary": "Previdianの脅威インテリジェンスによると、修正されたばかりのマイクロソフトHTTP.sysの脆弱性「IIS2Bleed」（CVE-2026-145705、CVSSスコア7.5）を狙ったスキャンや攻撃活動が、3200台を超えるサーバーで観測されました。",
+        "financial_impact": "マイクロソフトのIISやHTTP.sysを利用するシステムを保有・運用している場合に適用性評価の対象となります。",
+        "recommended_actions": [
+          "該当するIISサーバーおよびWindowsシステムの利用有無とバージョン・外部露出を確認する",
+          "ベンダー一次情報のパッチ適用状況を確認し対応要否を評価する",
+          "ハニーポット等で観測されたスキャンや不正アクセスに対するログの照合・監視を実施する"
+        ],
+        "reason": "重要度は、CVSS7.5で広く利用されるWindowsのHTTP.sysドライバーの脆弱性であり、適用性評価の優先度が高いため「高」です。確認目安は、実悪用のスキャン活動が既に3200台超のサーバーで進行中であるという時間的根拠があるため「本日確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:fbacb1b8ec02d418945ebd4b06135dc38bd3863981264a8ae44b6dfb031b669d",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+      "canonical_url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+      "published_at": "2026-12-11T22:32:50+09:00",
+      "fetched_at": "2026-12-12T20:51:36.980890+09:00",
+      "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+      "raw_title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+      "raw_excerpt": null,
+      "content_hash": "sha256:844439fe0d651e57537ff8e6dd7d03bff4628bd6f68dfba5acbaa02cb0d141a6",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-12T20:54:07.642164+09:00",
+        "category": "インシデント",
+        "category_version": "v1",
+        "category_reason": "GitHubにおける実際のサイバー攻撃による顧客データの窃取事例が主題であるため。",
+        "tags": [
+          "インシデント",
+          "情報漏えい"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "第三者による調査の結果、ハッカーによってコピーされた4,300の内部リポジトリの一部から、氏名、業務連絡先、アカウント詳細が含まれていたことが判明しました。",
+        "financial_impact": "GitHubを利用している場合に影響や委託先としての関係が評価対象となりますが、金融機関への直接的な影響は記事から確認できません。",
+        "recommended_actions": [
+          "GitHubの利用有無や当該事象に関連する影響範囲を確認する",
+          "ベンダーからの公式情報や対応方針を確認する"
+        ],
+        "reason": "重要度は、開発基盤における実際のデータ窃取インシデントであり影響範囲の評価が必要なため「中」です。確認目安は、進行中の直近の重大な脅威情報やパッチ適用期限の記述がないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:351cb2b1df9c90174de5656a76e10db2b1c200e73c155ef70a3c6f9705e25516",
+      "source_id": "krebs_on_security",
+      "source_name": "Krebs on Security",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "canonical_url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "published_at": "2026-12-11T22:07:34+09:00",
+      "fetched_at": "2026-12-12T20:51:36.980890+09:00",
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "raw_title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "raw_excerpt": null,
+      "content_hash": "sha256:355b462123fa877009f018ae4e45148fb4c71709c555173a1dbc1fc9638b7512",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-12T20:54:24.226963+09:00",
+        "category": "攻撃・脅威動向",
+        "category_version": "v1",
+        "category_reason": "仮想通貨取引所によるボットネット型インフラの採用や再ブランド化といった攻撃者の動向と手法が主題であるため。",
+        "tags": [],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "英国から制裁を受けたサイバー犯罪者向けの仮想通貨取引所Cryptomusが、ドメイン差押えや制裁に対抗するため「Enigmoss」へのリブランドとボットネット型インフラへの移行を進めています。",
+        "financial_impact": "金融機関への直接的な関係は確認できず、他業界周辺の脅威動向や制裁対象の動向に関する参考情報にとどまります。",
+        "recommended_actions": [],
+        "reason": "重要度は、特定の金融機関への直接的な影響や固有のトリアージ根拠に乏しく参考情報が中心であるため「低」です。確認目安は、短期対応を要する具体的期限や脆弱性の情報がなく知識更新が中心であるため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:1e5efaf186f371a577b827655e1f6a5e88ba1350e32c8b4543d7028e9f01a3f4",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+      "canonical_url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+      "published_at": "2026-12-11T21:40:00+09:00",
+      "fetched_at": "2026-12-12T20:51:36.980890+09:00",
+      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+      "raw_title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+      "raw_excerpt": null,
+      "content_hash": "sha256:d2297276cdadb871fb6319373294552dc8b2fc2782b40495d4e8d1e6a4fae98c",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-12T20:54:40.757386+09:00",
+        "category": "AI・新技術リスク",
+        "category_version": "v1",
+        "category_reason": "AIエージェントが小売サイトのテストにおいて価格改ざんの攻撃を推論・実行した事例が主題であるため。",
+        "tags": [
+          "AI",
+          "AIエージェント"
+        ],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "AIエージェントを活用したセキュリティ検証ツールにおいて、エージェントが小売サイトのチェックアウト処理で顧客側から任意の価格を適用できるかをテストし、1セントでの注文成功を確認しました。",
+        "financial_impact": "小売・EC分野のテスト事例であり、金融機関との直接的な関係は確認できず、他業界のAI技術の活用事例として参考情報にとどまります。",
+        "recommended_actions": [],
+        "reason": "重要度は、金融機関との直接的な関係が乏しく、特定ベンダーのツールによる一般向けの検証事例であり固有のトリアージ根拠に乏しいため「低」です。確認目安は、短期対応を要する期限や差し迫った脅威がなく状況把握・知識更新が中心となるため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:46b18ce1c9fc78518da2577e5e644470d50590ea67fe7571ca0f20993a88fe57",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
+      "canonical_url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
+      "published_at": "2026-12-11T21:15:28+09:00",
+      "fetched_at": "2026-12-12T20:51:36.980890+09:00",
+      "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
+      "raw_title": "Authorities Dismantle Chaos Ransomware Infrastructure",
+      "raw_excerpt": null,
+      "content_hash": "sha256:8ba1a9f9f93c570356e47884b3ea4a524d61b8ddccb5c75839b9d0741f005fd8",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-12T20:54:57.073557+09:00",
+        "category": "攻撃・脅威動向",
+        "category_version": "v1",
+        "category_reason": "ランサムウェアグループのインフラ解体や逮捕といった攻撃者・脅威動向が主題であるため。",
+        "tags": [
+          "ランサムウェア",
+          "インシデント"
+        ],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "捜査当局によりChaosランサムウェアグループのTorベースのドメインが押収され、ウクライナで容疑者4人が逮捕されました。",
+        "financial_impact": "金融機関への直接的な影響や固有の被害事例は記事から確認できず、一般的な脅威動向の参考情報にとどまります。",
+        "recommended_actions": [],
+        "reason": "重要度は、金融機関への直接的影響や固有のトリアージ根拠に乏しく状況把握が中心となるため「低」です。確認目安は、短期的な対応期限や本日中のアクションを示す要素がないため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:b9586032f91b190c7dc3a52e4a365d2f70e85518948986de205c481de1b89a34",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "canonical_url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "published_at": "2026-12-11T21:00:03+09:00",
+      "fetched_at": "2026-12-12T20:51:36.980890+09:00",
+      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+      "raw_title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+      "raw_excerpt": null,
+      "content_hash": "sha256:b89248e91c35ffc45dd217a8ee4b9b14b60acd120b39214cbbd404d808acace6",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-12T20:55:13.571012+09:00",
+        "category": "インシデント",
+        "category_version": "v1",
+        "category_reason": "GitHubにおけるエンタープライズ顧客データの流出という実際のインシデント被害が主題であるため。",
+        "tags": [
+          "サプライチェーン",
+          "インシデント",
+          "情報漏えい"
+        ],
+        "importance": "高",
+        "urgency": "今週確認",
+        "summary": "GitHubは、5月に発生したサプライチェーン攻撃により約4,300の内部リポジトリに格納されていたエンタープライズ顧客データが露出したことを確認し、影響を受けた顧客へ通知を行いました。",
+        "financial_impact": "GitHub Enterpriseや関連する開発基盤を利用している場合に関係します。",
+        "recommended_actions": [
+          "GitHub Enterpriseなどの開発基盤の利用有無と影響を受けた顧客としての通知有無を確認する",
+          "ベンダーからの一次情報および公開された調査結果に基づく影響範囲を評価する"
+        ],
+        "reason": "重要度は、広く利用される開発基盤における約4,300の内部リポジトリを伴う大規模なサプライチェーン侵害であるため「高」です。確認目安は、影響を受けた顧客への通知が行われており今週中に状況把握や対応要否を確認する必要があるため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:498bc7d2f8719eaf9676750b32d805298632e95cd7e43d120ccdaefbabcd09bc",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+      "canonical_url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+      "published_at": "2026-12-11T20:54:55+09:00",
+      "fetched_at": "2026-12-12T20:51:36.980890+09:00",
+      "title": "Avant Data Breach Impacts Close to 11 Million People",
+      "raw_title": "Avant Data Breach Impacts Close to 11 Million People",
+      "raw_excerpt": null,
+      "content_hash": "sha256:4cd124206b06c3760141e15e768e27a42cb89eb04e60dbd8871ac7efb458af70",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-12T20:55:30.102143+09:00",
+        "category": "インシデント",
+        "category_version": "v1",
+        "category_reason": "Avantにおける約1,100万人規模の大規模な情報漏えいインシデントの発生が主題であるため。",
+        "tags": [
+          "インシデント",
+          "情報漏えい"
+        ],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "Avantにおけるデータ侵害により約1100万人が影響を受け、2026年に公表された最大規模のデータ漏えいの一つとなりました。",
+        "financial_impact": "金融機関への直接的な関係は確認できず、他組織での大規模インシデント事例として参考情報にとどまります。",
+        "recommended_actions": [],
+        "reason": "重要度は、他組織で発生した大規模な情報漏えいインシデントであり金融機関との直接的な関係や固有のトリアージ根拠に乏しいため「低」です。確認目安は、短期対応を要する期限や直接的なアクションの記述がなく状況把握が中心となるため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    }
+  ]
+}
