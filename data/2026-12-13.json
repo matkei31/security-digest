@@ -1,0 +1,373 @@
+{
+  "schema_version": 2,
+  "digest_date": "2026-12-13",
+  "generated_at": "2026-12-13T18:41:59.467597+09:00",
+  "generator": {
+    "application": "security-digest",
+    "model": "gemini-2.5-flash",
+    "article_prompt_version": "article-analysis-v8",
+    "brief_prompt_version": "today-brief-extractive-v2"
+  },
+  "run": {
+    "status": "success",
+    "overwrite_policy": "replace",
+    "total_items": 6,
+    "ai_attempted_count": 6,
+    "ai_success_count": 6,
+    "ai_fallback_count": 0,
+    "ai_failed_count": 0,
+    "ai_not_attempted_count": 0,
+    "policy_excluded_count": 0,
+    "ai_eligible_count": 6
+  },
+  "counts": {
+    "importance": {
+      "高": 2,
+      "中": 2,
+      "低": 2,
+      "未判定": 0
+    },
+    "urgency": {
+      "本日確認": 0,
+      "今週確認": 4,
+      "参考": 2,
+      "未判定": 0
+    },
+    "category": {
+      "脆弱性・パッチ": 1,
+      "攻撃・脅威動向": 3,
+      "インシデント": 1,
+      "規制・ガバナンス": 0,
+      "クラウド・サプライチェーン": 0,
+      "AI・新技術リスク": 1,
+      "その他": 0,
+      "未判定": 0
+    }
+  },
+  "brief": {
+    "status": "success",
+    "model": "deterministic-extractive",
+    "prompt_version": "today-brief-extractive-v2",
+    "overview": "Brief対象6件｜重要度「高」2件｜本日確認0件｜今週確認4件\nBrief対象の記事では、緊急の確認対象はありません。今週確認の対象が4件あり、計画的な確認が必要です。一方、Brief対象には重要度の高い情報が2件あるため、内容は優先的に把握する必要があります。",
+    "important_highlights": [
+      "HashiCorpは、HCP Terraformの侵害により一部の顧客が影響を受けたことを確認しました。不正アクセスの発生を受けて水曜日からサービスがオフラインとなっており、全体的な障害が継続しています。",
+      "Microsoftによると、NemesIISの欠陥を利用して侵入した攻撃者が、ARTEX AIフレームワークを活用しサーバー上でマシンキーやデータベース認証情報などの機密情報を探索していたことが判明しました。最初のコマンドはコードコンパイルから約1秒後に実行され、探索は約21分間継続しました。"
+    ],
+    "discussion_points": [
+      "HashiCorpは、HCP Terraformの侵害により一部の顧客が影響を受けたことを確認しました。不正アクセスの発生を受けて水曜日からサービスがオフラインとなっており、全体的な障害が継続しています。\nHCP Terraformを利用している場合に関係します。利用有無は記事から確認できないため断定はできません。",
+      "Microsoftによると、NemesIISの欠陥を利用して侵入した攻撃者が、ARTEX AIフレームワークを活用しサーバー上でマシンキーやデータベース認証情報などの機密情報を探索していたことが判明しました。最初のコマンドはコードコンパイルから約1秒後に実行され、探索は約21分間継続しました。\nクラシックASP.NET環境や対象の脆弱性に関連するサーバーを利用している場合に関係します。"
+    ],
+    "check_items": [
+      "HCP Terraformの利用有無と影響範囲を棚卸しする",
+      "クラシックASP.NETを利用する環境における不正アクセスの有無や侵害兆候を調査する"
+    ],
+    "error_type": null
+  },
+  "items": [
+    {
+      "id": "sha256:69e168621df9b11b8fb1f7cf595951690b1f2ecf862332d9ac12cbfb02b60f4f",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "canonical_url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "published_at": "2026-12-13T15:14:43+09:00",
+      "fetched_at": "2026-12-13T18:40:20.215491+09:00",
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "raw_title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "raw_excerpt": null,
+      "content_hash": "sha256:34ff7143ed690f8dbbe9bd558d562ffc73fd07017b42b591decd08ad7f3ac7e0",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-13T18:40:21.787059+09:00",
+        "category": "攻撃・脅威動向",
+        "category_version": "v1",
+        "category_reason": "特定の脅威グループによるスピアフィッシング攻撃キャンペーンや悪用手口が主題であるためです。",
+        "tags": [
+          "APT",
+          "フィッシング"
+        ],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "中国系の脅威グループ（StormBamboo等）が、2026年8月のネパール・チベットの洪水に関連するルアーを用いて、チベット関連組織を標的としたスピアフィッシングキャンペーンを実施し、Sliverインプラントを展開していることが観測されました。",
+        "financial_impact": "金融機関への直接的な関係は確認できず、他組織を狙った特定のサイバー諜報活動に関する参考情報にとどまります。",
+        "recommended_actions": [],
+        "reason": "重要度は、特定の地域・組織を標的とした脅威グループの活動であり金融機関との直接的な関係に乏しいため「低」です。確認目安は、具体的な短期対応の必要性や緊急の期限が記事から確認できないため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:33205b2c90ccf9f73569564cf2216b77bbf6b618c6c204eaebb5c2a5e66be5f2",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "canonical_url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "published_at": "2026-12-12T20:48:35+09:00",
+      "fetched_at": "2026-12-13T18:40:20.215491+09:00",
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "raw_title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "raw_excerpt": null,
+      "content_hash": "sha256:913629e2cdd76770c6d16a2074b421b706cc30916c689f3f900bd9b63e7529e2",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-13T18:40:38.332786+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "ハードウェアウォレット製品における署名処理の脆弱性とアップデート対応が主題であるためです。",
+        "tags": [
+          "パッチ"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "Ledger製デバイスにおいて、特定の条件を満たすと秘密鍵が特定される可能性のある欠陥が判明しました。バージョン2.6.0より古いLedger Bitcoinアプリを使用するTaprootアカウントや、その他の7つのアプリが影響を受けます。",
+        "financial_impact": "金融機関における直接的なシステム運用への影響は確認できず、暗号資産管理や関連サービス等の特定業務における利用有無に依存します。",
+        "recommended_actions": [
+          "該当するLedgerデバイスおよび影響を受けるアプリの利用有無とバージョンを確認する",
+          "ベンダーが提供するアップデート情報と対応手順を確認する"
+        ],
+        "reason": "重要度は、対象製品や利用範囲が限定的であり影響が特定部門や特定の資産管理に留まるため「中」です。確認目安は、修正版と対策が提供されており即日の時間的切迫はないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:4e897eff3b0ce097e305dcd1682f7c34f49910d1bbd12d9524f1dc5864e09770",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "published_at": "2026-12-12T19:53:27+09:00",
+      "fetched_at": "2026-12-13T18:40:20.215491+09:00",
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "raw_title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "raw_excerpt": null,
+      "content_hash": "sha256:0f9b930e778b8a2369a45283624d97fb30e2342b67cee5cf2846d57468f61ad1",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-13T18:40:54.738449+09:00",
+        "category": "インシデント",
+        "category_version": "v1",
+        "category_reason": "ホスト型クラウドサービスにおける不正アクセスとサービス停止のインシデントが主題であるため。",
+        "tags": [
+          "インシデント",
+          "クラウド",
+          "SaaS",
+          "サプライチェーン"
+        ],
+        "importance": "高",
+        "urgency": "今週確認",
+        "summary": "HashiCorpは、HCP Terraformの侵害により一部の顧客が影響を受けたことを確認しました。不正アクセスの発生を受けて水曜日からサービスがオフラインとなっており、全体的な障害が継続しています。",
+        "financial_impact": "HCP Terraformを利用している場合に関係します。利用有無は記事から確認できないため断定はできません。",
+        "recommended_actions": [
+          "HCP Terraformの利用有無と影響範囲を棚卸しする",
+          "ベンダー一次情報とサービス稼働状況・対応手順を確認する"
+        ],
+        "reason": "重要度は、クラウド型インフラ基盤の不正アクセスによるサービス停止であり適用性評価の優先度が高いため「高」です。確認目安は、進行中のクラウドサービス障害に対して通常の運用手順で今週中に確認する価値があるため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:483f937385b5f7fd4d1c8c2382854e6b281c6bb4cf4a6f2953fb41835bfa3db7",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "canonical_url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "published_at": "2026-12-12T19:10:06+09:00",
+      "fetched_at": "2026-12-13T18:40:20.215491+09:00",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "raw_title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "raw_excerpt": null,
+      "content_hash": "sha256:448cdbefbc3034f9f584f218da9a0c132c0ee00d93fcc2dcb132d5d10fc4081b",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-13T18:41:11.287335+09:00",
+        "category": "攻撃・脅威動向",
+        "category_version": "v1",
+        "category_reason": "攻撃者がAIフレームワークを使用して機密情報を探索する手法やキャンペーンが主題であるため。",
+        "tags": [
+          "AI",
+          "インシデント"
+        ],
+        "importance": "高",
+        "urgency": "今週確認",
+        "summary": "Microsoftによると、NemesIISの欠陥を利用して侵入した攻撃者が、ARTEX AIフレームワークを活用しサーバー上でマシンキーやデータベース認証情報などの機密情報を探索していたことが判明しました。最初のコマンドはコードコンパイルから約1秒後に実行され、探索は約21分間継続しました。",
+        "financial_impact": "クラシックASP.NET環境や対象の脆弱性に関連するサーバーを利用している場合に関係します。",
+        "recommended_actions": [
+          "クラシックASP.NETを利用する環境における不正アクセスの有無や侵害兆候を調査する",
+          "ベンダーから提供される関連する脅威情報やIoCと自社ログを照合する"
+        ],
+        "reason": "重要度は、AIを活用した高度な侵害手法による攻撃活動であり適用性評価の優先度が高いため「高」です。確認目安は、進行中の攻撃に関する具体的な脅威動向の把握や影響範囲の確認を通常手順で行うため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:b2163ab954fde519b18f27797bfa2fd97d7accf147f53cd597d4170450e07a59",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+      "canonical_url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+      "published_at": "2026-12-12T19:06:50+09:00",
+      "fetched_at": "2026-12-13T18:40:20.215491+09:00",
+      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+      "raw_title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+      "raw_excerpt": null,
+      "content_hash": "sha256:4ac62bec80c4eb709052b111832c350a8b588aaf6d98f71c64f89f677ee39070",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-13T18:41:27.739108+09:00",
+        "category": "AI・新技術リスク",
+        "category_version": "v1",
+        "category_reason": "AIを活用したコード脆弱性の探索とバグ報奨金プログラムの動向が主題であるため。",
+        "tags": [
+          "AI"
+        ],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "コードホスティングプラットフォームであるGitHubは、年初からバグ報奨金として96万7千ドル以上を支払ったと発表しました。AIを活用した脆弱性探索の進展が、報奨金の支払額増加に寄与しています。",
+        "financial_impact": "金融機関への直接的な影響や関係を示す具体的な情報は含まれておらず、AIを活用したセキュリティ脆弱性探索の動向に関する参考情報にとどまります。",
+        "recommended_actions": [],
+        "reason": "重要度は、一般的なバグ報奨金プログラムの支払い実績に関する報道であり固有のトリアージ根拠に乏しいため「低」です。確認目安は、短期的な対応期限や個別のアクションを要する情報ではないため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:1522aea5f2ad1804d47fb3661078734198e44e1e3d179f3681b8134276530daa",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "canonical_url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "published_at": "2026-12-12T18:44:28+09:00",
+      "fetched_at": "2026-12-13T18:40:20.215491+09:00",
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "raw_title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "raw_excerpt": null,
+      "content_hash": "sha256:ad754f5327d2ccdad7bddb9aff1067b0ef4274fa0d76e26894cb7a0be7385092",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-13T18:41:44.467133+09:00",
+        "category": "攻撃・脅威動向",
+        "category_version": "v1",
+        "category_reason": "ロシアのAPTグループによる攻撃手法やバックドアの脅威動向を主題にしているため",
+        "tags": [
+          "APT",
+          "ランサムウェア"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "マイクロソフトによると、ロシアに関連するとみられるAPTグループが、メモリ上でC#ソースコードを動的にコンパイル・実行するWindowsバックドア「ShadowWraith」を使用していることが判明しました。コードが外部から送信されるため、感染後の挙動を固定せずに柔軟な制御が可能となります。",
+        "financial_impact": "金融機関への直接的な影響や標的は記事内で特定されておらず、APTグループによる特定の攻撃キャンペーンに関する脅威動向として参考情報となります。",
+        "recommended_actions": [
+          "ベンダーから提供される脅威情報やIOCを基に、関連する不審なメモリ活動やプロセス挙動の有無を監視する"
+        ],
+        "reason": "重要度は、ロシアのAPTグループによる新たな攻撃手法の脅威動向であり状況把握の価値はあるが、具体的な標的や影響が限定的であるため「中」です。確認目安は、進行中の具体的な被害や差し迫った期限の記載がないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    }
+  ]
+}
