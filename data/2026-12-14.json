@@ -1,0 +1,269 @@
+{
+  "schema_version": 2,
+  "digest_date": "2026-12-14",
+  "generated_at": "2026-12-14T19:00:34.593018+09:00",
+  "generator": {
+    "application": "security-digest",
+    "model": "gemini-2.5-flash",
+    "article_prompt_version": "article-analysis-v8",
+    "brief_prompt_version": "today-brief-extractive-v2"
+  },
+  "run": {
+    "status": "success",
+    "overwrite_policy": "replace",
+    "total_items": 4,
+    "ai_attempted_count": 3,
+    "ai_success_count": 3,
+    "ai_fallback_count": 0,
+    "ai_failed_count": 0,
+    "ai_not_attempted_count": 0,
+    "policy_excluded_count": 1,
+    "ai_eligible_count": 3
+  },
+  "counts": {
+    "importance": {
+      "高": 2,
+      "中": 0,
+      "低": 1,
+      "未判定": 0
+    },
+    "urgency": {
+      "本日確認": 1,
+      "今週確認": 0,
+      "参考": 2,
+      "未判定": 0
+    },
+    "category": {
+      "脆弱性・パッチ": 1,
+      "攻撃・脅威動向": 0,
+      "インシデント": 1,
+      "規制・ガバナンス": 1,
+      "クラウド・サプライチェーン": 0,
+      "AI・新技術リスク": 0,
+      "その他": 0,
+      "未判定": 0
+    }
+  },
+  "brief": {
+    "status": "success",
+    "model": "deterministic-extractive",
+    "prompt_version": "today-brief-extractive-v2",
+    "overview": "Brief対象3件｜重要度「高」2件｜本日確認1件｜今週確認0件\nBrief対象の記事のうち、本日中に適用性または初動要否を確認する記事が1件あります。",
+    "important_highlights": [
+      "脅威アクターが、Viteに存在する修正済みの不適切なエスケープに関する脆弱性（CVE-2026-140097、CVSS: 9.1）を悪用し、Anthropic ClaudeやOpenAI CodexなどのAIコーディングツールに関連する認証情報やトークンを窃取するインプラントを配信しています。",
+      "トランプ大統領は、AIを活用した攻撃が州に影響を与えている事態を受け、政権に対し高度なAIツールを活用した自身のサイバーセキュリティ強化を指示する大統領令を出しました。"
+    ],
+    "discussion_points": [
+      "脅威アクターが、Viteに存在する修正済みの不適切なエスケープに関する脆弱性（CVE-2026-140097、CVSS: 9.1）を悪用し、Anthropic ClaudeやOpenAI CodexなどのAIコーディングツールに関連する認証情報やトークンを窃取するインプラントを配信しています。\nAIコーディングツールやViteを開発・利用している場合に適用性評価の対象となりますが、金融機関における直接的な利用有無は記事から確認できません。",
+      "トランプ大統領は、AIを活用した攻撃が州に影響を与えている事態を受け、政権に対し高度なAIツールを活用した自身のサイバーセキュリティ強化を指示する大統領令を出しました。\n米連邦政府の政策およびサイバーセキュリティ見直しに関する動向であり、金融機関への直接的かつ具体的な規制変更や影響は記事から確認できません。"
+    ],
+    "check_items": [
+      "該当するViteのバージョン・構成の利用有無と影響範囲を確認する",
+      "ベンダー一次情報および修正版・パッチの適用状況を確認する"
+    ],
+    "error_type": null
+  },
+  "items": [
+    {
+      "id": "sha256:2a3827d165157a2f87f11f4f6f6cc3575a141bbae139afeee160f64a28bf25a6",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+      "canonical_url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+      "published_at": "2026-12-14T18:26:25+09:00",
+      "fetched_at": "2026-12-14T18:59:28.120914+09:00",
+      "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+      "raw_title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+      "raw_excerpt": null,
+      "content_hash": "sha256:57795fbfed308822dedf4480d70282d8c38e577d2629dad89959c7b31eca27ad",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-14T18:59:29.874850+09:00",
+        "category": "規制・ガバナンス",
+        "category_version": "v1",
+        "category_reason": "米政府による連邦サイバーセキュリティの見直し指示およびAI関連の政策的動向が主題であるためです。",
+        "tags": [
+          "AI",
+          "規制"
+        ],
+        "importance": "高",
+        "urgency": "参考",
+        "summary": "トランプ大統領は、AIを活用した攻撃が州に影響を与えている事態を受け、政権に対し高度なAIツールを活用した自身のサイバーセキュリティ強化を指示する大統領令を出しました。",
+        "financial_impact": "米連邦政府の政策およびサイバーセキュリティ見直しに関する動向であり、金融機関への直接的かつ具体的な規制変更や影響は記事から確認できません。",
+        "recommended_actions": [],
+        "reason": "重要度は、金融分野の政策的・規制的な動向として対応方針の確認対象となるため「高」です。確認目安は、具体的な対応期限や差し迫った脅威の記述がなく、中長期的な動向把握が中心となるため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:f2762cd97a27941bbbcf4ff701301973c8a996ed156106595e6a76067526e25e",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+      "canonical_url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+      "published_at": "2026-12-14T18:02:47+09:00",
+      "fetched_at": "2026-12-14T18:59:28.120914+09:00",
+      "title": "Five European Airlines Disclose Customer Data Breaches",
+      "raw_title": "Five European Airlines Disclose Customer Data Breaches",
+      "raw_excerpt": null,
+      "content_hash": "sha256:6576db5f6048e474979acd21a27c71313da53ff96c55396d8cb1bcc37fa5f957",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-14T18:59:46.166902+09:00",
+        "category": "インシデント",
+        "category_version": "v1",
+        "category_reason": "決済プロバイダーを契機とした実際の顧客データ漏えいインシデントが主題であるため。",
+        "tags": [
+          "インシデント",
+          "情報漏えい",
+          "サプライチェーン"
+        ],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "欧州の航空会社5社が顧客データの漏えいを公表しました。決済プロバイダーAPEXX Globalにおける侵害により、3社の航空会社の顧客57万5千人以上に影響が出ています。",
+        "financial_impact": "欧州の航空会社および特定決済プロバイダーの事例であり、金融機関への直接的な関係は確認できず、他業界のサプライチェーンインシデントとしての参考情報にとどまります。",
+        "recommended_actions": [],
+        "reason": "重要度は、金融機関への直接的関係が確認できない他業界のサプライチェーンインシデントであるため「低」です。確認目安は、短期的な対応期限や自社への直接的影響の根拠がないため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:7bb9572f2d6a1cc7a8368cae972d5c80fc37cbf94ffc596247b94f37ff041ab6",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "canonical_url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "published_at": "2026-12-14T16:57:25+09:00",
+      "fetched_at": "2026-12-14T18:59:28.120914+09:00",
+      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "raw_title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "raw_excerpt": null,
+      "content_hash": "sha256:dccceb19342fe8238a38ed915ce8bcdb0f234c51d47f8ee4c62b0cc473fe6f9e",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-14T19:00:03.088886+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "Viteの脆弱性CVE-2026-140097に対する攻撃やパッチ適用状況が主題であるため。",
+        "tags": [
+          "CVE",
+          "ゼロデイ",
+          "悪用確認済み",
+          "パッチ",
+          "AI"
+        ],
+        "importance": "高",
+        "urgency": "本日確認",
+        "summary": "脅威アクターが、Viteに存在する修正済みの不適切なエスケープに関する脆弱性（CVE-2026-140097、CVSS: 9.1）を悪用し、Anthropic ClaudeやOpenAI CodexなどのAIコーディングツールに関連する認証情報やトークンを窃取するインプラントを配信しています。",
+        "financial_impact": "AIコーディングツールやViteを開発・利用している場合に適用性評価の対象となりますが、金融機関における直接的な利用有無は記事から確認できません。",
+        "recommended_actions": [
+          "該当するViteのバージョン・構成の利用有無と影響範囲を確認する",
+          "ベンダー一次情報および修正版・パッチの適用状況を確認する",
+          "AIコーディングツール周辺の認証情報やトークンに不正アクセスの痕跡がないか確認する"
+        ],
+        "reason": "重要度は、CVSS9.1の重大な脆弱性でありAIコーディングツールの認証情報等を狙う積極的な攻撃が確認されているため「高」です。確認目安は、実悪用が進行中で早急な影響確認の必要性があるため「本日確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:61c2d53483995818eb8f66d8bd9710825cc3ef5fc3f6bda58cf7467b9b83e9f9",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+      "canonical_url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+      "published_at": "2026-12-14T16:48:35+09:00",
+      "fetched_at": "2026-12-14T18:59:28.120914+09:00",
+      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+      "raw_title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+      "raw_excerpt": null,
+      "content_hash": "sha256:1e647a19fe048c9729f8d44fd9944971b857d6c21c057aa58855b39d8cd9daa7",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "metadata_only",
+        "ai_eligible": false,
+        "downgrade_reason": "verbatim_long_match",
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "not_attempted",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": null,
+        "category": null,
+        "category_version": "v1",
+        "category_reason": null,
+        "tags": [],
+        "importance": null,
+        "urgency": null,
+        "summary": null,
+        "financial_impact": null,
+        "recommended_actions": [],
+        "reason": null,
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    }
+  ]
+}
