@@ -1,0 +1,1048 @@
+{
+  "schema_version": 2,
+  "digest_date": "2026-12-19",
+  "generated_at": "2026-12-19T10:23:42.789592+09:00",
+  "generator": {
+    "application": "security-digest",
+    "model": "gemini-2.5-flash",
+    "article_prompt_version": "article-analysis-v8",
+    "brief_prompt_version": "today-brief-extractive-v2"
+  },
+  "run": {
+    "status": "success",
+    "overwrite_policy": "replace",
+    "total_items": 19,
+    "ai_attempted_count": 14,
+    "ai_success_count": 14,
+    "ai_fallback_count": 0,
+    "ai_failed_count": 0,
+    "ai_not_attempted_count": 0,
+    "policy_excluded_count": 5,
+    "ai_eligible_count": 14
+  },
+  "counts": {
+    "importance": {
+      "高": 9,
+      "中": 1,
+      "低": 4,
+      "未判定": 0
+    },
+    "urgency": {
+      "本日確認": 2,
+      "今週確認": 8,
+      "参考": 4,
+      "未判定": 0
+    },
+    "category": {
+      "脆弱性・パッチ": 6,
+      "攻撃・脅威動向": 2,
+      "インシデント": 3,
+      "規制・ガバナンス": 0,
+      "クラウド・サプライチェーン": 1,
+      "AI・新技術リスク": 1,
+      "その他": 1,
+      "未判定": 0
+    }
+  },
+  "brief": {
+    "status": "success",
+    "model": "deterministic-extractive",
+    "prompt_version": "today-brief-extractive-v2",
+    "overview": "Brief対象14件｜重要度「高」9件｜本日確認2件｜今週確認8件\nBrief対象の記事のうち、本日中に適用性または初動要否を確認する記事が2件あります。",
+    "important_highlights": [
+      "CVE-2026-154269はDrupalのJSON:APIモジュールを介して未認証の攻撃者が制限されたデータを読み取ることが可能な脆弱性であり、現在悪用が確認されています。",
+      "攻撃者はCVE-2026-151754を悪用してBarracuda ESGアプライアンスのルートアクセスを獲得し、ログの削除や永続的ファイルの配置を行いました。",
+      "脅威アクターが1Passwordの開発者を標的にした偽の採用面接を通じてGitHub CLIのOAuthトークンを盗み出し、それを使用してデータのダウンロードや悪意あるコードのプッシュを行いました。"
+    ],
+    "discussion_points": [
+      "CVE-2026-154269はDrupalのJSON:APIモジュールを介して未認証の攻撃者が制限されたデータを読み取ることが可能な脆弱性であり、現在悪用が確認されています。\nDrupalを利用している場合に限り、適用性確認の対象になります。",
+      "攻撃者はCVE-2026-151754を悪用してBarracuda ESGアプライアンスのルートアクセスを獲得し、ログの削除や永続的ファイルの配置を行いました。\nBarracuda ESGアプライアンスを利用している場合に適用性確認の対象となります。"
+    ],
+    "check_items": [
+      "DrupalおよびJSON:APIモジュールの利用有無と該当バージョンの稼働状況を確認する",
+      "該当するBarracuda ESGアプライアンスの利用有無と影響バージョン・外部露出を確認する"
+    ],
+    "error_type": null
+  },
+  "items": [
+    {
+      "id": "sha256:0841f86686a722e741f38e34f38e03dcd9624f3794554bae8bffa368799513ae",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "canonical_url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "published_at": "2026-12-19T02:45:31+09:00",
+      "fetched_at": "2026-12-19T10:19:01.430867+09:00",
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "raw_title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "raw_excerpt": null,
+      "content_hash": "sha256:9f37be3e2be3826e2fbd8449e96de5f14df05ca53f30942ef136b5cccd0a72cf",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-19T10:19:03.123541+09:00",
+        "category": "攻撃・脅威動向",
+        "category_version": "v1",
+        "category_reason": "新たなバックドアを用いた攻撃キャンペーンや手法が主題であるためです。",
+        "tags": [
+          "フィッシング"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "侵害されたWordPressサイト上のClickFixソーシャルエンジニアリング誘導やKongTuke TDSを介して、Rust製の新しいバックドア「SUOMIRAT」を展開する攻撃キャンペーンが確認されました。",
+        "financial_impact": "金融機関への直接的な影響は記事から確認できませんが、組織の端末や従業員が類似のソーシャルエンジニアリング誘導に遭うリスクの評価対象となります。",
+        "recommended_actions": [
+          "ClickFix攻撃を用いた誘導手法に関する社内での注意喚起の必要性を評価する",
+          "ベンダーが公開している脅威情報を確認し監視体制の対象範囲を検証する"
+        ],
+        "reason": "重要度は、新たなRust製バックドアを用いた攻撃手法やキャンペーンに関する情報で、組織的な脅威動向として評価の価値があるため「中」です。確認目安は、具体的な侵害報告や短期的な対応期限の記述はないものの、通常の脅威情報確認プロセスへ載せるため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:6842dc17ec396b108aed08124fdd4b723f1762f994b6cdba8c9ebfaffa280ff8",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "published_at": "2026-12-19T02:44:35+09:00",
+      "fetched_at": "2026-12-19T10:19:01.430867+09:00",
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "raw_title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "raw_excerpt": null,
+      "content_hash": "sha256:8021bc3839ee94cc95f1ba7579643fec49981ab19b066f7833c8aace766769cf",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "metadata_only",
+        "ai_eligible": false,
+        "downgrade_reason": "verbatim_long_match",
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "not_attempted",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": null,
+        "category": null,
+        "category_version": "v1",
+        "category_reason": null,
+        "tags": [],
+        "importance": null,
+        "urgency": null,
+        "summary": null,
+        "financial_impact": null,
+        "recommended_actions": [],
+        "reason": null,
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:73bebdd06a33e11be3f8a37b0a680286ece86504c2b1526ac6c7b7876dbf8dae",
+      "source_id": "microsoft_security",
+      "source_name": "Microsoft Security",
+      "source_type": "ベンダー情報",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+      "canonical_url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+      "published_at": "2026-12-19T02:00:00+09:00",
+      "fetched_at": "2026-12-19T10:19:01.430867+09:00",
+      "title": "Accelerating the transition to stronger cryptography",
+      "raw_title": "Accelerating the transition to stronger cryptography",
+      "raw_excerpt": null,
+      "content_hash": "sha256:2b02067a3ab126ea939c7ee8e80a0bb26a8c6dfccc7120ce3be9b615c332051f",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "metadata_only",
+        "effective_mode": "metadata_only",
+        "ai_eligible": false,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "not_attempted",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": null,
+        "category": null,
+        "category_version": "v1",
+        "category_reason": null,
+        "tags": [],
+        "importance": null,
+        "urgency": null,
+        "summary": null,
+        "financial_impact": null,
+        "recommended_actions": [],
+        "reason": null,
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:94e033c1ef77c873e31b18dd360ceae5084664f0c58262a859289ab26b85e329",
+      "source_id": "microsoft_security",
+      "source_name": "Microsoft Security",
+      "source_type": "ベンダー情報",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+      "canonical_url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+      "published_at": "2026-12-19T02:00:00+09:00",
+      "fetched_at": "2026-12-19T10:19:01.430867+09:00",
+      "title": "MDASH helps teams strengthen cryptography in source code",
+      "raw_title": "MDASH helps teams strengthen cryptography in source code",
+      "raw_excerpt": null,
+      "content_hash": "sha256:4c19f503c3cb49c8d5455637789d4c979e235870c27f5e7a9cdb962b86cb9a5c",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "metadata_only",
+        "effective_mode": "metadata_only",
+        "ai_eligible": false,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "not_attempted",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": null,
+        "category": null,
+        "category_version": "v1",
+        "category_reason": null,
+        "tags": [],
+        "importance": null,
+        "urgency": null,
+        "summary": null,
+        "financial_impact": null,
+        "recommended_actions": [],
+        "reason": null,
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:383953c944182bbee4efedd52a5e8fe639836183759c1d3cec5973b9c4890747",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+      "canonical_url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+      "published_at": "2026-12-18T23:36:17+09:00",
+      "fetched_at": "2026-12-19T10:19:01.430867+09:00",
+      "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+      "raw_title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+      "raw_excerpt": null,
+      "content_hash": "sha256:fd831fd5ff79bf6efb361a0722e5a50d6666f6eb23c4e22cacab8dfec7ce0e8a",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-19T10:19:36.055166+09:00",
+        "category": "その他",
+        "category_version": "v1",
+        "category_reason": "複数の異なるセキュリティ関連の話題を扱ったまとめ記事であり、特定の単一主題に限定されないため。",
+        "tags": [],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "デロイトでの情報漏えいや仮想通貨の盗難、VMwareの脆弱性など、複数の異なるセキュリティの話題を簡潔に紹介するまとめ記事です。",
+        "financial_impact": "金融機関への直接的な関係は確認できず、他業界の事例や個別事案の参考情報にとどまります。",
+        "recommended_actions": [],
+        "reason": "重要度は、新しいfactsや個別の深い分析を伴わないまとめ記事であり固有のトリアージ根拠に乏しいため「低」です。確認目安は、短期的な対応期限やアクションがなく知識更新が中心となるため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:b227d823a0dff42683e5ea4bf2022a868e097ca8187e2670bd7d350241737ba1",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+      "canonical_url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+      "published_at": "2026-12-18T23:31:09+09:00",
+      "fetched_at": "2026-12-19T10:19:01.430867+09:00",
+      "title": "Fake Job Interview Led to 1Password Data Breach",
+      "raw_title": "Fake Job Interview Led to 1Password Data Breach",
+      "raw_excerpt": null,
+      "content_hash": "sha256:3322323aea96ae03ea1909546f42b7828413054fe52a484d099956905aaedadd",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-19T10:19:52.657256+09:00",
+        "category": "インシデント",
+        "category_version": "v1",
+        "category_reason": "開発者を狙った攻撃によるデータ侵害の実際の事例が主題であるため。",
+        "tags": [
+          "インシデント",
+          "情報漏えい",
+          "認証",
+          "サプライチェーン"
+        ],
+        "importance": "高",
+        "urgency": "今週確認",
+        "summary": "脅威アクターが1Passwordの開発者を標的にした偽の採用面接を通じてGitHub CLIのOAuthトークンを盗み出し、それを使用してデータのダウンロードや悪意あるコードのプッシュを行いました。",
+        "financial_impact": "金融機関における開発環境や外部サービス（GitHub等の開発プラットフォームや認証トークン）の利用・委託管理に関連するサプライチェーン上の参考事例となります。",
+        "recommended_actions": [
+          "開発環境におけるGitHub CLIやOAuthトークンの利用状況を確認する",
+          "採用活動や外部連携における不正アクセス経路の監視と認証情報の保護状況を評価する"
+        ],
+        "reason": "重要度は、広く利用されるパスワード管理サービスを狙った実際のサプライチェーン侵害インシデントであり適用性評価の優先度が高いため「高」です。確認目安は、進行中の重大な期限や即時パッチ適用の対象ではないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:c49de12aff22ba27e16058518e7d467ff72119d62f68f5a514a4f648602dab08",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+      "canonical_url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+      "published_at": "2026-12-18T21:53:57+09:00",
+      "fetched_at": "2026-12-19T10:19:01.430867+09:00",
+      "title": "Microsoft Security Scan Triggered Major Azure Outage",
+      "raw_title": "Microsoft Security Scan Triggered Major Azure Outage",
+      "raw_excerpt": null,
+      "content_hash": "sha256:09de649a25d27dae9c9820d1d417cbc98a8efdde1c9139c7bb6e97fa828adf19",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-19T10:20:09.324742+09:00",
+        "category": "インシデント",
+        "category_version": "v1",
+        "category_reason": "内部のセキュリティスキャンに起因して複数の地域でAzureストレージサーバーがオフラインとなった大規模な障害事象が主題であるため。",
+        "tags": [
+          "クラウド",
+          "インシデント",
+          "業務停止"
+        ],
+        "importance": "高",
+        "urgency": "今週確認",
+        "summary": "内部のセキュリティスキャンにより休眠状態だったホストエージェントの不具合が露呈し、複数リージョンにわたりAzureストレージサーバーがオフラインとなる大規模な障害が発生しました。",
+        "financial_impact": "Azureを利用している金融機関において、クラウドインフラストラクチャの可用性や委託先の稼働状況に関する影響を確認する必要が生じます。",
+        "recommended_actions": [
+          "Azureを利用しているシステムにおける影響範囲や過去の稼働状況を確認する",
+          "提供者側からの障害原因および再発防止策に関する公式情報を確認する"
+        ],
+        "reason": "重要度は、多くの金融機関が利用する主要なクラウド基盤の広範な大規模障害であり適用性評価の優先度が高いため「高」です。確認目安は、進行中の継続的な侵害や緊急パッチ適用の要件ではなく通常の状況確認・影響把握の対象となるため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:0f85feeb36c13f7012f3e5c561a40a56ffe0bba5c6e2f7ac2954e2d1644a5634",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+      "canonical_url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+      "published_at": "2026-12-18T21:20:42+09:00",
+      "fetched_at": "2026-12-19T10:19:01.430867+09:00",
+      "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+      "raw_title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+      "raw_excerpt": null,
+      "content_hash": "sha256:8580373cbc4bca599168d19c58f19fa333f83004b6793cfc88aa12057d5b7b84",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-19T10:20:25.799152+09:00",
+        "category": "クラウド・サプライチェーン",
+        "category_version": "v1",
+        "category_reason": "サイバーセキュリティ企業によるAIセキュリティ・アイデンティティ保護企業の買収（事業統合）が主題であるため。",
+        "tags": [],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "パロアルトネットワークスはClutch Securityの買収を確認しました。同社のAIエージェント発見およびアイデンティティ保護機能は、パロアルトネットワークスのPrisma AIRSおよびIdiraプラットフォームに統合されます。",
+        "financial_impact": "金融機関への直接的な影響は確認できず、サードパーティ製セキュリティ製品の動向に関する参考情報にとどまります。",
+        "recommended_actions": [],
+        "reason": "重要度は、特定の脆弱性やインシデントではなく、一般的な企業買収に関する報道であり固有のトリアージ根拠に乏しいため「低」です。確認目安は、短期的な対応やパッチ適用等の期限がなく状況把握・知識更新が中心となるため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:cc0805a8f1cfd9953667aa06e20e4c594a73a1244cf6779d88f7a62459105b68",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "canonical_url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "published_at": "2026-12-18T21:02:23+09:00",
+      "fetched_at": "2026-12-19T10:19:01.430867+09:00",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "raw_title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "raw_excerpt": null,
+      "content_hash": "sha256:74565f2308a523cc7c8284d4fc392d9ae7b14cbc9eea8af2567fcd0da6668850",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-19T10:20:42.547453+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "AIゲートウェイであるLiteLLMプロキシにおける複数の重大な脆弱性とセキュリティアドバイザリの公開が主題であるため",
+        "tags": [
+          "パッチ",
+          "AI",
+          "認証"
+        ],
+        "importance": "高",
+        "urgency": "今週確認",
+        "summary": "LiteLLMプロキシに任意の有効なキーを持つ呼び出し元がゲートウェイの完全な管理者制御を掌握し、AIプロバイダーのキーやマスターキーなどの機密情報を読み取ることができる重大な欠陥が、プロジェクトのメンテナーによって5件のセキュリティアドバイザリで開示されました。",
+        "financial_impact": "企業アプリケーションとAIモデルプロバイダーの間でLiteLLMプロキシを利用している場合に限り、適用性確認の対象となります。",
+        "recommended_actions": [
+          "LiteLLMプロキシの利用有無と対象バージョン・構成を確認する",
+          "ベンダー一次情報である5件のセキュリティアドバイザリと修正版・緩和策を確認する"
+        ],
+        "reason": "重要度は、企業が利用するAIゲートウェイ基盤における管理者乗っ取りやAPIキー窃取につながる重大な脆弱性であり、適用性評価の優先度が高いため「高」です。確認目安は、修正版や緩和策の確認が必要であるが即時対応を示す時間的根拠（実悪用の新規追加等）がないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:f1a5853a4ff9e7ffd0d26d4f9c50714069c8f500bc381c88da2c90e96ff4a0d2",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+      "canonical_url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+      "published_at": "2026-12-18T20:41:57+09:00",
+      "fetched_at": "2026-12-19T10:19:01.430867+09:00",
+      "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+      "raw_title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+      "raw_excerpt": null,
+      "content_hash": "sha256:08e15916a21aa4624aa20a3de95cc1e1621dca34e486c126f4358b1c61a66770",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-19T10:20:58.959264+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "製品の脆弱性と攻撃での悪用が主題であるため。",
+        "tags": [
+          "悪用確認済み",
+          "認証",
+          "パッチ"
+        ],
+        "importance": "高",
+        "urgency": "今週確認",
+        "summary": "セルフホスト型のPingAMのデフォルトかつ硬化されていないインストール環境における不適切な検証の脆弱性により、攻撃者が特権的なアクセスを獲得するおそれがあります。",
+        "financial_impact": "セルフホスト型のPingAMを利用している場合に限り、適用性確認の対象となります。",
+        "recommended_actions": [
+          "該当するセルフホスト型PingAMの利用有無とバージョン・構成を確認する",
+          "ベンダー一次情報および修正版・緩和策を確認し対応要否を評価する"
+        ],
+        "reason": "重要度は、認証やアクセス管理に関わる製品の重大な脆弱性で適用性評価の優先度が高いため「高」です。確認目安は、実悪用が報じられているものの直近のKEV新規追加には含まれず、通常の評価プロセスへ載せるため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:f2b31041d236f9a1f1e6f63cf71c91d6b79a69dee2be88cc78b9a50a5cadb493",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "canonical_url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "published_at": "2026-12-18T20:37:38+09:00",
+      "fetched_at": "2026-12-19T10:19:01.430867+09:00",
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "raw_title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "raw_excerpt": null,
+      "content_hash": "sha256:47ae72a42204fe779868347b26d2359bc667571f353ca4f30102eeed866a1913",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-19T10:21:15.401700+09:00",
+        "category": "攻撃・脅威動向",
+        "category_version": "v1",
+        "category_reason": "イラン関与が疑われるサイバー・スパイキャンペーンによる偽サイトやバックドアを用いた攻撃手法が主題であるため。",
+        "tags": [
+          "APT"
+        ],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "イラン関与が疑われるサイバー・スパイ活動が、シンクタンクの専門家や元官僚、外部有識者を標的として偽のAtlantic CouncilやCBS Newsのページを作成し、macOSおよびWindows向けのバックドアを配布していることが明らかになりました。",
+        "financial_impact": "シンクタンク関係者や元官僚らを標的としたスパイ活動に関する報道であり、金融機関への直接的な関係は確認できません。",
+        "recommended_actions": [],
+        "reason": "重要度は、特定の専門家や元官僚らを標的としたスパイ活動の事例であり金融機関に対する固有のトリアージ根拠に乏しいため「低」です。確認目安は、短期的な対応期限や直接的な脅威の記述がなく状況把握が中心となるため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:f820ea709164325d8aa139190b0c94fe1cf645edb0ff939526ea6d23b55e903a",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "canonical_url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "published_at": "2026-12-18T20:25:19+09:00",
+      "fetched_at": "2026-12-19T10:19:01.430867+09:00",
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "raw_title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "raw_excerpt": null,
+      "content_hash": "sha256:7ffa078a79cce6256c695cbb5847c283e3fbe5265cdc95be0f59a92195826557",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-19T10:21:31.848444+09:00",
+        "category": "AI・新技術リスク",
+        "category_version": "v1",
+        "category_reason": "AIアプリケーションのセキュリティ対策やガードレールの有効性検証を主題としているため",
+        "tags": [
+          "AI",
+          "LLM"
+        ],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "セキュリティチームが従来の制御策を定期的にテストする一方で、AIアプリケーションの周辺制御は十分に進んでおらず、多くの組織がプロンプトインジェクションやジェイルブレイクの検証を行わずに本番稼働させているという課題について解説しています。",
+        "financial_impact": "金融機関におけるAIアプリケーションの導入・検証に関する一般的な参考情報であり、直接的な影響や個別事案は確認できません。",
+        "recommended_actions": [],
+        "reason": "重要度は、具体的な脆弱性やインシデントを伴わず一般的なセキュリティ管理の考察が中心のため「低」です。確認目安は、短期的な対応期限や即時確認の根拠がないため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:45fe1c412d6498bc100c938ce4ec38718abecf5904f83c32f84c4a900ff619ff",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "canonical_url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "published_at": "2026-12-18T20:13:35+09:00",
+      "fetched_at": "2026-12-19T10:19:01.430867+09:00",
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "raw_title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "raw_excerpt": null,
+      "content_hash": "sha256:ac34b695d14f3fde6f95cc393a908884a27c59f6e65ed2386bc734cd7ce22193",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "metadata_only",
+        "ai_eligible": false,
+        "downgrade_reason": "output_length_violation",
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "not_attempted",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": null,
+        "category": null,
+        "category_version": "v1",
+        "category_reason": null,
+        "tags": [],
+        "importance": null,
+        "urgency": null,
+        "summary": null,
+        "financial_impact": null,
+        "recommended_actions": [],
+        "reason": null,
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:a85023fb2ba9ebd7dc2dc30eac42443b29aeeeaa064e911d03606d6ecbe349a0",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+      "canonical_url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+      "published_at": "2026-12-18T20:04:15+09:00",
+      "fetched_at": "2026-12-19T10:19:01.430867+09:00",
+      "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+      "raw_title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+      "raw_excerpt": null,
+      "content_hash": "sha256:5dc7566f3e12f4c27db23c441fa66b545e6dd4664a7c02386292d84949740333",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-19T10:22:05.110845+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "Drupalの脆弱性と実悪用の動静が主題であるため。",
+        "tags": [
+          "CVE",
+          "ゼロデイ",
+          "悪用確認済み",
+          "パッチ"
+        ],
+        "importance": "高",
+        "urgency": "本日確認",
+        "summary": "CVE-2026-154269はDrupalのJSON:APIモジュールを介して未認証の攻撃者が制限されたデータを読み取ることが可能な脆弱性であり、現在悪用が確認されています。",
+        "financial_impact": "Drupalを利用している場合に限り、適用性確認の対象になります。",
+        "recommended_actions": [
+          "DrupalおよびJSON:APIモジュールの利用有無と該当バージョンの稼働状況を確認する",
+          "ベンダーからの一次情報・修正版・パッチ・緩和策の提供状況を確認する",
+          "関連システムにおける不正アクセスの痕跡を監視・確認する"
+        ],
+        "reason": "重要度は、未認証で悪用可能な共通基盤の脆弱性で、実悪用が確認されており適用性評価の優先度が高いため「高」です。確認目安は、実悪用が進行中で時間的根拠があるため「本日確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:bf4a88ce8c4e12befb7fc872a9e43eb8712e03f8712f94915003a493b4f94c3a",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+      "canonical_url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+      "published_at": "2026-12-18T18:12:30+09:00",
+      "fetched_at": "2026-12-19T10:19:01.430867+09:00",
+      "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+      "raw_title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+      "raw_excerpt": null,
+      "content_hash": "sha256:7f7bd74c7a88ce2be8f6423726fd961bb0971ab6aaa34190a9ffec32502e079c",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-19T10:22:21.545065+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "特定の製品における脆弱性とそれを利用した攻撃について報じているため",
+        "tags": [
+          "CVE",
+          "悪用確認済み",
+          "パッチ"
+        ],
+        "importance": "高",
+        "urgency": "本日確認",
+        "summary": "攻撃者はCVE-2026-151754を悪用してBarracuda ESGアプライアンスのルートアクセスを獲得し、ログの削除や永続的ファイルの配置を行いました。",
+        "financial_impact": "Barracuda ESGアプライアンスを利用している場合に適用性確認の対象となります。",
+        "recommended_actions": [
+          "該当するBarracuda ESGアプライアンスの利用有無と影響バージョン・外部露出を確認する",
+          "ベンダー一次情報と修正版・パッチ・緩和策を確認し対応要否を評価する",
+          "侵害兆候が確認された場合はログや永続的ファイルの有無を確認する"
+        ],
+        "reason": "重要度は、広く利用されるアプライアンス製品における実悪用を伴う深刻な脆弱性で適用性評価の優先度が高いため「高」です。確認目安は、実悪用が進行中で時間的根拠があるため「本日確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:dafd30c5f704d12ecfa0b8a967be568e5dea39af671b6da323ef969cdcca3473",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+      "canonical_url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+      "published_at": "2026-12-18T18:06:31+09:00",
+      "fetched_at": "2026-12-19T10:19:01.430867+09:00",
+      "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+      "raw_title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+      "raw_excerpt": null,
+      "content_hash": "sha256:2ed563cebce1aa2c4a740c0e7f0283e1ef09c41e279cff35165432e473f99751",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-19T10:22:38.066096+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "SonicWall製アプライアンスの認証バイパス脆弱性と修正に関する記事であるため。",
+        "tags": [
+          "パッチ",
+          "認証"
+        ],
+        "importance": "高",
+        "urgency": "今週確認",
+        "summary": "SonicWallは、SMA 1000アプライアンスにおける認証バイパスの脆弱性を修正しました。未認証の攻撃者がアプライアンスの設定を読み取り、OSを乗っ取る恐れがあります。",
+        "financial_impact": "SonicWall SMA 1000アプライアンスを運用している金融機関や委託先環境において、適用性確認の対象になります。",
+        "recommended_actions": [
+          "該当するSonicWall SMA 1000アプライアンスの利用有無と影響バージョン・外部露出を確認する",
+          "ベンダー一次情報と修正版・パッチの適用状況を確認する"
+        ],
+        "reason": "重要度は、未認証でOS乗っ取りが可能な広範に利用される外部公開製品の重大な脆弱性で適用性評価の優先度が高いため「高」です。確認目安は、KEVへの新規追加や現在進行形の明白な悪用継続の記述がなく、通常のパッチ適用手順で今週中に確認する価値があるため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:a7f4d78e53b2dc5d3ed3424d610387215b9d06c4c86fbc59c199de3ea500d7c3",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "canonical_url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "published_at": "2026-12-18T17:56:08+09:00",
+      "fetched_at": "2026-12-19T10:19:01.430867+09:00",
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "raw_title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "raw_excerpt": null,
+      "content_hash": "sha256:03f9882440182ea5720e47e63d527f163158b2a271b78554caa93b4d739550c7",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-19T10:22:54.522417+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "CISAのKEVカタログへの脆弱性追加および実悪用が主題であるため",
+        "tags": [
+          "CVE",
+          "KEV",
+          "悪用確認済み",
+          "パッチ"
+        ],
+        "importance": "高",
+        "urgency": "今週確認",
+        "summary": "米CISAは、Ping Identity PingAM、Barracuda Email Security Gateway、Drupal Coreを含む複数の脆弱性について、実悪用が確認されたとしてKnown Exploited Vulnerabilitiesカタログへ追加しました。",
+        "financial_impact": "該当する製品やプラットフォームを自社または委託先で利用している場合に、適用性確認の対象となります。",
+        "recommended_actions": [
+          "PingAM、Barracuda ESG、Drupal Coreの利用有無と対象バージョン・構成を棚卸しする",
+          "ベンダー一次情報および修正版・パッチ・緩和策の適用状況を確認する"
+        ],
+        "reason": "重要度は、CISA KEVに掲載された実悪用を伴う複数の重要製品の脆弱性で適用性評価の優先度が高いため「高」です。確認目安は、KEV新規追加に含まれない既存掲載であり即時対応の時間的根拠がないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:b8a32f1413fc33fa76b83dd7faa7955e1d038fede8bbf647f13e3c1a309eda5a",
+      "source_id": "jpcert_cc",
+      "source_name": "JPCERT/CC",
+      "source_type": "CERT・注意喚起",
+      "source_tier": "Tier 1",
+      "collection_method": "rss",
+      "language": "ja",
+      "url": "https://www.jpcert.or.jp/at/2026/at260041.html",
+      "canonical_url": "https://www.jpcert.or.jp/at/2026/at260041.html",
+      "published_at": "2026-12-18T15:31:00+09:00",
+      "fetched_at": "2026-12-19T10:19:01.430867+09:00",
+      "title": "注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起  (公開)",
+      "raw_title": "注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起  (公開)",
+      "raw_excerpt": null,
+      "content_hash": "sha256:d3c5dad15f38ec3783615089907265484144c2d30d811f9de3340e061e5bee42",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "feed_summary",
+        "effective_mode": "metadata_only",
+        "ai_eligible": false,
+        "downgrade_reason": "output_length_violation",
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "not_attempted",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": null,
+        "category": null,
+        "category_version": "v1",
+        "category_reason": null,
+        "tags": [],
+        "importance": null,
+        "urgency": null,
+        "summary": null,
+        "financial_impact": null,
+        "recommended_actions": [],
+        "reason": null,
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": [
+          {
+            "cve_id": "CVE-2026-143945",
+            "nvd": {
+              "status": "found",
+              "retrieval": "live",
+              "fetched_at": "2026-12-19T01:19:01Z",
+              "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143945",
+              "vuln_status": "Awaiting Analysis",
+              "published_at": "2026-12-17T19:18:16Z",
+              "last_modified_at": "2026-12-18T17:10:54Z",
+              "cvss": {
+                "version": "3.0",
+                "base_score": 9.8,
+                "base_severity": "CRITICAL",
+                "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                "source": "ce714d77-add3-4f53-aff5-83d477b104bb",
+                "type": "Secondary"
+              }
+            },
+            "kev": {
+              "status": "not_listed",
+              "retrieval": "live",
+              "fetched_at": "2026-12-19T01:19:01Z",
+              "date_added": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "sha256:2bd2e75cb227c59153ad01707a655062eed57baa7317629db7f11162945ca34c",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "canonical_url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "published_at": "2026-12-18T15:04:58+09:00",
+      "fetched_at": "2026-12-19T10:19:01.430867+09:00",
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "raw_title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "raw_excerpt": null,
+      "content_hash": "sha256:eb09922784e1c234064ecc58f7f3a29fa4775111f70addf92ba4ce04fd47a825",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-19T10:23:27.788940+09:00",
+        "category": "インシデント",
+        "category_version": "v1",
+        "category_reason": "パスワード管理サービスが受けた実際の侵害やデータ窃取のインシデントが主題であるため",
+        "tags": [
+          "インシデント",
+          "情報漏えい",
+          "サプライチェーン",
+          "委託先管理"
+        ],
+        "importance": "高",
+        "urgency": "今週確認",
+        "summary": "1Passwordは、攻撃者が盗まれたデベロッパー・トークンを使用して未レビューのコードを本番サービスにプッシュし、顧客のアカウント記録をダウンロードしたと発表しました。暗号化された保管庫や保護キーへのアクセスは確認されていません。",
+        "financial_impact": "金融機関への直接的な影響は限定的ですが、パスワード管理サービスやサードパーティ製ツールの委託先管理・利用におけるリスク評価の対象となります。",
+        "recommended_actions": [
+          "自社における当該サービスの利用有無と影響範囲を確認する",
+          "ベンダーからの公式報告およびセキュリティ更新情報を確認する"
+        ],
+        "reason": "重要度は、パスワード管理サービスにおける顧客データ窃取を伴う重大なインシデントで適用性評価の優先度が高いため「高」です。確認目安は、進行中の実悪用や緊急の期限情報はないが、通常プロセスで今週中に確認する価値があるため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    }
+  ]
+}
