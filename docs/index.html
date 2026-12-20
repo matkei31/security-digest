@@ -137,104 +137,50 @@
     </div>
   </div>
   <header>
-    <div class="sub">最終更新: 2026年12月19日 10:23</div>
-    <div class="count">19 件</div>
-    <nav class="archive-nav" aria-label="トップページのダイジェストナビゲーション"><div class="archive-nav-group archive-direction-nav"><a class="archive-link" href="archive/2026-12-18.html">← 前のダイジェスト</a></div><div class="archive-nav-group archive-global-nav"><a class="archive-link" href="archive/index.html">過去のダイジェスト</a></div></nav>
+    <div class="sub">最終更新: 2026年12月20日 10:00</div>
+    <div class="count">5 件</div>
+    <nav class="archive-nav" aria-label="トップページのダイジェストナビゲーション"><div class="archive-nav-group archive-direction-nav"><a class="archive-link" href="archive/2026-12-19.html">← 前のダイジェスト</a></div><div class="archive-nav-group archive-global-nav"><a class="archive-link" href="archive/index.html">過去のダイジェスト</a></div></nav>
   </header>
   <div class="todays-brief">
     <div class="brief-box">
       <h2>本日の要点</h2>
       <div class="brief-section">
       <h3 class="brief-section-title">概況</h3>
-      <p class="brief-status-line">Brief対象14件｜重要度「高」9件｜本日確認2件｜今週確認8件</p>
-      <p class="brief-overview">Brief対象の記事のうち、本日中に適用性または初動要否を確認する記事が2件あります。</p>
+      <p class="brief-status-line">Brief対象5件｜重要度「高」0件｜本日確認0件｜今週確認4件</p>
+      <p class="brief-overview">Brief対象の記事では、緊急の確認対象はありません。今週確認の対象が4件あり、計画的な確認が必要です。</p>
     </div><div class="brief-section">
       <h3 class="brief-section-title">重要・優先事項</h3>
-      <ul class="brief-priority-list"><li class="brief-priority-item"><p class="brief-priority-summary">CVE-2026-154269はDrupalのJSON:APIモジュールを介して未認証の攻撃者が制限されたデータを読み取ることが可能な脆弱性であり、現在悪用が確認されています。</p><p class="brief-priority-impact">Drupalを利用している場合に限り、適用性確認の対象になります。</p></li><li class="brief-priority-item"><p class="brief-priority-summary">攻撃者はCVE-2026-151754を悪用してBarracuda ESGアプライアンスのルートアクセスを獲得し、ログの削除や永続的ファイルの配置を行いました。</p><p class="brief-priority-impact">Barracuda ESGアプライアンスを利用している場合に適用性確認の対象となります。</p></li></ul>
+      <ul class="brief-priority-list"><li class="brief-priority-item"><p class="brief-priority-summary">Acronisは、cPanelバックアッププラグインにおける2件の高深刻度なローカル権限昇格の欠陥が、限定的な標的型攻撃ですでに悪用されていると警告しました。</p><p class="brief-priority-impact">AcronisのcPanelバックアッププラグインを利用している場合に限り、適用性確認の対象になります。</p></li><li class="brief-priority-item"><p class="brief-priority-summary">Google Project Zeroの研究者が、LinuxカーネルのTCPコードに存在する重大な脆弱性をマルチパスTCPを使用せず通常の単一TCP接続でトリガーする手法を公開しました。カーネル修正パッチは10月から提供されています。</p><p class="brief-priority-impact">金融機関で該当するLinuxカーネルを利用しているサーバーや基盤がある場合に限り、適用性確認の対象となります。</p></li></ul>
     </div><div class="brief-section">
       <h3 class="brief-section-title">確認事項</h3>
-      <ul class="brief-list"><li>DrupalおよびJSON:APIモジュールの利用有無と該当バージョンの稼働状況を確認する</li><li>該当するBarracuda ESGアプライアンスの利用有無と影響バージョン・外部露出を確認する</li></ul>
+      <ul class="brief-list"><li>Acronis製cPanelバックアッププラグインの利用有無と対象バージョンの稼働状況を確認する</li><li>該当するLinuxカーネルの利用有無とバージョンを確認する</li></ul>
     </div>
     </div>
   </div>
   <section class="important-items">
     <h2>優先確認</h2>
-    <p class="important-items-note">重要度が高い、または確認目安が本日確認の記事です。</p>
     <div class="important-items-list">
-      <article class="priority-item">
-        <h3 class="article-heading"><span class="article-index">1.</span><span class="article-title-stack"><a class="priority-title-link" href="#article-1" lang="en">Second Anthropic-Found Drupal Flaw Comes Under Attack</a></span></h3>
-        <p class="priority-item-meta">重要度 高 ・ 確認目安 本日確認</p>
-        <p class="important-item-reason">重要度は、未認証で悪用可能な共通基盤の脆弱性で、実悪用が確認されており適用性評価の優先度が高いため「高」です。確認目安は、実悪用が進行中で時間的根拠があるため「本日確認」です。</p>
-        <a class="priority-item-link" href="#article-1">本文を見る</a>
-      </article>
-      <article class="priority-item">
-        <h3 class="article-heading"><span class="article-index">2.</span><span class="article-title-stack"><a class="priority-title-link" href="#article-2" lang="en">Barracuda Warns of Third Exploited ESG Vulnerability Since November</a></span></h3>
-        <p class="priority-item-meta">重要度 高 ・ 確認目安 本日確認</p>
-        <p class="important-item-reason">重要度は、広く利用されるアプライアンス製品における実悪用を伴う深刻な脆弱性で適用性評価の優先度が高いため「高」です。確認目安は、実悪用が進行中で時間的根拠があるため「本日確認」です。</p>
-        <a class="priority-item-link" href="#article-2">本文を見る</a>
-      </article>
-      <article class="priority-item">
-        <h3 class="article-heading"><span class="article-index">3.</span><span class="article-title-stack"><a class="priority-title-link" href="#article-3" lang="en">Fake Job Interview Led to 1Password Data Breach</a></span></h3>
-        <p class="priority-item-meta">重要度 高 ・ 確認目安 今週確認</p>
-        <p class="important-item-reason">重要度は、広く利用されるパスワード管理サービスを狙った実際のサプライチェーン侵害インシデントであり適用性評価の優先度が高いため「高」です。確認目安は、進行中の重大な期限や即時パッチ適用の対象ではないため「今週確認」です。</p>
-        <a class="priority-item-link" href="#article-3">本文を見る</a>
-      </article>
-      <article class="priority-item">
-        <h3 class="article-heading"><span class="article-index">4.</span><span class="article-title-stack"><a class="priority-title-link" href="#article-4" lang="en">Microsoft Security Scan Triggered Major Azure Outage</a></span></h3>
-        <p class="priority-item-meta">重要度 高 ・ 確認目安 今週確認</p>
-        <p class="important-item-reason">重要度は、多くの金融機関が利用する主要なクラウド基盤の広範な大規模障害であり適用性評価の優先度が高いため「高」です。確認目安は、進行中の継続的な侵害や緊急パッチ適用の要件ではなく通常の状況確認・影響把握の対象となるため「今週確認」です。</p>
-        <a class="priority-item-link" href="#article-4">本文を見る</a>
-      </article>
-      <article class="priority-item">
-        <h3 class="article-heading"><span class="article-index">5.</span><span class="article-title-stack"><a class="priority-title-link" href="#article-5" lang="en">Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft</a></span></h3>
-        <p class="priority-item-meta">重要度 高 ・ 確認目安 今週確認</p>
-        <p class="important-item-reason">重要度は、企業が利用するAIゲートウェイ基盤における管理者乗っ取りやAPIキー窃取につながる重大な脆弱性であり、適用性評価の優先度が高いため「高」です。確認目安は、修正版や緩和策の確認が必要であるが即時対応を示す時間的根拠（実悪用の新規追加等）がないため「今週確認」です。</p>
-        <a class="priority-item-link" href="#article-5">本文を見る</a>
-      </article>
-      <article class="priority-item">
-        <h3 class="article-heading"><span class="article-index">6.</span><span class="article-title-stack"><a class="priority-title-link" href="#article-6" lang="en">Critical Ping Identity Vulnerability Exploited in Attacks</a></span></h3>
-        <p class="priority-item-meta">重要度 高 ・ 確認目安 今週確認</p>
-        <p class="important-item-reason">重要度は、認証やアクセス管理に関わる製品の重大な脆弱性で適用性評価の優先度が高いため「高」です。確認目安は、実悪用が報じられているものの直近のKEV新規追加には含まれず、通常の評価プロセスへ載せるため「今週確認」です。</p>
-        <a class="priority-item-link" href="#article-6">本文を見る</a>
-      </article>
-      <article class="priority-item">
-        <h3 class="article-heading"><span class="article-index">7.</span><span class="article-title-stack"><a class="priority-title-link" href="#article-7" lang="en">SonicWall Fixes SMA 1000 Flaw After Suspected Attacks</a></span></h3>
-        <p class="priority-item-meta">重要度 高 ・ 確認目安 今週確認</p>
-        <p class="important-item-reason">重要度は、未認証でOS乗っ取りが可能な広範に利用される外部公開製品の重大な脆弱性で適用性評価の優先度が高いため「高」です。確認目安は、KEVへの新規追加や現在進行形の明白な悪用継続の記述がなく、通常のパッチ適用手順で今週中に確認する価値があるため「今週確認」です。</p>
-        <a class="priority-item-link" href="#article-7">本文を見る</a>
-      </article>
-      <article class="priority-item">
-        <h3 class="article-heading"><span class="article-index">8.</span><span class="article-title-stack"><a class="priority-title-link" href="#article-8" lang="en">CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal</a></span></h3>
-        <p class="priority-item-meta">重要度 高 ・ 確認目安 今週確認</p>
-        <p class="important-item-reason">重要度は、CISA KEVに掲載された実悪用を伴う複数の重要製品の脆弱性で適用性評価の優先度が高いため「高」です。確認目安は、KEV新規追加に含まれない既存掲載であり即時対応の時間的根拠がないため「今週確認」です。</p>
-        <a class="priority-item-link" href="#article-8">本文を見る</a>
-      </article>
-      <article class="priority-item">
-        <h3 class="article-heading"><span class="article-index">9.</span><span class="article-title-stack"><a class="priority-title-link" href="#article-9" lang="en">1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft</a></span></h3>
-        <p class="priority-item-meta">重要度 高 ・ 確認目安 今週確認</p>
-        <p class="important-item-reason">重要度は、パスワード管理サービスにおける顧客データ窃取を伴う重大なインシデントで適用性評価の優先度が高いため「高」です。確認目安は、進行中の実悪用や緊急の期限情報はないが、通常プロセスで今週中に確認する価値があるため「今週確認」です。</p>
-        <a class="priority-item-link" href="#article-9">本文を見る</a>
-      </article>
+      <p class="important-items-empty">本日の優先確認対象はありません。</p>
     </div>
   </section>
   <section class="dashboard">
     <div class="dashboard-head">
       <h2>本日のダッシュボード</h2>
-      <p class="dashboard-count"><span>掲載</span><strong>19</strong>件</p>
+      <p class="dashboard-count"><span>掲載</span><strong>5</strong>件</p>
     </div>
     <div class="dashboard-axes">
       <div class="dashboard-axis">
         <h3>重要度</h3>
-        <ul class="dashboard-axis-list"><li class="dashboard-axis-item is-accent"><span>高</span><strong>9</strong></li><li class="dashboard-axis-item"><span>中</span><strong>1</strong></li><li class="dashboard-axis-item"><span>低</span><strong>4</strong></li></ul>
+        <ul class="dashboard-axis-list"><li class="dashboard-axis-item"><span>高</span><strong>0</strong></li><li class="dashboard-axis-item"><span>中</span><strong>4</strong></li><li class="dashboard-axis-item"><span>低</span><strong>1</strong></li></ul>
       </div>
       <div class="dashboard-axis">
         <h3>確認目安</h3>
-        <ul class="dashboard-axis-list"><li class="dashboard-axis-item is-accent"><span>本日確認</span><strong>2</strong></li><li class="dashboard-axis-item"><span>今週確認</span><strong>8</strong></li><li class="dashboard-axis-item"><span>参考</span><strong>4</strong></li></ul>
+        <ul class="dashboard-axis-list"><li class="dashboard-axis-item"><span>本日確認</span><strong>0</strong></li><li class="dashboard-axis-item"><span>今週確認</span><strong>4</strong></li><li class="dashboard-axis-item"><span>参考</span><strong>1</strong></li></ul>
       </div>
     </div>
     <div class="dashboard-categories">
       <h3>主なカテゴリ</h3>
-      <ul class="dashboard-category-list"><li class="dashboard-category-item"><span>脆弱性・パッチ</span><strong>6</strong></li><li class="dashboard-category-item"><span>攻撃・脅威動向</span><strong>2</strong></li><li class="dashboard-category-item"><span>インシデント</span><strong>3</strong></li><li class="dashboard-category-item"><span>クラウド・サプライチェーン</span><strong>1</strong></li><li class="dashboard-category-item"><span>AI・新技術リスク</span><strong>1</strong></li><li class="dashboard-category-item"><span>その他</span><strong>1</strong></li></ul>
+      <ul class="dashboard-category-list"><li class="dashboard-category-item"><span>脆弱性・パッチ</span><strong>3</strong></li><li class="dashboard-category-item"><span>攻撃・脅威動向</span><strong>2</strong></li></ul>
     </div>
   </section>
   <section class="article-list-header">
@@ -243,342 +189,114 @@
   </section>
   <div class="cards">
     <article class="card" id="article-1">
-      <h2 class="article-heading"><span class="article-index">1.</span><span class="article-title-stack"><a class="article-title-link" href="https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/" target="_blank" rel="noopener noreferrer" lang="en">Second Anthropic-Found Drupal Flaw Comes Under Attack</a></span></h2>
-      <p class="article-meta">SecurityWeek ・ 12/18 20:04</p>
-      <p class="article-assessment"><span class="assessment-item is-accent">重要度 高</span> ・ <span class="assessment-item is-accent">確認目安 本日確認</span></p>
-      <div class="ai-analysis">
-        <section class="article-section">
-          <h3>概要</h3>
-          <p>CVE-2026-154269はDrupalのJSON:APIモジュールを介して未認証の攻撃者が制限されたデータを読み取ることが可能な脆弱性であり、現在悪用が確認されています。</p>
-        </section>
-        <section class="article-section">
-          <h3>金融機関との関連</h3>
-          <p>Drupalを利用している場合に限り、適用性確認の対象になります。</p>
-        </section>
-        <section class="article-section">
-          <h3>確認すべきこと</h3>
-          <ul class="action-list"><li>DrupalおよびJSON:APIモジュールの利用有無と該当バージョンの稼働状況を確認する</li><li>ベンダーからの一次情報・修正版・パッチ・緩和策の提供状況を確認する</li><li>関連システムにおける不正アクセスの痕跡を監視・確認する</li></ul>
-        </section>
-      </div>
-      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
-      <a class="article-source-link" href="https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/" target="_blank" rel="noopener noreferrer">元記事を読む</a>
-      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">CVE</span><span class="article-tag">ゼロデイ</span><span class="article-tag">悪用確認済み</span><span class="article-tag">パッチ</span></div>
-    </article>
-
-    <article class="card" id="article-2">
-      <h2 class="article-heading"><span class="article-index">2.</span><span class="article-title-stack"><a class="article-title-link" href="https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/" target="_blank" rel="noopener noreferrer" lang="en">Barracuda Warns of Third Exploited ESG Vulnerability Since November</a></span></h2>
-      <p class="article-meta">SecurityWeek ・ 12/18 18:12</p>
-      <p class="article-assessment"><span class="assessment-item is-accent">重要度 高</span> ・ <span class="assessment-item is-accent">確認目安 本日確認</span></p>
-      <div class="ai-analysis">
-        <section class="article-section">
-          <h3>概要</h3>
-          <p>攻撃者はCVE-2026-151754を悪用してBarracuda ESGアプライアンスのルートアクセスを獲得し、ログの削除や永続的ファイルの配置を行いました。</p>
-        </section>
-        <section class="article-section">
-          <h3>金融機関との関連</h3>
-          <p>Barracuda ESGアプライアンスを利用している場合に適用性確認の対象となります。</p>
-        </section>
-        <section class="article-section">
-          <h3>確認すべきこと</h3>
-          <ul class="action-list"><li>該当するBarracuda ESGアプライアンスの利用有無と影響バージョン・外部露出を確認する</li><li>ベンダー一次情報と修正版・パッチ・緩和策を確認し対応要否を評価する</li><li>侵害兆候が確認された場合はログや永続的ファイルの有無を確認する</li></ul>
-        </section>
-      </div>
-      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
-      <a class="article-source-link" href="https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/" target="_blank" rel="noopener noreferrer">元記事を読む</a>
-      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">CVE</span><span class="article-tag">悪用確認済み</span><span class="article-tag">パッチ</span></div>
-    </article>
-
-    <article class="card" id="article-3">
-      <h2 class="article-heading"><span class="article-index">3.</span><span class="article-title-stack"><a class="article-title-link" href="https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/" target="_blank" rel="noopener noreferrer" lang="en">Fake Job Interview Led to 1Password Data Breach</a></span></h2>
-      <p class="article-meta">SecurityWeek ・ 12/18 23:31</p>
-      <p class="article-assessment"><span class="assessment-item is-accent">重要度 高</span> ・ <span class="assessment-item">確認目安 <strong>今週確認</strong></span></p>
-      <div class="ai-analysis">
-        <section class="article-section">
-          <h3>概要</h3>
-          <p>脅威アクターが1Passwordの開発者を標的にした偽の採用面接を通じてGitHub CLIのOAuthトークンを盗み出し、それを使用してデータのダウンロードや悪意あるコードのプッシュを行いました。</p>
-        </section>
-        <section class="article-section">
-          <h3>金融機関との関連</h3>
-          <p>金融機関における開発環境や外部サービス（GitHub等の開発プラットフォームや認証トークン）の利用・委託管理に関連するサプライチェーン上の参考事例となります。</p>
-        </section>
-        <section class="article-section">
-          <h3>確認すべきこと</h3>
-          <ul class="action-list"><li>開発環境におけるGitHub CLIやOAuthトークンの利用状況を確認する</li><li>採用活動や外部連携における不正アクセス経路の監視と認証情報の保護状況を評価する</li></ul>
-        </section>
-      </div>
-      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
-      <a class="article-source-link" href="https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/" target="_blank" rel="noopener noreferrer">元記事を読む</a>
-      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">インシデント</span><span class="article-tag">情報漏えい</span><span class="article-tag">認証</span><span class="article-tag">サプライチェーン</span></div>
-    </article>
-
-    <article class="card" id="article-4">
-      <h2 class="article-heading"><span class="article-index">4.</span><span class="article-title-stack"><a class="article-title-link" href="https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/" target="_blank" rel="noopener noreferrer" lang="en">Microsoft Security Scan Triggered Major Azure Outage</a></span></h2>
-      <p class="article-meta">SecurityWeek ・ 12/18 21:53</p>
-      <p class="article-assessment"><span class="assessment-item is-accent">重要度 高</span> ・ <span class="assessment-item">確認目安 <strong>今週確認</strong></span></p>
-      <div class="ai-analysis">
-        <section class="article-section">
-          <h3>概要</h3>
-          <p>内部のセキュリティスキャンにより休眠状態だったホストエージェントの不具合が露呈し、複数リージョンにわたりAzureストレージサーバーがオフラインとなる大規模な障害が発生しました。</p>
-        </section>
-        <section class="article-section">
-          <h3>金融機関との関連</h3>
-          <p>Azureを利用している金融機関において、クラウドインフラストラクチャの可用性や委託先の稼働状況に関する影響を確認する必要が生じます。</p>
-        </section>
-        <section class="article-section">
-          <h3>確認すべきこと</h3>
-          <ul class="action-list"><li>Azureを利用しているシステムにおける影響範囲や過去の稼働状況を確認する</li><li>提供者側からの障害原因および再発防止策に関する公式情報を確認する</li></ul>
-        </section>
-      </div>
-      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
-      <a class="article-source-link" href="https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/" target="_blank" rel="noopener noreferrer">元記事を読む</a>
-      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">クラウド</span><span class="article-tag">インシデント</span><span class="article-tag">業務停止</span></div>
-    </article>
-
-    <article class="card" id="article-5">
-      <h2 class="article-heading"><span class="article-index">5.</span><span class="article-title-stack"><a class="article-title-link" href="https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html" target="_blank" rel="noopener noreferrer" lang="en">Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft</a></span></h2>
-      <p class="article-meta">The Hacker News ・ 12/18 21:02</p>
-      <p class="article-assessment"><span class="assessment-item is-accent">重要度 高</span> ・ <span class="assessment-item">確認目安 <strong>今週確認</strong></span></p>
-      <div class="ai-analysis">
-        <section class="article-section">
-          <h3>概要</h3>
-          <p>LiteLLMプロキシに任意の有効なキーを持つ呼び出し元がゲートウェイの完全な管理者制御を掌握し、AIプロバイダーのキーやマスターキーなどの機密情報を読み取ることができる重大な欠陥が、プロジェクトのメンテナーによって5件のセキュリティアドバイザリで開示されました。</p>
-        </section>
-        <section class="article-section">
-          <h3>金融機関との関連</h3>
-          <p>企業アプリケーションとAIモデルプロバイダーの間でLiteLLMプロキシを利用している場合に限り、適用性確認の対象となります。</p>
-        </section>
-        <section class="article-section">
-          <h3>確認すべきこと</h3>
-          <ul class="action-list"><li>LiteLLMプロキシの利用有無と対象バージョン・構成を確認する</li><li>ベンダー一次情報である5件のセキュリティアドバイザリと修正版・緩和策を確認する</li></ul>
-        </section>
-      </div>
-      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
-      <a class="article-source-link" href="https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html" target="_blank" rel="noopener noreferrer">元記事を読む</a>
-      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">パッチ</span><span class="article-tag">AI</span><span class="article-tag">認証</span></div>
-    </article>
-
-    <article class="card" id="article-6">
-      <h2 class="article-heading"><span class="article-index">6.</span><span class="article-title-stack"><a class="article-title-link" href="https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/" target="_blank" rel="noopener noreferrer" lang="en">Critical Ping Identity Vulnerability Exploited in Attacks</a></span></h2>
-      <p class="article-meta">SecurityWeek ・ 12/18 20:41</p>
-      <p class="article-assessment"><span class="assessment-item is-accent">重要度 高</span> ・ <span class="assessment-item">確認目安 <strong>今週確認</strong></span></p>
-      <div class="ai-analysis">
-        <section class="article-section">
-          <h3>概要</h3>
-          <p>セルフホスト型のPingAMのデフォルトかつ硬化されていないインストール環境における不適切な検証の脆弱性により、攻撃者が特権的なアクセスを獲得するおそれがあります。</p>
-        </section>
-        <section class="article-section">
-          <h3>金融機関との関連</h3>
-          <p>セルフホスト型のPingAMを利用している場合に限り、適用性確認の対象となります。</p>
-        </section>
-        <section class="article-section">
-          <h3>確認すべきこと</h3>
-          <ul class="action-list"><li>該当するセルフホスト型PingAMの利用有無とバージョン・構成を確認する</li><li>ベンダー一次情報および修正版・緩和策を確認し対応要否を評価する</li></ul>
-        </section>
-      </div>
-      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
-      <a class="article-source-link" href="https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/" target="_blank" rel="noopener noreferrer">元記事を読む</a>
-      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">悪用確認済み</span><span class="article-tag">認証</span><span class="article-tag">パッチ</span></div>
-    </article>
-
-    <article class="card" id="article-7">
-      <h2 class="article-heading"><span class="article-index">7.</span><span class="article-title-stack"><a class="article-title-link" href="https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/" target="_blank" rel="noopener noreferrer" lang="en">SonicWall Fixes SMA 1000 Flaw After Suspected Attacks</a></span></h2>
-      <p class="article-meta">SecurityWeek ・ 12/18 18:06</p>
-      <p class="article-assessment"><span class="assessment-item is-accent">重要度 高</span> ・ <span class="assessment-item">確認目安 <strong>今週確認</strong></span></p>
-      <div class="ai-analysis">
-        <section class="article-section">
-          <h3>概要</h3>
-          <p>SonicWallは、SMA 1000アプライアンスにおける認証バイパスの脆弱性を修正しました。未認証の攻撃者がアプライアンスの設定を読み取り、OSを乗っ取る恐れがあります。</p>
-        </section>
-        <section class="article-section">
-          <h3>金融機関との関連</h3>
-          <p>SonicWall SMA 1000アプライアンスを運用している金融機関や委託先環境において、適用性確認の対象になります。</p>
-        </section>
-        <section class="article-section">
-          <h3>確認すべきこと</h3>
-          <ul class="action-list"><li>該当するSonicWall SMA 1000アプライアンスの利用有無と影響バージョン・外部露出を確認する</li><li>ベンダー一次情報と修正版・パッチの適用状況を確認する</li></ul>
-        </section>
-      </div>
-      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
-      <a class="article-source-link" href="https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/" target="_blank" rel="noopener noreferrer">元記事を読む</a>
-      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">パッチ</span><span class="article-tag">認証</span></div>
-    </article>
-
-    <article class="card" id="article-8">
-      <h2 class="article-heading"><span class="article-index">8.</span><span class="article-title-stack"><a class="article-title-link" href="https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html" target="_blank" rel="noopener noreferrer" lang="en">CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal</a></span></h2>
-      <p class="article-meta">The Hacker News ・ 12/18 17:56</p>
-      <p class="article-assessment"><span class="assessment-item is-accent">重要度 高</span> ・ <span class="assessment-item">確認目安 <strong>今週確認</strong></span></p>
-      <div class="ai-analysis">
-        <section class="article-section">
-          <h3>概要</h3>
-          <p>米CISAは、Ping Identity PingAM、Barracuda Email Security Gateway、Drupal Coreを含む複数の脆弱性について、実悪用が確認されたとしてKnown Exploited Vulnerabilitiesカタログへ追加しました。</p>
-        </section>
-        <section class="article-section">
-          <h3>金融機関との関連</h3>
-          <p>該当する製品やプラットフォームを自社または委託先で利用している場合に、適用性確認の対象となります。</p>
-        </section>
-        <section class="article-section">
-          <h3>確認すべきこと</h3>
-          <ul class="action-list"><li>PingAM、Barracuda ESG、Drupal Coreの利用有無と対象バージョン・構成を棚卸しする</li><li>ベンダー一次情報および修正版・パッチ・緩和策の適用状況を確認する</li></ul>
-        </section>
-      </div>
-      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
-      <a class="article-source-link" href="https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html" target="_blank" rel="noopener noreferrer">元記事を読む</a>
-      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">CVE</span><span class="article-tag">KEV</span><span class="article-tag">悪用確認済み</span><span class="article-tag">パッチ</span></div>
-    </article>
-
-    <article class="card" id="article-9">
-      <h2 class="article-heading"><span class="article-index">9.</span><span class="article-title-stack"><a class="article-title-link" href="https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html" target="_blank" rel="noopener noreferrer" lang="en">1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft</a></span></h2>
-      <p class="article-meta">The Hacker News ・ 12/18 15:04</p>
-      <p class="article-assessment"><span class="assessment-item is-accent">重要度 高</span> ・ <span class="assessment-item">確認目安 <strong>今週確認</strong></span></p>
-      <div class="ai-analysis">
-        <section class="article-section">
-          <h3>概要</h3>
-          <p>1Passwordは、攻撃者が盗まれたデベロッパー・トークンを使用して未レビューのコードを本番サービスにプッシュし、顧客のアカウント記録をダウンロードしたと発表しました。暗号化された保管庫や保護キーへのアクセスは確認されていません。</p>
-        </section>
-        <section class="article-section">
-          <h3>金融機関との関連</h3>
-          <p>金融機関への直接的な影響は限定的ですが、パスワード管理サービスやサードパーティ製ツールの委託先管理・利用におけるリスク評価の対象となります。</p>
-        </section>
-        <section class="article-section">
-          <h3>確認すべきこと</h3>
-          <ul class="action-list"><li>自社における当該サービスの利用有無と影響範囲を確認する</li><li>ベンダーからの公式報告およびセキュリティ更新情報を確認する</li></ul>
-        </section>
-      </div>
-      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
-      <a class="article-source-link" href="https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html" target="_blank" rel="noopener noreferrer">元記事を読む</a>
-      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">インシデント</span><span class="article-tag">情報漏えい</span><span class="article-tag">サプライチェーン</span><span class="article-tag">委託先管理</span></div>
-    </article>
-
-    <article class="card" id="article-10">
-      <h2 class="article-heading"><span class="article-index">10.</span><span class="article-title-stack"><a class="article-title-link" href="https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html" target="_blank" rel="noopener noreferrer" lang="en">New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks</a></span></h2>
-      <p class="article-meta">The Hacker News ・ 12/19 02:45</p>
+      <h2 class="article-heading"><span class="article-index">1.</span><span class="article-title-stack"><a class="article-title-link" href="https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/" target="_blank" rel="noopener noreferrer" lang="en">Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks</a></span></h2>
+      <p class="article-meta">SecurityWeek ・ 12/19 21:58</p>
       <p class="article-assessment"><span class="assessment-item">重要度 <strong>中</strong></span> ・ <span class="assessment-item">確認目安 <strong>今週確認</strong></span></p>
       <div class="ai-analysis">
         <section class="article-section">
           <h3>概要</h3>
-          <p>侵害されたWordPressサイト上のClickFixソーシャルエンジニアリング誘導やKongTuke TDSを介して、Rust製の新しいバックドア「SUOMIRAT」を展開する攻撃キャンペーンが確認されました。</p>
+          <p>Acronisは、cPanelバックアッププラグインにおける2件の高深刻度なローカル権限昇格の欠陥が、限定的な標的型攻撃ですでに悪用されていると警告しました。</p>
         </section>
         <section class="article-section">
           <h3>金融機関との関連</h3>
-          <p>金融機関への直接的な影響は記事から確認できませんが、組織の端末や従業員が類似のソーシャルエンジニアリング誘導に遭うリスクの評価対象となります。</p>
+          <p>AcronisのcPanelバックアッププラグインを利用している場合に限り、適用性確認の対象になります。</p>
         </section>
         <section class="article-section">
           <h3>確認すべきこと</h3>
-          <ul class="action-list"><li>ClickFix攻撃を用いた誘導手法に関する社内での注意喚起の必要性を評価する</li><li>ベンダーが公開している脅威情報を確認し監視体制の対象範囲を検証する</li></ul>
+          <ul class="action-list"><li>Acronis製cPanelバックアッププラグインの利用有無と対象バージョンの稼働状況を確認する</li><li>ベンダー一次情報と修正版・パッチの提供状況を確認する</li></ul>
         </section>
       </div>
       <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
-      <a class="article-source-link" href="https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html" target="_blank" rel="noopener noreferrer">元記事を読む</a>
-      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">フィッシング</span></div>
+      <a class="article-source-link" href="https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/" target="_blank" rel="noopener noreferrer">元記事を読む</a>
+      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">パッチ</span><span class="article-tag">悪用確認済み</span></div>
     </article>
 
-    <article class="card" id="article-11">
-      <h2 class="article-heading"><span class="article-index">11.</span><span class="article-title-stack"><a class="article-title-link" href="https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/" target="_blank" rel="noopener noreferrer" lang="en">In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft</a></span></h2>
-      <p class="article-meta">SecurityWeek ・ 12/18 23:36</p>
+    <article class="card" id="article-2">
+      <h2 class="article-heading"><span class="article-index">2.</span><span class="article-title-stack"><a class="article-title-link" href="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html" target="_blank" rel="noopener noreferrer" lang="en">Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP</a></span></h2>
+      <p class="article-meta">The Hacker News ・ 12/19 16:23</p>
+      <p class="article-assessment"><span class="assessment-item">重要度 <strong>中</strong></span> ・ <span class="assessment-item">確認目安 <strong>今週確認</strong></span></p>
+      <div class="ai-analysis">
+        <section class="article-section">
+          <h3>概要</h3>
+          <p>Google Project Zeroの研究者が、LinuxカーネルのTCPコードに存在する重大な脆弱性をマルチパスTCPを使用せず通常の単一TCP接続でトリガーする手法を公開しました。カーネル修正パッチは10月から提供されています。</p>
+        </section>
+        <section class="article-section">
+          <h3>金融機関との関連</h3>
+          <p>金融機関で該当するLinuxカーネルを利用しているサーバーや基盤がある場合に限り、適用性確認の対象となります。</p>
+        </section>
+        <section class="article-section">
+          <h3>確認すべきこと</h3>
+          <ul class="action-list"><li>該当するLinuxカーネルの利用有無とバージョンを確認する</li><li>10月以降に提供されているカーネル修正パッチの適用状況を評価する</li></ul>
+        </section>
+      </div>
+      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
+      <a class="article-source-link" href="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html" target="_blank" rel="noopener noreferrer">元記事を読む</a>
+      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">パッチ</span></div>
+    </article>
+
+    <article class="card" id="article-3">
+      <h2 class="article-heading"><span class="article-index">3.</span><span class="article-title-stack"><a class="article-title-link" href="https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html" target="_blank" rel="noopener noreferrer" lang="en">Five Fake Meta Muse Apps on Apple&#39;s App Store Hijack Facebook Accounts Despite 2FA</a></span></h2>
+      <p class="article-meta">The Hacker News ・ 12/19 15:57</p>
+      <p class="article-assessment"><span class="assessment-item">重要度 <strong>中</strong></span> ・ <span class="assessment-item">確認目安 <strong>今週確認</strong></span></p>
+      <div class="ai-analysis">
+        <section class="article-section">
+          <h3>概要</h3>
+          <p>AppleのApp Store上で2要素認証を突破してFacebookアカウントを乗っ取る偽のMeta Museアプリ5件が確認されました。Meta社はAIエージェント向けの新機能「Interests」の導入を発表しています。</p>
+        </section>
+        <section class="article-section">
+          <h3>金融機関との関連</h3>
+          <p>金融機関への直接的な影響は限定的ですが、従業員の公式ストア利用時における偽アプリ識別の参考情報となります。</p>
+        </section>
+        <section class="article-section">
+          <h3>確認すべきこと</h3>
+          <ul class="action-list"><li>公式アプリストアにおける偽アプリの混入に関する脅威動向と注意喚起を確認する</li></ul>
+        </section>
+      </div>
+      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
+      <a class="article-source-link" href="https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html" target="_blank" rel="noopener noreferrer">元記事を読む</a>
+      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">フィッシング</span><span class="article-tag">認証</span><span class="article-tag">インシデント</span></div>
+    </article>
+
+    <article class="card" id="article-4">
+      <h2 class="article-heading"><span class="article-index">4.</span><span class="article-title-stack"><a class="article-title-link" href="https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html" target="_blank" rel="noopener noreferrer" lang="en">Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers</a></span></h2>
+      <p class="article-meta">The Hacker News ・ 12/19 15:49</p>
+      <p class="article-assessment"><span class="assessment-item">重要度 <strong>中</strong></span> ・ <span class="assessment-item">確認目安 <strong>今週確認</strong></span></p>
+      <div class="ai-analysis">
+        <section class="article-section">
+          <h3>概要</h3>
+          <p>CISAは、Linux向けのcPanelおよびWebHost Manager (WHM)用Acronisバックアッププラグインに影響する2件の脆弱性について、活発な悪用を確認したとしてKEVカタログへ追加しました。</p>
+        </section>
+        <section class="article-section">
+          <h3>金融機関との関連</h3>
+          <p>Linuxホスティング環境で当該のAcronisバックアッププラグインを利用している場合に限り、適用性確認の対象となります。</p>
+        </section>
+        <section class="article-section">
+          <h3>確認すべきこと</h3>
+          <ul class="action-list"><li>cPanelおよびWHM環境におけるAcronisバックアッププラグインの利用有無と対象バージョン・露出を確認する</li><li>ベンダー一次情報と修正版・パッチの適用状況を確認する</li></ul>
+        </section>
+      </div>
+      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
+      <a class="article-source-link" href="https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html" target="_blank" rel="noopener noreferrer">元記事を読む</a>
+      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">KEV</span><span class="article-tag">悪用確認済み</span><span class="article-tag">パッチ</span><span class="article-tag">クラウド</span></div>
+    </article>
+
+    <article class="card" id="article-5">
+      <h2 class="article-heading"><span class="article-index">5.</span><span class="article-title-stack"><a class="article-title-link" href="https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/" target="_blank" rel="noopener noreferrer" lang="en">Russian Jailed in US for Role in ICS Hacking Spree</a></span></h2>
+      <p class="article-meta">SecurityWeek ・ 12/19 21:24</p>
       <p class="article-assessment"><span class="assessment-item">重要度 <strong>低</strong></span> ・ <span class="assessment-item">確認目安 <strong>参考</strong></span></p>
       <div class="ai-analysis">
         <section class="article-section">
           <h3>概要</h3>
-          <p>デロイトでの情報漏えいや仮想通貨の盗難、VMwareの脆弱性など、複数の異なるセキュリティの話題を簡潔に紹介するまとめ記事です。</p>
+          <p>ロシア国籍の人物が、ロシア政府支援のハッキンググループ「Sector16」の一員として、ICSやSCADAシステムを標的としたハッキング作戦に関与した罪で米国において実刑判決を受けました。</p>
         </section>
         <section class="article-section">
           <h3>金融機関との関連</h3>
-          <p>金融機関への直接的な関係は確認できず、他業界の事例や個別事案の参考情報にとどまります。</p>
+          <p>重要インフラや産業用制御システムを標的としたハッキング事案であり、金融機関への直接的な関係は確認できず、他業界の脅威動向の参考情報にとどまります。</p>
         </section>
       </div>
       <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
-      <a class="article-source-link" href="https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/" target="_blank" rel="noopener noreferrer">元記事を読む</a>
-    </article>
-
-    <article class="card" id="article-12">
-      <h2 class="article-heading"><span class="article-index">12.</span><span class="article-title-stack"><a class="article-title-link" href="https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/" target="_blank" rel="noopener noreferrer" lang="en">Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks</a></span></h2>
-      <p class="article-meta">SecurityWeek ・ 12/18 21:20</p>
-      <p class="article-assessment"><span class="assessment-item">重要度 <strong>低</strong></span> ・ <span class="assessment-item">確認目安 <strong>参考</strong></span></p>
-      <div class="ai-analysis">
-        <section class="article-section">
-          <h3>概要</h3>
-          <p>パロアルトネットワークスはClutch Securityの買収を確認しました。同社のAIエージェント発見およびアイデンティティ保護機能は、パロアルトネットワークスのPrisma AIRSおよびIdiraプラットフォームに統合されます。</p>
-        </section>
-        <section class="article-section">
-          <h3>金融機関との関連</h3>
-          <p>金融機関への直接的な影響は確認できず、サードパーティ製セキュリティ製品の動向に関する参考情報にとどまります。</p>
-        </section>
-      </div>
-      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
-      <a class="article-source-link" href="https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/" target="_blank" rel="noopener noreferrer">元記事を読む</a>
-    </article>
-
-    <article class="card" id="article-13">
-      <h2 class="article-heading"><span class="article-index">13.</span><span class="article-title-stack"><a class="article-title-link" href="https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html" target="_blank" rel="noopener noreferrer" lang="en">Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors</a></span></h2>
-      <p class="article-meta">The Hacker News ・ 12/18 20:37</p>
-      <p class="article-assessment"><span class="assessment-item">重要度 <strong>低</strong></span> ・ <span class="assessment-item">確認目安 <strong>参考</strong></span></p>
-      <div class="ai-analysis">
-        <section class="article-section">
-          <h3>概要</h3>
-          <p>イラン関与が疑われるサイバー・スパイ活動が、シンクタンクの専門家や元官僚、外部有識者を標的として偽のAtlantic CouncilやCBS Newsのページを作成し、macOSおよびWindows向けのバックドアを配布していることが明らかになりました。</p>
-        </section>
-        <section class="article-section">
-          <h3>金融機関との関連</h3>
-          <p>シンクタンク関係者や元官僚らを標的としたスパイ活動に関する報道であり、金融機関への直接的な関係は確認できません。</p>
-        </section>
-      </div>
-      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
-      <a class="article-source-link" href="https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html" target="_blank" rel="noopener noreferrer">元記事を読む</a>
+      <a class="article-source-link" href="https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/" target="_blank" rel="noopener noreferrer">元記事を読む</a>
       <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">APT</span></div>
-    </article>
-
-    <article class="card" id="article-14">
-      <h2 class="article-heading"><span class="article-index">14.</span><span class="article-title-stack"><a class="article-title-link" href="https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html" target="_blank" rel="noopener noreferrer" lang="en">How to Prove Your AI Guardrails Stop Real Attacks</a></span></h2>
-      <p class="article-meta">The Hacker News ・ 12/18 20:25</p>
-      <p class="article-assessment"><span class="assessment-item">重要度 <strong>低</strong></span> ・ <span class="assessment-item">確認目安 <strong>参考</strong></span></p>
-      <div class="ai-analysis">
-        <section class="article-section">
-          <h3>概要</h3>
-          <p>セキュリティチームが従来の制御策を定期的にテストする一方で、AIアプリケーションの周辺制御は十分に進んでおらず、多くの組織がプロンプトインジェクションやジェイルブレイクの検証を行わずに本番稼働させているという課題について解説しています。</p>
-        </section>
-        <section class="article-section">
-          <h3>金融機関との関連</h3>
-          <p>金融機関におけるAIアプリケーションの導入・検証に関する一般的な参考情報であり、直接的な影響や個別事案は確認できません。</p>
-        </section>
-      </div>
-      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
-      <a class="article-source-link" href="https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html" target="_blank" rel="noopener noreferrer">元記事を読む</a>
-      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">AI</span><span class="article-tag">LLM</span></div>
-    </article>
-
-    <article class="card card-metadata-only" id="article-15">
-      <h2 class="article-heading"><span class="article-index">15.</span><span class="article-title-stack"><a class="article-title-link" href="https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html" target="_blank" rel="noopener noreferrer" lang="en">Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs</a></span></h2>
-      <p class="article-meta">The Hacker News ・ 12/19 02:44</p>
-      <p class="article-attribution">AIによる要約・評価は行っていません。</p>
-      <a class="article-source-link" href="https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html" target="_blank" rel="noopener noreferrer">元記事を読む</a>
-    </article>
-
-    <article class="card card-metadata-only" id="article-16">
-      <h2 class="article-heading"><span class="article-index">16.</span><span class="article-title-stack"><a class="article-title-link" href="https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/" target="_blank" rel="noopener noreferrer" lang="en">Accelerating the transition to stronger cryptography</a></span></h2>
-      <p class="article-meta">Microsoft Security ・ 12/19 02:00</p>
-      <p class="article-attribution">AIによる要約・評価は行っていません。</p>
-      <a class="article-source-link" href="https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/" target="_blank" rel="noopener noreferrer">元記事を読む</a>
-    </article>
-
-    <article class="card card-metadata-only" id="article-17">
-      <h2 class="article-heading"><span class="article-index">17.</span><span class="article-title-stack"><a class="article-title-link" href="https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/" target="_blank" rel="noopener noreferrer" lang="en">MDASH helps teams strengthen cryptography in source code</a></span></h2>
-      <p class="article-meta">Microsoft Security ・ 12/19 02:00</p>
-      <p class="article-attribution">AIによる要約・評価は行っていません。</p>
-      <a class="article-source-link" href="https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/" target="_blank" rel="noopener noreferrer">元記事を読む</a>
-    </article>
-
-    <article class="card card-metadata-only" id="article-18">
-      <h2 class="article-heading"><span class="article-index">18.</span><span class="article-title-stack"><a class="article-title-link" href="https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html" target="_blank" rel="noopener noreferrer" lang="en">Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0</a></span></h2>
-      <p class="article-meta">The Hacker News ・ 12/18 20:13</p>
-      <p class="article-attribution">AIによる要約・評価は行っていません。</p>
-      <a class="article-source-link" href="https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html" target="_blank" rel="noopener noreferrer">元記事を読む</a>
-    </article>
-
-    <article class="card card-metadata-only" id="article-19">
-      <h2 class="article-heading"><span class="article-index">19.</span><span class="article-title-stack"><a class="article-title-link" href="https://www.jpcert.or.jp/at/2026/at260041.html" target="_blank" rel="noopener noreferrer" lang="ja">注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起  (公開)</a></span></h2>
-      <p class="article-meta">JPCERT/CC ・ 12/18 15:31</p>
-      <p class="article-attribution">AIによる要約・評価は行っていません。</p>
-      <a class="article-source-link" href="https://www.jpcert.or.jp/at/2026/at260041.html" target="_blank" rel="noopener noreferrer">元記事を読む</a>
     </article></div>
   <div class="sources">
     <details>
