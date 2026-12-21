@@ -1,0 +1,119 @@
+{
+  "schema_version": 2,
+  "digest_date": "2026-12-21",
+  "generated_at": "2026-12-21T10:17:07.817723+09:00",
+  "generator": {
+    "application": "security-digest",
+    "model": "gemini-2.5-flash",
+    "article_prompt_version": "article-analysis-v8",
+    "brief_prompt_version": "today-brief-extractive-v2"
+  },
+  "run": {
+    "status": "success",
+    "overwrite_policy": "replace",
+    "total_items": 1,
+    "ai_attempted_count": 1,
+    "ai_success_count": 1,
+    "ai_fallback_count": 0,
+    "ai_failed_count": 0,
+    "ai_not_attempted_count": 0,
+    "policy_excluded_count": 0,
+    "ai_eligible_count": 1
+  },
+  "counts": {
+    "importance": {
+      "高": 1,
+      "中": 0,
+      "低": 0,
+      "未判定": 0
+    },
+    "urgency": {
+      "本日確認": 0,
+      "今週確認": 1,
+      "参考": 0,
+      "未判定": 0
+    },
+    "category": {
+      "脆弱性・パッチ": 1,
+      "攻撃・脅威動向": 0,
+      "インシデント": 0,
+      "規制・ガバナンス": 0,
+      "クラウド・サプライチェーン": 0,
+      "AI・新技術リスク": 0,
+      "その他": 0,
+      "未判定": 0
+    }
+  },
+  "brief": {
+    "status": "success",
+    "model": "deterministic-extractive",
+    "prompt_version": "today-brief-extractive-v2",
+    "overview": "Brief対象1件｜重要度「高」1件｜本日確認0件｜今週確認1件\nBrief対象の記事では、緊急の確認対象はありません。今週確認の対象が1件あり、計画的な確認が必要です。一方、Brief対象には重要度の高い情報が1件あるため、内容は優先的に把握する必要があります。",
+    "important_highlights": [
+      "CISAは実悪用が確認されたとしてMitel MiCollabの8件の欠陥をKEVカタログへ追加し、連邦機関に対して3日以内のパッチ適用を求めました。Mitelはこれら8件の脆弱性に関する詳細を明らかにしています。"
+    ],
+    "discussion_points": [
+      "CISAは実悪用が確認されたとしてMitel MiCollabの8件の欠陥をKEVカタログへ追加し、連邦機関に対して3日以内のパッチ適用を求めました。Mitelはこれら8件の脆弱性に関する詳細を明らかにしています。\n金融機関においてMitel MiCollabを利用している場合に限り、適用性確認の対象となります。"
+    ],
+    "check_items": [
+      "該当するMiCollabの利用有無、バージョン、外部露出の有無を確認する",
+      "ベンダー一次情報の詳細と修正版・パッチを確認する"
+    ],
+    "error_type": null
+  },
+  "items": [
+    {
+      "id": "sha256:385c9023f23c67bb74a1ef1a276b556b49bda676d9a734889809eb0f75e68932",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "canonical_url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "published_at": "2026-12-20T20:00:00+09:00",
+      "fetched_at": "2026-12-21T10:16:51.245588+09:00",
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "raw_title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "raw_excerpt": null,
+      "content_hash": "sha256:d637179d86adc4c63825115a89318030beb221f5616e486824dc854b44ca148d",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-21T10:16:52.817412+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "CISAがカタログへ追加しパッチ適用を求めたMitel MiCollabの脆弱性に関する記事であるため。",
+        "tags": [
+          "KEV",
+          "悪用確認済み",
+          "パッチ"
+        ],
+        "importance": "高",
+        "urgency": "今週確認",
+        "summary": "CISAは実悪用が確認されたとしてMitel MiCollabの8件の欠陥をKEVカタログへ追加し、連邦機関に対して3日以内のパッチ適用を求めました。Mitelはこれら8件の脆弱性に関する詳細を明らかにしています。",
+        "financial_impact": "金融機関においてMitel MiCollabを利用している場合に限り、適用性確認の対象となります。",
+        "recommended_actions": [
+          "該当するMiCollabの利用有無、バージョン、外部露出の有無を確認する",
+          "ベンダー一次情報の詳細と修正版・パッチを確認する"
+        ],
+        "reason": "重要度は、複数件の実悪用された脆弱性に関する情報であり適用性評価の優先度が高いため「高」です。確認目安は、直近3暦日内のKEV新規追加データはなく即時の時間的切迫性が限定的なため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    }
+  ]
+}
