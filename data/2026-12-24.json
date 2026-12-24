@@ -1,0 +1,875 @@
+{
+  "schema_version": 2,
+  "digest_date": "2026-12-24",
+  "generated_at": "2026-12-24T11:43:10.311437+09:00",
+  "generator": {
+    "application": "security-digest",
+    "model": "gemini-2.5-flash",
+    "article_prompt_version": "article-analysis-v8",
+    "brief_prompt_version": "today-brief-extractive-v2"
+  },
+  "run": {
+    "status": "success",
+    "overwrite_policy": "replace",
+    "total_items": 16,
+    "ai_attempted_count": 13,
+    "ai_success_count": 13,
+    "ai_fallback_count": 0,
+    "ai_failed_count": 0,
+    "ai_not_attempted_count": 0,
+    "policy_excluded_count": 3,
+    "ai_eligible_count": 13
+  },
+  "counts": {
+    "importance": {
+      "高": 5,
+      "中": 4,
+      "低": 4,
+      "未判定": 0
+    },
+    "urgency": {
+      "本日確認": 2,
+      "今週確認": 7,
+      "参考": 4,
+      "未判定": 0
+    },
+    "category": {
+      "脆弱性・パッチ": 6,
+      "攻撃・脅威動向": 3,
+      "インシデント": 3,
+      "規制・ガバナンス": 0,
+      "クラウド・サプライチェーン": 0,
+      "AI・新技術リスク": 1,
+      "その他": 0,
+      "未判定": 0
+    }
+  },
+  "brief": {
+    "status": "success",
+    "model": "deterministic-extractive",
+    "prompt_version": "today-brief-extractive-v2",
+    "overview": "Brief対象13件｜重要度「高」5件｜本日確認2件｜今週確認7件\nBrief対象の記事のうち、本日中に適用性または初動要否を確認する記事が2件あります。",
+    "important_highlights": [
+      "MongoDB Ops Managerに未認証の攻撃者がグローバルオーナーを含むローカルユーザーのパスワードをリセットできる重大な脆弱性が判明しました。新規ユーザーの自己登録が有効なデフォルト設定のインストール環境に影響します。",
+      "CISAは、ServiceNowのサンドボックスエスケープ脆弱性がゼロデイとして悪用されているとして、緊急のパッチ適用を要請しました。この脆弱性は、認証されていない遠隔の攻撃者が影響を受けるインスタンス上で任意のコードを実行することを可能にするおそれがあります。",
+      "Grafana Labsは、モニタリングおよびダッシュボードソフトウェアであるGrafanaに存在する重大な脆弱性を修正しました。この欠陥は閲覧者権限を持つユーザーやアカウントを持たない訪問者からも到達可能で、サーバーのクラッシュやGrafanaプロセス権限での任意コード実行に悪用される可能性があります。"
+    ],
+    "discussion_points": [
+      "MongoDB Ops Managerに未認証の攻撃者がグローバルオーナーを含むローカルユーザーのパスワードをリセットできる重大な脆弱性が判明しました。新規ユーザーの自己登録が有効なデフォルト設定のインストール環境に影響します。\nMongoDB Ops Managerを運用環境で利用している場合に関係します。",
+      "CISAは、ServiceNowのサンドボックスエスケープ脆弱性がゼロデイとして悪用されているとして、緊急のパッチ適用を要請しました。この脆弱性は、認証されていない遠隔の攻撃者が影響を受けるインスタンス上で任意のコードを実行することを可能にするおそれがあります。\nServiceNowを利用している場合に適用性確認の対象となります。金融機関における当該製品の利用有無は記事から確認できません。"
+    ],
+    "check_items": [
+      "該当するMongoDB Ops Managerの利用有無と影響バージョン・新規ユーザーの自己登録設定を確認する",
+      "ServiceNow製品の利用有無と影響バージョン・外部露出を確認する"
+    ],
+    "error_type": null
+  },
+  "items": [
+    {
+      "id": "sha256:2ad78352372629f68aa20f1f704fe1c33d1c80a751f1dce535873437b4456062",
+      "source_id": "microsoft_security",
+      "source_name": "Microsoft Security",
+      "source_type": "ベンダー情報",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "canonical_url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "published_at": "2026-12-24T07:22:29+09:00",
+      "fetched_at": "2026-12-24T11:39:36.256378+09:00",
+      "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+      "raw_title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+      "raw_excerpt": null,
+      "content_hash": "sha256:9e69a95b18b1ca6642b0b5c350bd814188b2d4506a6cc9baa5383e6cb1c21293",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "metadata_only",
+        "effective_mode": "metadata_only",
+        "ai_eligible": false,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "not_attempted",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": null,
+        "category": null,
+        "category_version": "v1",
+        "category_reason": null,
+        "tags": [],
+        "importance": null,
+        "urgency": null,
+        "summary": null,
+        "financial_impact": null,
+        "recommended_actions": [],
+        "reason": null,
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:97dd3880847afd9a35e3aa4d061070e403e6963f1b45fe969e17e5d9d90b42e9",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "canonical_url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "published_at": "2026-12-24T04:36:16+09:00",
+      "fetched_at": "2026-12-24T11:39:36.256378+09:00",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "raw_title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "raw_excerpt": null,
+      "content_hash": "sha256:9abb8b4c9a7b27da899d5f3a97e27667ae8dfedb21ebc14ad7d8a8a09896b8d4",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-24T11:39:37.691634+09:00",
+        "category": "AI・新技術リスク",
+        "category_version": "v1",
+        "category_reason": "AIツールを活用した脆弱性検出とオープンソースの修復動向を主題としているため",
+        "tags": [
+          "AI",
+          "パッチ"
+        ],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "Anthropicは、OSSスキャナーツールの更新版を公開し、2026年10月の提供開始以降、オープンソース管理者がオプトイン型の脆弱性スキャナーで報告された21,337件の脆弱性を修正したと発表しました。",
+        "financial_impact": "金融機関への直接的な関係は確認できず、オープンソースソフトウェアの管理動向に関する参考情報にとどまります。",
+        "recommended_actions": [],
+        "reason": "重要度は、オープンソースの一般的な脆弱性修復動向に関する報告であり個別の固有なトリアージ根拠に乏しいため「低」です。確認目安は、短期的な対応期限や個別のアクションを伴わないため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:b3c8df720cee7c1597497bceae8575142775cef8d1ff5e00941efaad35cf0597",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "canonical_url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "published_at": "2026-12-24T01:50:51+09:00",
+      "fetched_at": "2026-12-24T11:39:36.256378+09:00",
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "raw_title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "raw_excerpt": null,
+      "content_hash": "sha256:f55b5d584486ace61f4dbf0e0faaa72664a16b7c79c12a606478aae565a22171",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-24T11:39:54.236470+09:00",
+        "category": "攻撃・脅威動向",
+        "category_version": "v1",
+        "category_reason": "中小企業を標的とした新種のマルウェアによるアカウント乗-取りや認証情報窃取のキャンペーンが主題であるため。",
+        "tags": [
+          "フィッシング",
+          "インシデント"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "アジア太平洋地域の中小企業を標的とし、WhatsApp Webセッションやブラウザクッキー、保存されたパスワードを窃取する新種の「WA Sync」マルウェアを用いたアカウント乗-取りキャンペーンが公表されました。",
+        "financial_impact": "金融機関への直接的な影響は限定的であり、特定の中小企業を標的としたキャンペーンに関する動向情報の把握にとどまります。",
+        "recommended_actions": [
+          "組織内でのWhatsApp Web等の利用状況を確認する",
+          "端末における不正なエージェントやマルウェアの検知状況を評価する"
+        ],
+        "reason": "重要度は、特定の地域・中小企業を標的とした攻撃キャンペーンであり、金融機関における直接的な適用範囲が限定的であるため「中」です。確認目安は、新たな脅威動向の把握が必要であるが即時対応を要する時間的根拠がないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:a4d4fba3af4d839c90cab6d20b725cc51c2f6b1e097cedd5b5ad60f7be5a9263",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "canonical_url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "published_at": "2026-12-24T01:09:00+09:00",
+      "fetched_at": "2026-12-24T11:39:36.256378+09:00",
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "raw_title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "raw_excerpt": null,
+      "content_hash": "sha256:0af07f9ee84f17e6f59f609ffac2b7ca351f0438165862feade5e76242e9f1a9",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-24T11:40:10.590173+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "MongoDB Ops ManagerにおけるCVE-2026-155101の脆弱性修正と詳細が主題であるため。",
+        "tags": [
+          "CVE",
+          "パッチ",
+          "認証"
+        ],
+        "importance": "高",
+        "urgency": "本日確認",
+        "summary": "MongoDB Ops Managerに未認証の攻撃者がグローバルオーナーを含むローカルユーザーのパスワードをリセットできる重大な脆弱性が判明しました。新規ユーザーの自己登録が有効なデフォルト設定のインストール環境に影響します。",
+        "financial_impact": "MongoDB Ops Managerを運用環境で利用している場合に関係します。",
+        "recommended_actions": [
+          "該当するMongoDB Ops Managerの利用有無と影響バージョン・新規ユーザーの自己登録設定を確認する",
+          "ベンダー一次情報および修正版・パッチ・緩和策を確認し対応要否を評価する"
+        ],
+        "reason": "重要度は、認証不要で最高特権アカウントのパスワードリセットが可能な基盤製品の重大な脆弱性で適用性評価の優先度が高いため「高」です。確認目安は、脆弱性の開示直後でありベンダーが修正版や緩和策を提供しているため「本日確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:4664bbacdfcd35bbab5ed5ab2be562861a730275f2dd6f20a9b0f7d95b5749e4",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "canonical_url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "published_at": "2026-12-24T00:43:25+09:00",
+      "fetched_at": "2026-12-24T11:39:36.256378+09:00",
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "raw_title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "raw_excerpt": null,
+      "content_hash": "sha256:0e6460b1409b53af86be87c8c683055f23b061050978aece49b9e5740d75d403",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-24T11:40:27.263523+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "Grafanaにおける重大な脆弱性とパッチリリースが主題であるためです。",
+        "tags": [
+          "パッチ"
+        ],
+        "importance": "高",
+        "urgency": "今週確認",
+        "summary": "Grafana Labsは、モニタリングおよびダッシュボードソフトウェアであるGrafanaに存在する重大な脆弱性を修正しました。この欠陥は閲覧者権限を持つユーザーやアカウントを持たない訪問者からも到達可能で、サーバーのクラッシュやGrafanaプロセス権限での任意コード実行に悪用される可能性があります。",
+        "financial_impact": "Grafanaを運用・利用している場合に、適用性確認の対象となります。金融機関における当該製品の利用有無は記事から確認できません。",
+        "recommended_actions": [
+          "自社環境におけるGrafanaの利用有無と対象バージョン・構成を確認する",
+          "ベンダー一次情報に基づき修正版やパッチの適用要否を評価する"
+        ],
+        "reason": "重要度は、確認済みのCVSSや深刻な影響を持つ監視・ダッシュボード製品の重大な脆弱性で適用性評価の優先度が高いため「高」です。確認目安は、パッチが公開されているもののKEV新規追加などの即時対応を強制する時間的根拠がないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:793a4f6dfdb458c1a6357b98a140f9bdb350b470209d4dc5ce0a852ee1f3414f",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "canonical_url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "published_at": "2026-12-24T00:29:06+09:00",
+      "fetched_at": "2026-12-24T11:39:36.256378+09:00",
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "raw_title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "raw_excerpt": null,
+      "content_hash": "sha256:64d87c6913e49bb6b8806ba3610a8b8ae5edf8c2c9461308b91c97ad7dc5c6a9",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-24T11:40:43.629692+09:00",
+        "category": "攻撃・脅威動向",
+        "category_version": "v1",
+        "category_reason": "ロシア語圏の攻撃者がAIツールを用いて特定のソフトウェア配信サイトを侵害し、マルウェアを拡散するキャンペーンが主題であるため。",
+        "tags": [
+          "AI",
+          "インシデント"
+        ],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "ロシア語圏の攻撃者がAIを活用したペネトレーションテストツールを用いて5つのゲームおよびソフトウェア配信サイトを侵害し、正規のダウンロードファイルをリモートアクセス型マルウェアに差し替えて配信していることが明らかになりました。",
+        "financial_impact": "金融機関への直接的な関係は確認できず、他業界の一般向けダウンロードサイトを狙った脅威事例として参考情報にとどまります。",
+        "recommended_actions": [],
+        "reason": "重要度は、一般向けのゲーム・ソフトウェア配信サイトを標的とした攻撃キャンペーンであり、金融機関における固有のトリアージ根拠に乏しいため「低」です。確認目安は、具体的な金融分野への影響や短期的な対応期限の記載がなく状況把握が中心となるため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:f9697bff9c44be3c37f521519cbccd1cdef35342c48ebe9571910f5362174c60",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+      "canonical_url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+      "published_at": "2026-12-23T22:49:52+09:00",
+      "fetched_at": "2026-12-24T11:39:36.256378+09:00",
+      "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+      "raw_title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+      "raw_excerpt": null,
+      "content_hash": "sha256:aeb177f1de2acd33642994935903c3c08b7b1396a4eb44740ebde875af57f9a7",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-24T11:40:59.805063+09:00",
+        "category": "攻撃・脅威動向",
+        "category_version": "v1",
+        "category_reason": "AIを活用した攻撃キャンペーンという攻撃手法・脅威動向が主題であるためです。",
+        "tags": [
+          "AI"
+        ],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "AIを活用した攻撃キャンペーンが米国と欧州の航空宇宙・防衛企業を標的にし、部品サプライヤーや兵器メーカー、政策機関など130以上の組織を狙いました。",
+        "financial_impact": "航空宇宙・防衛分野の組織を標的とした他業界の攻撃キャンペーンであり、金融機関との直接的な関係は確認できません。",
+        "recommended_actions": [],
+        "reason": "重要度は、金融機関との直接的な関係が確認できず対象が限定的な他業界の事象であるため「低」です。確認目安は、具体的な金融分野向けの短期対応期限や緊急確認事項がなく状況把握・知識更新が中心となるため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:c15c7b0015660e5af9674b470f2a40d969b3964d92ec0d353c39735c13327189",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "canonical_url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "published_at": "2026-12-23T21:56:04+09:00",
+      "fetched_at": "2026-12-24T11:39:36.256378+09:00",
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "raw_title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "raw_excerpt": null,
+      "content_hash": "sha256:fe7ad00d29f42fcc50f174801db8f012b9a361b22965911a63dc4af4c0c5bd6d",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-24T11:41:16.342333+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "DNSSEC検証における欠陥と脆弱なリゾルバー製品が主題であるため",
+        "tags": [
+          "CVE",
+          "パッチ"
+        ],
+        "importance": "高",
+        "urgency": "今週確認",
+        "summary": "DNSSEC検証の欠陥により、BIND、Knot Resolver、PowerDNS Recursorの3つの広く使われているDNSリゾルバーが、存在しない名前に対して偽装アドレスを返し、応答を認証済みとしてマークできることが判明しました。",
+        "financial_impact": "金融機関において該当するDNSリゾルバーを運用・利用している場合に、影響を受ける可能性があります。",
+        "recommended_actions": [
+          "BIND、Knot Resolver、PowerDNS Recursorの利用有無と対象バージョン・構成を棚卸しする",
+          "ベンダー一次情報と提供されている修正版・パッチ・緩和策を確認し対応要否を評価する"
+        ],
+        "reason": "重要度は、広く利用される複数のDNSリゾルバーに影響しインフラ基盤としての適用性評価の優先度が高いため「高」です。確認目安は、即時対応を要する実悪用やKEV新規追加の記述がないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:48b1fa654dd59d510b0d936d885a2952e5d25ca23c08d139cfc34713ed201a52",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "canonical_url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "published_at": "2026-12-23T21:16:48+09:00",
+      "fetched_at": "2026-12-24T11:39:36.256378+09:00",
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "raw_title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "raw_excerpt": null,
+      "content_hash": "sha256:6fdb7323c12f58090e00adee388eff51e1eef01a6afa35397b971e5a7a4d2210",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-24T11:41:32.810135+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "Linuxカーネルにおける多数のCVE公開や特定の脆弱性が主題となっているため",
+        "tags": [
+          "CVE",
+          "パッチ"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "Linuxカーネルプロジェクトは1日で548件のCVEを公開しました。その中には、名前空間と仮想ネットワークデバイスを作成可能な環境において、特権を持たないローカルユーザーがカーネルメモリを読み取ることができる14年前のTUNネットワークドライバーの欠陥が含まれており、修正版はすでに安定版カーネルでリリースされています。",
+        "financial_impact": "Linuxカーネルを利用するサーバーや基盤において、対象となるバージョンや構成を採用している場合に影響や適用性の確認対象となります。",
+        "recommended_actions": [
+          "Linuxカーネルの利用有無および該当バージョン・構成の稼働状況を確認する",
+          "ベンダーからの修正版・パッチ提供状況と適用手順を確認する"
+        ],
+        "reason": "重要度は、多数のCVEが一括公開され広範に利用されるLinuxカーネルに関連するため「中」です。確認目安は、修正版が既に提供されており即時対応の強い時間的根拠がないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:d8c3119d64c6f2b4ee36d6f7605ecca093d751cd2c26792f2727093d39a5374a",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "canonical_url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "published_at": "2026-12-23T21:09:21+09:00",
+      "fetched_at": "2026-12-24T11:39:36.256378+09:00",
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "raw_title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "raw_excerpt": null,
+      "content_hash": "sha256:a593600ca1f60f3317948f27968713c123b64256c1debddd883ef192d5aa2dda",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-24T11:41:49.396625+09:00",
+        "category": "インシデント",
+        "category_version": "v1",
+        "category_reason": "開発システムへの不正アクセスと認証情報の流出・悪用インシデントが主題であるため。",
+        "tags": [
+          "インシデント",
+          "情報漏えい",
+          "認証"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "Redisは、先週発生した開発システムの侵害で流出した認証情報が不正アクセスに使用されたと発表しました。不正なアクセスの制限を行いつつ、流出した認証情報を用いたアクセスの試行が引き続き確認されているものの、追加で影響を受けた顧客は特定されていません。",
+        "financial_impact": "金融機関におけるRedisの開発システムや関連インフラの利用有無、およびRedis社との直接的な契約・委託関係によっては、影響の確認対象となります。",
+        "recommended_actions": [
+          "自社および委託先におけるRedisの開発システムや関連サービスの利用有無を確認する",
+          "ベンダーからの一次情報やセキュリティ通知を確認し、侵害に関連する認証情報の利用状況を評価する"
+        ],
+        "reason": "重要度は、開発システムの侵害と認証情報の流出事案であり適用範囲や影響を受ける顧客の特定が限定的であるため「中」です。確認目安は、進行中の不正アクセスの試行が確認されているため今週中に通常のプロセスで状況を確認する価値があるため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:752dfec4380291bd831adf0e7849c54c52965323473fdaa267cbb7b077680b1b",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+      "canonical_url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+      "published_at": "2026-12-23T20:49:58+09:00",
+      "fetched_at": "2026-12-24T11:39:36.256378+09:00",
+      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+      "raw_title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+      "raw_excerpt": null,
+      "content_hash": "sha256:8ad70d6353a364b818846476a489d692fda7475f345b9f37888ad6c01cdef7d5",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-24T11:42:06.127543+09:00",
+        "category": "インシデント",
+        "category_version": "v1",
+        "category_reason": "サードパーティ製システムへのハッカー侵入による大規模な情報漏えい・インシデント事例が主題であるため。",
+        "tags": [
+          "インシデント",
+          "情報漏えい",
+          "サプライチェーン",
+          "委託先管理"
+        ],
+        "importance": "高",
+        "urgency": "今週確認",
+        "summary": "サードパーティのサービスプロバイダーであるスカラコミュニケーションズが運営する顧客調査システム「i-entry」がハッカーにより侵害され、損害保険会社の最大2,757万件の記録がリスクにさらされました。",
+        "financial_impact": "金融機関における外部委託先管理やサードパーティリスク管理の参考事例となり得ますが、自社が当該サービスを利用しているかは記事からは確認できません。",
+        "recommended_actions": [
+          "自社における当該委託先および類似の外部顧客調査システムの利用有無を確認する",
+          "委託先管理部門と連携し、委託先のセキュリティ侵害状況や影響範囲を照会する"
+        ],
+        "reason": "重要度は、最大2,757万件という極めて大規模な情報漏えいを伴うサプライチェーン上の重大なインシデント事例であり適用性評価の優先度が高いため「高」です。確認目安は、インシデントの発生が報じられており委託先管理や自社への影響を通常プロセスで今週中に確認する価値があるため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:4e0e490dcdf305e382a6ed9d9dde3794e88f3e768dac3c3a9c6855083a40b22a",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+      "canonical_url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+      "published_at": "2026-12-23T18:22:29+09:00",
+      "fetched_at": "2026-12-24T11:39:36.256378+09:00",
+      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+      "raw_title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+      "raw_excerpt": null,
+      "content_hash": "sha256:1887b7b564fc1e57714c4278e0862f16cc1b8391456b65565d319ef12048e5a6",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-24T11:42:22.604435+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "ServiceNowのサンドボックスエスケープ脆弱性に対するパッチ適用要請が主題であるため。",
+        "tags": [
+          "KEV",
+          "ゼロデイ",
+          "悪用確認済み",
+          "パッチ"
+        ],
+        "importance": "高",
+        "urgency": "本日確認",
+        "summary": "CISAは、ServiceNowのサンドボックスエスケープ脆弱性がゼロデイとして悪用されているとして、緊急のパッチ適用を要請しました。この脆弱性は、認証されていない遠隔の攻撃者が影響を受けるインスタンス上で任意のコードを実行することを可能にするおそれがあります。",
+        "financial_impact": "ServiceNowを利用している場合に適用性確認の対象となります。金融機関における当該製品の利用有無は記事から確認できません。",
+        "recommended_actions": [
+          "ServiceNow製品の利用有無と影響バージョン・外部露出を確認する",
+          "ベンダー一次情報と修正版・パッチ・緩和策を確認し対応要否を評価する"
+        ],
+        "reason": "重要度は、認証不要で任意のコード実行が可能な広く利用される業務製品の重大な脆弱性で適用性評価の優先度が高いため「高」です。確認目安は、ゼロデイとして実悪用されCISAから緊急パッチ適用が要請されているため「本日確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:559375bedc0962f3e47425f86bf3484a5ff2be932889d31802133c9a3c9ee9a4",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+      "canonical_url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+      "published_at": "2026-12-23T18:15:10+09:00",
+      "fetched_at": "2026-12-24T11:39:36.256378+09:00",
+      "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+      "raw_title": "Voya Financial Discloses Data Breach Impacting Thousands",
+      "raw_excerpt": null,
+      "content_hash": "sha256:576e1bd42ce8505027e0d041c981511b95c12c64d96087e5852bbf568e842075",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-24T11:42:38.927085+09:00",
+        "category": "インシデント",
+        "category_version": "v1",
+        "category_reason": "ハッカーによるポータルへの不正アクセスと個人情報の窃取という実際のインシデントおよび侵害事例が主題であるため。",
+        "tags": [
+          "インシデント",
+          "情報漏えい"
+        ],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "Voya Financialは10月に2つのポータルがハッカーにアクセスされ、社会保障番号を含むファイナンシャルアドバイザーの個人データが窃取されたデータ侵害を公表しました。",
+        "financial_impact": "特定の事業会社におけるインシデント事例であり、金融機関への直接的な関係・共通の脆弱性や委託先としての影響は記事から確認できません。",
+        "recommended_actions": [],
+        "reason": "重要度は、特定の個別企業における侵害事例であり自社の評価・トリアージへ載せる固有の根拠に乏しいため「低」です。確認目安は、短期的な対応期限や自社に直接適用すべき事項の記載がないため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:354ea8b7c838607a091f3650ee50bf06fa8dda8c8986bee98f423a08107dad66",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+      "canonical_url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+      "published_at": "2026-12-23T15:47:22+09:00",
+      "fetched_at": "2026-12-24T11:39:36.256378+09:00",
+      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+      "raw_title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+      "raw_excerpt": null,
+      "content_hash": "sha256:0cc7e7289574f442bc9614a19f4e287fce7021ab3695ec96702c125ba99e100e",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-24T11:42:55.310862+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "Trellix製アプライアンス製品の複数脆弱性とパッチ適用が主題であるため。",
+        "tags": [
+          "ゼロデイ",
+          "パッチ"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "Trellixは複数のHXアプライアンス製品に関する3件の脆弱性を修正するパッチを公開しました。修正前にこれらがゼロデイ攻撃でどの程度悪用されていたかは不明です。",
+        "financial_impact": "金融機関においてTrellix HXアプライアンスを利用している場合に限り、適用性確認の対象になります。",
+        "recommended_actions": [
+          "該当するTrellix HXアプライアンスの利用有無と対象バージョン・構成を棚卸しする",
+          "ベンダー一次情報と修正版・パッチの適用状況を確認する"
+        ],
+        "reason": "重要度は、対象製品の利用可能性や普及度が限定的であり影響範囲が不確実なため「中」です。確認目安は、パッチが公開されており通常の脆弱性管理プロセスへ今週中に載せるべきであるため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:929ffc98f1f0c002677bf2e7e143a945a38d2007b9d9dec8302329f74fcb7a7a",
+      "source_id": "microsoft_security",
+      "source_name": "Microsoft Security",
+      "source_type": "ベンダー情報",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "canonical_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "published_at": "2026-12-23T12:35:12+09:00",
+      "fetched_at": "2026-12-24T11:39:36.256378+09:00",
+      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+      "raw_title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+      "raw_excerpt": null,
+      "content_hash": "sha256:1b8eaccac298a1015614ead359125fe7a7ad104724a2ff6874c4a244d8471ff8",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "metadata_only",
+        "effective_mode": "metadata_only",
+        "ai_eligible": false,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "not_attempted",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": null,
+        "category": null,
+        "category_version": "v1",
+        "category_reason": null,
+        "tags": [],
+        "importance": null,
+        "urgency": null,
+        "summary": null,
+        "financial_impact": null,
+        "recommended_actions": [],
+        "reason": null,
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:91b1498e93754f497a37bf600eb430e66527b1b495f5b72ca623caf55b4ca3f0",
+      "source_id": "microsoft_security",
+      "source_name": "Microsoft Security",
+      "source_type": "ベンダー情報",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+      "canonical_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+      "published_at": "2026-12-23T11:43:08+09:00",
+      "fetched_at": "2026-12-24T11:39:36.256378+09:00",
+      "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+      "raw_title": "Defending against a critical JSON.parse vulnerability in Node.js",
+      "raw_excerpt": null,
+      "content_hash": "sha256:0c2fce373c174f7949e80b5623641eb420c1b2750bd5b6b8381bf199244bb6c5",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "metadata_only",
+        "effective_mode": "metadata_only",
+        "ai_eligible": false,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "not_attempted",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": null,
+        "category": null,
+        "category_version": "v1",
+        "category_reason": null,
+        "tags": [],
+        "importance": null,
+        "urgency": null,
+        "summary": null,
+        "financial_impact": null,
+        "recommended_actions": [],
+        "reason": null,
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    }
+  ]
+}
