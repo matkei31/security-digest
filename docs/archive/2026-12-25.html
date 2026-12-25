@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026年12月25日のサイバーセキュリティ情報 | Monomi Digest</title>
+  <meta name="description" content="2026年12月25日に公開した、金融機関に関連するサイバーセキュリティ情報の日次ダイジェストです。重要度、確認目安、金融機関との関連、確認事項を整理しています。">
+  <link rel="canonical" href="https://monomidigest.com/archive/2026-12-25.html">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    :root{--anchor-offset:218px}
+    @media (max-width:600px){:root{--anchor-offset:226px}}
+    body{background:#0d1117;color:#e6edf3;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;min-height:100vh;padding-bottom:40px}
+    header{background:#161b22;border-bottom:1px solid #21262d;padding:20px 16px 16px;position:sticky;top:0;z-index:10}
+    header h1{font-size:18px;font-weight:600;letter-spacing:.02em}
+    .sub{font-size:12px;color:#8b949e;margin-top:4px}
+    .count{font-size:12px;color:#58a6ff;margin-top:2px}
+    .archive-nav{display:flex;flex-direction:column;align-items:flex-start;row-gap:8px;margin-top:8px}
+    .archive-nav-group{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;min-width:0}
+    .archive-bottom-nav{max-width:680px;margin:20px auto 0;padding:0 12px}
+    .archive-link{display:inline-flex;align-items:center;min-height:32px;font-size:12px;font-weight:700;color:#79c0ff;text-decoration:none}
+    .archive-link:hover{text-decoration:underline}
+    .article-list-header{max-width:680px;margin:12px auto 0;padding:0 12px}
+    .article-list-header h2{font-size:13px;font-weight:700;color:#e6edf3;margin-bottom:4px}
+    .article-list-note{font-size:12px;color:#8b949e;line-height:1.5}
+    .cards{padding:12px 12px 0;display:flex;flex-direction:column;gap:10px;max-width:680px;margin:0 auto}
+    .card{display:block;background:#161b22;border:1px solid #21262d;border-radius:10px;padding:14px 16px;text-decoration:none;color:inherit;-webkit-tap-highlight-color:transparent;scroll-margin-top:var(--anchor-offset)}
+    .card:active{background:#1c2128;border-color:#388bfd}
+    .card:target{border-color:#388bfd;box-shadow:0 0 0 1px #388bfd}
+    h2{font-size:14px;font-weight:500;line-height:1.5;color:#e6edf3}
+    .article-heading{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:6px;align-items:start;font-size:14px;font-weight:500;line-height:1.5;color:#e6edf3;overflow-wrap:anywhere}
+    .article-index{color:#8b949e;font-weight:700;white-space:nowrap}
+    .article-title-stack{display:grid;gap:2px;min-width:0}
+    .article-title-translation{font-size:12px;color:#8b949e;line-height:1.5;font-weight:500}
+    .article-title-link,.priority-title-link{color:inherit;text-decoration:none}
+    .article-title-link:hover,.article-source-link:hover,.priority-title-link:hover{text-decoration:underline}
+    .summary{font-size:12px;color:#8b949e;line-height:1.5;margin-top:6px}
+    .article-meta{margin-top:4px;font-size:12px;color:#8b949e;line-height:1.5}
+    .article-assessment{margin-top:8px;font-size:12px;color:#8b949e;line-height:1.6}
+    .assessment-item strong{color:#e6edf3;font-weight:700}
+    .assessment-item.is-accent{display:inline-block;color:#f85149;font-weight:700;padding-left:7px;border-left:2px solid #f85149}
+    .ai-analysis{margin-top:12px;padding-top:10px;border-top:1px solid #30363d;display:grid;gap:10px}
+    .article-tags{margin-top:12px;padding-top:10px;border-top:1px solid #30363d;display:flex;align-items:flex-start;gap:8px;flex-wrap:wrap}
+    .article-tags-label{padding-top:3px;font-size:10px;color:#768496;white-space:nowrap}
+    .article-tag{font-size:10px;font-weight:600;line-height:1.2;padding:3px 9px;border-radius:100px;border:1px solid #30363d;color:#8b949e;background:#0d1117}
+    .article-section h3{font-size:11px;font-weight:600;color:#8b949e}
+    .article-section p,.article-section li{font-size:12px;color:#c9d1d9;line-height:1.6}
+    .article-section p,.article-section ul{margin-top:3px}
+    .action-list{padding-left:18px}
+    .action-list li+li{margin-top:3px}
+    .vulnerability-facts{margin-top:8px}
+    .vulnerability-facts-title{font-size:11px;font-weight:600;color:#8b949e}
+    .vulnerability-list{list-style:none;margin-top:4px;display:grid;gap:4px}
+    .vulnerability-item{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:12px;color:#c9d1d9;line-height:1.6}
+    .vulnerability-cve-link{color:#79c0ff;text-decoration:none;font-weight:600}
+    .vulnerability-cve-link:hover{text-decoration:underline}
+    .vulnerability-cvss{color:#8b949e}
+    .kev-badge{font-size:10px;font-weight:700;line-height:1;padding:3px 8px;border-radius:100px;border:1px solid #9e6a03;color:#e3b341;background:#1c1506;white-space:nowrap}
+    .article-attribution{margin-top:10px;font-size:10px;color:#768496;line-height:1.6;overflow-wrap:anywhere}
+    .article-attribution a{color:#8b949e;text-decoration:underline;text-underline-offset:2px}
+    .article-attribution a:hover{color:#79c0ff}
+    .article-source-link{display:inline-flex;align-items:center;width:max-content;max-width:100%;margin-top:10px;font-size:12px;font-weight:700;color:#79c0ff;text-decoration:none}
+    .empty{text-align:center;color:#8b949e;padding:60px 0;font-size:14px}
+    .todays-brief{max-width:680px;margin:12px auto 0;padding:0 12px}
+    .brief-box{background:#161b22;border:1px solid #9e6a03;border-radius:10px;padding:14px 16px;display:grid;gap:12px}
+    .brief-box h2{font-size:13px;font-weight:700;color:#f0b429}
+    .brief-section-title{font-size:12px;font-weight:700;color:#8b949e;margin-bottom:6px}
+    .brief-status-line{font-size:13px;color:#e6edf3;line-height:1.6;background:#0d1117;border:1px solid #30363d;border-radius:6px;padding:8px 10px;margin-bottom:8px;overflow-wrap:break-word}
+    .brief-overview{font-size:13px;color:#e6edf3;line-height:1.6;overflow-wrap:break-word}
+    .brief-list{list-style:none;display:grid;gap:6px}
+    .brief-list li{font-size:13px;color:#e6edf3;line-height:1.6;padding-left:1.1em;position:relative}
+    .brief-list li::before{content:"・";position:absolute;left:0}
+    .brief-priority-list{list-style:none;display:grid;gap:12px;margin:0;padding:0}
+    .brief-priority-item{background:#0d1117;border:1px solid #30363d;border-radius:6px;padding:10px 12px;display:grid;gap:4px}
+    .brief-priority-summary,.brief-priority-impact{font-size:13px;color:#e6edf3;line-height:1.6;overflow-wrap:break-word;margin:0}
+    .dashboard{max-width:680px;margin:12px auto 0;padding:0 12px}
+    .dashboard-head{background:#161b22;border:1px solid #21262d;border-bottom:none;border-radius:10px 10px 0 0;padding:12px 16px;display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+    .dashboard-head h2{font-size:13px;font-weight:700;color:#e6edf3}
+    .dashboard-count{font-size:12px;color:#8b949e}
+    .dashboard-count strong{font-size:16px;font-weight:700;color:#e6edf3;margin:0 2px}
+    .dashboard-axes{background:#161b22;border-left:1px solid #21262d;border-right:1px solid #21262d;border-top:1px solid #21262d;display:grid;grid-template-columns:1fr 1fr}
+    .dashboard-axis{padding:10px 16px}
+    .dashboard-axis+.dashboard-axis{border-left:1px solid #21262d}
+    .dashboard-axis h3{font-size:11px;font-weight:700;color:#8b949e;margin-bottom:6px}
+    .dashboard-axis-list{list-style:none;display:grid;gap:4px}
+    .dashboard-axis-item{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;color:#c9d1d9;line-height:1.4;padding-left:8px;border-left:2px solid transparent}
+    .dashboard-axis-item strong{font-size:14px;font-weight:700;color:#e6edf3}
+    .dashboard-axis-item.is-accent{border-left-color:#f85149;color:#f85149}
+    .dashboard-axis-item.is-accent strong{color:#f85149}
+    .dashboard-categories{background:#161b22;border:1px solid #21262d;border-top:1px solid #21262d;border-radius:0 0 10px 10px;padding:10px 16px}
+    .dashboard-categories h3{font-size:11px;font-weight:700;color:#8b949e;margin-bottom:6px}
+    .dashboard-category-list{list-style:none;display:flex;flex-wrap:wrap;gap:4px 14px}
+    .dashboard-category-item{font-size:11px;color:#8b949e;display:flex;gap:4px}
+    .dashboard-category-item strong{color:#8b949e;font-weight:600}
+    .dashboard-empty{list-style:none;font-size:12px;color:#8b949e;line-height:1.5}
+    @media (max-width:600px){
+      .dashboard-axes{grid-template-columns:1fr}
+      .dashboard-axis+.dashboard-axis{border-left:none;border-top:1px solid #21262d}
+    }
+    .important-items{max-width:680px;margin:12px auto 0;padding:0 12px}
+    .important-items h2{font-size:13px;font-weight:700;color:#e6edf3;margin-bottom:4px}
+    .important-items-note{font-size:12px;color:#8b949e;line-height:1.5;margin-bottom:8px}
+    .important-items-list{display:grid;gap:6px}
+    .priority-item{border-top:1px solid #21262d;padding:10px 0;display:grid;gap:6px}
+    .priority-item:first-child{border-top:0;padding-top:0}
+    .priority-item .article-heading{font-size:13px;font-weight:600}
+    .priority-item-link{font-size:12px;font-weight:700;color:#79c0ff;text-decoration:none;width:max-content;max-width:100%}
+    .priority-item-link:hover{text-decoration:underline}
+    .priority-item-meta{font-size:11px;color:#8b949e}
+    .important-item-reason,.important-items-empty{font-size:12px;color:#c9d1d9;line-height:1.6}
+    .sources{max-width:680px;margin:20px auto 0;padding:0 12px}
+    .sources details{background:#161b22;border:1px solid #21262d;border-radius:10px;padding:12px 16px}
+    .sources summary{font-size:12px;color:#8b949e;cursor:pointer;list-style:none}
+    .sources summary::before{content:"▶  ";font-size:10px}
+    details[open] summary::before{content:"▼  "}
+    .sources ul{margin:10px 0 0;padding-left:18px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:18px;row-gap:5px}
+    .sources li{font-size:11px;line-height:1.5;color:#8b949e;overflow-wrap:anywhere}
+    @media (max-width:600px){.sources ul{grid-template-columns:1fr}}
+    .site-footer{max-width:680px;margin:20px auto 0;padding:0 12px}
+    .analytics-notice{font-size:11px;color:#768496;line-height:1.6}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Monomi Digest</h1>
+    <div class="sub">日次ダイジェスト：2026年12月25日</div>
+    <div class="sub">最終更新: 2026年12月25日 11:39</div>
+    <div class="count">14 件</div>
+    <nav class="archive-nav" aria-label="日別ダイジェスト上部ナビゲーション"><div class="archive-nav-group archive-direction-nav"><a class="archive-link archive-prev-link" href="2026-12-24.html">← 前のダイジェスト</a></div><div class="archive-nav-group archive-global-nav"><a class="archive-link" href="index.html">過去のダイジェスト</a><a class="archive-link" href="../index.html">最新のダイジェスト</a></div></nav>
+  </header>
+  <div class="todays-brief">
+    <div class="brief-box">
+      <h2>本日の要点</h2>
+      <div class="brief-section">
+      <h3 class="brief-section-title">概況</h3>
+      <p class="brief-status-line">Brief対象14件｜重要度「高」8件｜本日確認4件｜今週確認7件</p>
+      <p class="brief-overview">Brief対象の記事のうち、本日中に適用性または初動要否を確認する記事が4件あります。</p>
+    </div><div class="brief-section">
+      <h3 class="brief-section-title">重要・優先事項</h3>
+      <ul class="brief-priority-list"><li class="brief-priority-item"><p class="brief-priority-summary">PaperCutは、インターネットに公開されたNG/MF印刷管理ソフトウェアの複数のゼロデイ脆弱性が、AIを活用した多段階攻撃によって積極的に悪用されていると警告しました。</p><p class="brief-priority-impact">PaperCut NG/MF製品を利用し、インターネットに公開している場合に適用性評価の対象となります。</p></li><li class="brief-priority-item"><p class="brief-priority-summary">CISAはQuantum CatDVの2件のゼロデイ脆弱性に対する緊急修正を命令しました。これらの脆弱性を悪用されると、攻撃者に管理者アカウントを作成され、アプリケーションへアクセスされるおそれがあります。</p><p class="brief-priority-impact">Quantum CatDVを利用している場合に限り、適用性確認の対象となります。金融機関における当該製品の利用有無は記事から確認できません。</p></li></ul>
+    </div><div class="brief-section">
+      <h3 class="brief-section-title">確認事項</h3>
+      <ul class="brief-list"><li>インターネット公開されたPaperCut NG/MFサーバーの利用有無・バージョン・外部露出を確認する</li><li>Quantum CatDVの利用有無と対象バージョン・外部露出を確認する</li></ul>
+    </div>
+    </div>
+  </div>
+  <section class="important-items">
+    <h2>優先確認</h2>
+    <p class="important-items-note">重要度が高い、または確認目安が本日確認の記事です。</p>
+    <div class="important-items-list">
+      <article class="priority-item">
+        <h3 class="article-heading"><span class="article-index">1.</span><span class="article-title-stack"><a class="priority-title-link" href="#article-1" lang="en">PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers</a></span></h3>
+        <p class="priority-item-meta">重要度 高 ・ 確認目安 本日確認</p>
+        <p class="important-item-reason">重要度は、インターネット公開される広範な業務製品の未パッチの脆弱性と活発な悪用により適用性評価の優先度が高いため「高」です。確認目安は、進行中の積極的な悪用とゼロデイ攻撃に対する時間的根拠があるため「本日確認」です。</p>
+        <a class="priority-item-link" href="#article-1">本文を見る</a>
+      </article>
+      <article class="priority-item">
+        <h3 class="article-heading"><span class="article-index">2.</span><span class="article-title-stack"><a class="priority-title-link" href="#article-2" lang="en">CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days</a></span></h3>
+        <p class="priority-item-meta">重要度 高 ・ 確認目安 本日確認</p>
+        <p class="important-item-reason">重要度は、管理者を不正作成可能なゼロデイ脆弱性で適用性評価の優先度が高いため「高」です。確認目安は、CISAから緊急修正の命令が出されている時間的根拠があるため「本日確認」です。</p>
+        <a class="priority-item-link" href="#article-2">本文を見る</a>
+      </article>
+      <article class="priority-item">
+        <h3 class="article-heading"><span class="article-index">3.</span><span class="article-title-stack"><a class="priority-title-link" href="#article-3" lang="ja">注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (更新)</a></span></h3>
+        <p class="priority-item-meta">重要度 高 ・ 確認目安 本日確認</p>
+        <p class="important-item-reason">重要度は、CVSS9.3を含む重大な脆弱性を含み、CMS基盤等の用途で広く利用される製品の欠陥で適用性評価の優先度が高いため「高」です。確認目安は、CISA KEVへ直近3日以内に新規追加されたCVEが含まれており時間的根拠があるため「本日確認」です。</p>
+        <a class="priority-item-link" href="#article-3">本文を見る</a>
+      </article>
+      <article class="priority-item">
+        <h3 class="article-heading"><span class="article-index">4.</span><span class="article-title-stack"><a class="priority-title-link" href="#article-4" lang="en">Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server</a></span></h3>
+        <p class="priority-item-meta">重要度 高 ・ 確認目安 本日確認</p>
+        <p class="important-item-reason">重要度は、広く利用されるOSのコア機能における未修正の深刻な欠陥で適用性評価の優先度が高いため「高」です。確認目安は、未修正の脆弱性に関する公式警告が公開され初動要否の確認が必要なため「本日確認」です。</p>
+        <a class="priority-item-link" href="#article-4">本文を見る</a>
+      </article>
+      <article class="priority-item">
+        <h3 class="article-heading"><span class="article-index">5.</span><span class="article-title-stack"><a class="priority-title-link" href="#article-5" lang="en">Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals</a></span></h3>
+        <p class="priority-item-meta">重要度 高 ・ 確認目安 今週確認</p>
+        <p class="important-item-reason">重要度は、多数の公共・決済ポータルを標的とした大規模なカードスキミング攻撃でサプライチェーンおよび決済関連の脅威として適用性評価の優先度が高いため「高」です。確認目安は、進行中のキャンペーンであるが即時対応を要する具体的期限や直近のKEV新規追加などの時間的根拠がないため「今週確認」です。</p>
+        <a class="priority-item-link" href="#article-5">本文を見る</a>
+      </article>
+      <article class="priority-item">
+        <h3 class="article-heading"><span class="article-index">6.</span><span class="article-title-stack"><a class="priority-title-link" href="#article-6" lang="en">Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw</a></span></h3>
+        <p class="priority-item-meta">重要度 高 ・ 確認目安 今週確認</p>
+        <p class="important-item-reason">重要度は、CVSS 10.0を含む複数の重大な脆弱性が実悪用されている製品の欠陥であり、適用性評価の優先度が高いため「高」です。確認目安は、直近のKEV新規追加には含まれないものの実悪用が報告されているため「今週確認」です。</p>
+        <a class="priority-item-link" href="#article-6">本文を見る</a>
+      </article>
+      <article class="priority-item">
+        <h3 class="article-heading"><span class="article-index">7.</span><span class="article-title-stack"><a class="priority-title-link" href="#article-7" lang="en">Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files</a></span></h3>
+        <p class="priority-item-meta">重要度 高 ・ 確認目安 今週確認</p>
+        <p class="important-item-reason">重要度は、CVSSスコア9.1を含む重大な脆弱性であり広範な影響が懸念される製品の欠陥であるため「高」です。確認目安は、CISA KEVへの追加や実悪用が報告されているものの直近3暦日以内の新規追加には該当せず、通常のプロセスに基づく確認が妥当なため「今週確認」です。</p>
+        <a class="priority-item-link" href="#article-7">本文を見る</a>
+      </article>
+      <article class="priority-item">
+        <h3 class="article-heading"><span class="article-index">12.</span><span class="article-title-stack"><a class="priority-title-link" href="#article-12" lang="ja">国際関係,証券監督者国際機構（IOSCO）による「耐量子計算機暗号への移行に関する声明」について公表しました。</a></span></h3>
+        <p class="priority-item-meta">重要度 高 ・ 確認目安 参考</p>
+        <p class="important-item-reason">重要度は、金融分野の規制や監督方針に直接関係する国際機関の重要な声明であり、中長期的な検討の優先度が高いため「高」です。確認目安は、具体的な対応期限や短期的な対応指示が示されたものではなく、知識更新や中長期検討が中心となるため「参考」です。</p>
+        <a class="priority-item-link" href="#article-12">本文を見る</a>
+      </article>
+    </div>
+  </section>
+  <section class="dashboard">
+    <div class="dashboard-head">
+      <h2>本日のダッシュボード</h2>
+      <p class="dashboard-count"><span>掲載</span><strong>14</strong>件</p>
+    </div>
+    <div class="dashboard-axes">
+      <div class="dashboard-axis">
+        <h3>重要度</h3>
+        <ul class="dashboard-axis-list"><li class="dashboard-axis-item is-accent"><span>高</span><strong>8</strong></li><li class="dashboard-axis-item"><span>中</span><strong>4</strong></li><li class="dashboard-axis-item"><span>低</span><strong>2</strong></li></ul>
+      </div>
+      <div class="dashboard-axis">
+        <h3>確認目安</h3>
+        <ul class="dashboard-axis-list"><li class="dashboard-axis-item is-accent"><span>本日確認</span><strong>4</strong></li><li class="dashboard-axis-item"><span>今週確認</span><strong>7</strong></li><li class="dashboard-axis-item"><span>参考</span><strong>3</strong></li></ul>
+      </div>
+    </div>
+    <div class="dashboard-categories">
+      <h3>主なカテゴリ</h3>
+      <ul class="dashboard-category-list"><li class="dashboard-category-item"><span>脆弱性・パッチ</span><strong>7</strong></li><li class="dashboard-category-item"><span>攻撃・脅威動向</span><strong>1</strong></li><li class="dashboard-category-item"><span>インシデント</span><strong>1</strong></li><li class="dashboard-category-item"><span>規制・ガバナンス</span><strong>1</strong></li><li class="dashboard-category-item"><span>AI・新技術リスク</span><strong>2</strong></li><li class="dashboard-category-item"><span>その他</span><strong>2</strong></li></ul>
+    </div>
+  </section>
+  <section class="article-list-header">
+    <h2>本日の情報</h2>
+    <p class="article-list-note">確認目安、重要度、元の収集順で表示しています。</p>
+  </section>
+  <div class="cards">
+    <article class="card" id="article-1">
+      <h2 class="article-heading"><span class="article-index">1.</span><span class="article-title-stack"><a class="article-title-link" href="https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html" target="_blank" rel="noopener noreferrer" lang="en">PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers</a></span></h2>
+      <p class="article-meta">The Hacker News ・ 12/25 01:02</p>
+      <p class="article-assessment"><span class="assessment-item is-accent">重要度 高</span> ・ <span class="assessment-item is-accent">確認目安 本日確認</span></p>
+      <div class="ai-analysis">
+        <section class="article-section">
+          <h3>概要</h3>
+          <p>PaperCutは、インターネットに公開されたNG/MF印刷管理ソフトウェアの複数のゼロデイ脆弱性が、AIを活用した多段階攻撃によって積極的に悪用されていると警告しました。</p>
+        </section>
+        <section class="article-section">
+          <h3>金融機関との関連</h3>
+          <p>PaperCut NG/MF製品を利用し、インターネットに公開している場合に適用性評価の対象となります。</p>
+        </section>
+        <section class="article-section">
+          <h3>確認すべきこと</h3>
+          <ul class="action-list"><li>インターネット公開されたPaperCut NG/MFサーバーの利用有無・バージョン・外部露出を確認する</li><li>ベンダー一次情報の公開状況やパッチ・緩和策の有無を確認する</li><li>サーバーログ等において不審な活動や侵害兆候の有無を確認する</li></ul>
+        </section>
+      </div>
+      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
+      <a class="article-source-link" href="https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html" target="_blank" rel="noopener noreferrer">元記事を読む</a>
+      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">ゼロデイ</span><span class="article-tag">悪用確認済み</span><span class="article-tag">パッチ</span><span class="article-tag">AI</span></div>
+    </article>
+
+    <article class="card" id="article-2">
+      <h2 class="article-heading"><span class="article-index">2.</span><span class="article-title-stack"><a class="article-title-link" href="https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/" target="_blank" rel="noopener noreferrer" lang="en">CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days</a></span></h2>
+      <p class="article-meta">SecurityWeek ・ 12/24 21:34</p>
+      <p class="article-assessment"><span class="assessment-item is-accent">重要度 高</span> ・ <span class="assessment-item is-accent">確認目安 本日確認</span></p>
+      <div class="ai-analysis">
+        <section class="article-section">
+          <h3>概要</h3>
+          <p>CISAはQuantum CatDVの2件のゼロデイ脆弱性に対する緊急修正を命令しました。これらの脆弱性を悪用されると、攻撃者に管理者アカウントを作成され、アプリケーションへアクセスされるおそれがあります。</p>
+        </section>
+        <section class="article-section">
+          <h3>金融機関との関連</h3>
+          <p>Quantum CatDVを利用している場合に限り、適用性確認の対象となります。金融機関における当該製品の利用有無は記事から確認できません。</p>
+        </section>
+        <section class="article-section">
+          <h3>確認すべきこと</h3>
+          <ul class="action-list"><li>Quantum CatDVの利用有無と対象バージョン・外部露出を確認する</li><li>ベンダー一次情報と修正版・パッチの提供状況を確認する</li></ul>
+        </section>
+      </div>
+      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
+      <a class="article-source-link" href="https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/" target="_blank" rel="noopener noreferrer">元記事を読む</a>
+      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">KEV</span><span class="article-tag">ゼロデイ</span><span class="article-tag">悪用確認済み</span><span class="article-tag">パッチ</span></div>
+    </article>
+
+    <article class="card" id="article-3">
+      <h2 class="article-heading"><span class="article-index">3.</span><span class="article-title-stack"><a class="article-title-link" href="https://www.jpcert.or.jp/at/2026/at260042.html" target="_blank" rel="noopener noreferrer" lang="ja">注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (更新)</a></span></h2>
+      <p class="article-meta">JPCERT/CC ・ 12/24 16:40</p>
+      <p class="article-assessment"><span class="assessment-item is-accent">重要度 高</span> ・ <span class="assessment-item is-accent">確認目安 本日確認</span></p>
+      <div class="ai-analysis">
+        <section class="article-section">
+          <h3>概要</h3>
+          <p>CISAは2026年12月23日、実悪用が確認されたとしてMovable Typeの脆弱性（CVE-2026-144980）をKEVカタログへ追加しました。JPCERT/CCからもMovable Typeにおける複数の脆弱性に関する注意喚起が公開されています。</p>
+        </section>
+        <section class="vulnerability-facts">
+        <h3 class="vulnerability-facts-title">脆弱性情報（4件）</h3>
+        <ul class="vulnerability-list"><li class="vulnerability-item"><a class="vulnerability-cve-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-139968" target="_blank" rel="noopener noreferrer">CVE-2026-139968</a><span class="vulnerability-cvss">CVSS 9.3 / Critical（v4.0・他機関）</span></li><li class="vulnerability-item"><a class="vulnerability-cve-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-144980" target="_blank" rel="noopener noreferrer">CVE-2026-144980</a><span class="vulnerability-cvss">CVSS 8.7 / High（v4.0・他機関）</span><span class="kev-badge">CISA KEV掲載</span></li><li class="vulnerability-item"><a class="vulnerability-cve-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-150519" target="_blank" rel="noopener noreferrer">CVE-2026-150519</a><span class="vulnerability-cvss">CVSS 6.9 / Medium（v4.0・他機関）</span></li><li class="vulnerability-item"><a class="vulnerability-cve-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-154040" target="_blank" rel="noopener noreferrer">CVE-2026-154040</a><span class="vulnerability-cvss">CVSS 6.9 / Medium（v4.0・他機関）</span></li></ul>
+      </section>
+        <section class="article-section">
+          <h3>金融機関との関連</h3>
+          <p>Movable Typeをウェブ基盤やオウンドメディア等で利用している場合に限り、適用性確認の対象になります。</p>
+        </section>
+        <section class="article-section">
+          <h3>確認すべきこと</h3>
+          <ul class="action-list"><li>Movable Typeの利用有無と対象バージョン・構成を棚卸しする</li><li>ベンダー一次情報と修正版・パッチの適用状況を確認する</li><li>悪用や不正アクセスの有無を関連ログから確認する</li></ul>
+        </section>
+      </div>
+      <p class="article-attribution">Monomi DigestによるAI要約・分析です。要約・分析には正確性の限界があります。</p>
+      <a class="article-source-link" href="https://www.jpcert.or.jp/at/2026/at260042.html" target="_blank" rel="noopener noreferrer">元記事を読む</a>
+      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">CVE</span><span class="article-tag">KEV</span><span class="article-tag">悪用確認済み</span><span class="article-tag">パッチ</span></div>
+    </article>
+
+    <article class="card" id="article-4">
+      <h2 class="article-heading"><span class="article-index">4.</span><span class="article-title-stack"><a class="article-title-link" href="https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html" target="_blank" rel="noopener noreferrer" lang="en">Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server</a></span></h2>
+      <p class="article-meta">The Hacker News ・ 12/24 15:32</p>
+      <p class="article-assessment"><span class="assessment-item is-accent">重要度 高</span> ・ <span class="assessment-item is-accent">確認目安 本日確認</span></p>
+      <div class="ai-analysis">
+        <section class="article-section">
+          <h3>概要</h3>
+          <p>Microsoftは、Windows 11およびWindows Serverにおいて、SMB署名を回避する未修正の欠陥が存在すると警告しました。攻撃者はAES-GMACアルゴリズムで署名されたセッションを傍受し、アカウントなしでセッション通信を偽造してファイルを操作可能です。</p>
+        </section>
+        <section class="article-section">
+          <h3>金融機関との関連</h3>
+          <p>Windows 11およびWindows Serverを組織内で利用している場合、ファイル共有トラフィックに関わる共通基盤として適用性確認の対象になります。</p>
+        </section>
+        <section class="article-section">
+          <h3>確認すべきこと</h3>
+          <ul class="action-list"><li>該当するWindows 11およびWindows Serverの利用有無と外部露出・稼働状況を確認する</li><li>Microsoftからの一次情報やセキュリティアドバイザリ、回避策の公開状況を確認する</li></ul>
+        </section>
+      </div>
+      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
+      <a class="article-source-link" href="https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html" target="_blank" rel="noopener noreferrer">元記事を読む</a>
+      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">パッチ</span><span class="article-tag">認証</span></div>
+    </article>
+
+    <article class="card" id="article-5">
+      <h2 class="article-heading"><span class="article-index">5.</span><span class="article-title-stack"><a class="article-title-link" href="https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html" target="_blank" rel="noopener noreferrer" lang="en">Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals</a></span></h2>
+      <p class="article-meta">The Hacker News ・ 12/24 23:09</p>
+      <p class="article-assessment"><span class="assessment-item is-accent">重要度 高</span> ・ <span class="assessment-item">確認目安 <strong>今週確認</strong></span></p>
+      <div class="ai-analysis">
+        <section class="article-section">
+          <h3>概要</h3>
+          <p>税務や社会保障などのポータルサイトを含む8カ国300以上の決済ページを標的として、カードスキミングローダーが設置される広範な攻撃キャンペーンが確認されました。</p>
+        </section>
+        <section class="article-section">
+          <h3>金融機関との関連</h3>
+          <p>オンライン決済機能や外部の支払いポータルを運用している場合に関係しますが、金融機関固有の決済基盤に対する直接的な被害や侵害の有無は記事から確認できません。</p>
+        </section>
+        <section class="article-section">
+          <h3>確認すべきこと</h3>
+          <ul class="action-list"><li>自社が運営または外部委託している決済ページや関連ポータルにおける不正なスクリプトの有無を確認する</li><li>ベンダーやプラットフォーム事業者からの脅威情報およびセキュリティ勧告を確認する</li></ul>
+        </section>
+      </div>
+      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
+      <a class="article-source-link" href="https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html" target="_blank" rel="noopener noreferrer">元記事を読む</a>
+      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">インシデント</span><span class="article-tag">サプライチェーン</span></div>
+    </article>
+
+    <article class="card" id="article-6">
+      <h2 class="article-heading"><span class="article-index">6.</span><span class="article-title-stack"><a class="article-title-link" href="https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html" target="_blank" rel="noopener noreferrer" lang="en">Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw</a></span></h2>
+      <p class="article-meta">The Hacker News ・ 12/24 18:24</p>
+      <p class="article-assessment"><span class="assessment-item is-accent">重要度 高</span> ・ <span class="assessment-item">確認目安 <strong>今週確認</strong></span></p>
+      <div class="ai-analysis">
+        <section class="article-section">
+          <h3>概要</h3>
+          <p>欧州のサイバーセキュリティ機関は、Trellix HXアプライアンスに影響を与える3つの重大な脆弱性が現在活発に悪用されていると警告しました。この中にはCVSSスコア10.0のコマンド実行欠陥や、ホストヘッダーインジェクションによる認証バイパス（CVE-2026-107101、CVSS 9.2）が含まれています。</p>
+        </section>
+        <section class="article-section">
+          <h3>金融機関との関連</h3>
+          <p>Trellix HX製品を利用している場合に限り、適用性確認の対象となります。金融機関における具体的な利用有無は記事から確認できません。</p>
+        </section>
+        <section class="article-section">
+          <h3>確認すべきこと</h3>
+          <ul class="action-list"><li>Trellix HXアプライアンスの利用有無と影響バージョン・外部露出を確認する</li><li>ベンダー一次情報と修正版・パッチ・緩和策の提供状況を確認する</li></ul>
+        </section>
+      </div>
+      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
+      <a class="article-source-link" href="https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html" target="_blank" rel="noopener noreferrer">元記事を読む</a>
+      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">CVE</span><span class="article-tag">悪用確認済み</span><span class="article-tag">認証</span><span class="article-tag">パッチ</span></div>
+    </article>
+
+    <article class="card" id="article-7">
+      <h2 class="article-heading"><span class="article-index">7.</span><span class="article-title-stack"><a class="article-title-link" href="https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html" target="_blank" rel="noopener noreferrer" lang="en">Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files</a></span></h2>
+      <p class="article-meta">The Hacker News ・ 12/24 14:48</p>
+      <p class="article-assessment"><span class="assessment-item is-accent">重要度 高</span> ・ <span class="assessment-item">確認目安 <strong>今週確認</strong></span></p>
+      <div class="ai-analysis">
+        <section class="article-section">
+          <h3>概要</h3>
+          <p>米CISAは、Quantum CatDV Serverなどに影響する脆弱性を含む複数の脆弱性について、実悪用が確認されたとしてKnown Exploited Vulnerabilitiesカタログへ追加しました。本件では認証不備などの欠陥により管理者アカウントの作成やファイル書き込みが可能になるおそれがあります。</p>
+        </section>
+        <section class="article-section">
+          <h3>金融機関との関連</h3>
+          <p>Quantum CatDV Server製品を自社環境や関連システムで利用している場合に限り、適用性確認の対象になります。</p>
+        </section>
+        <section class="article-section">
+          <h3>確認すべきこと</h3>
+          <ul class="action-list"><li>Quantum CatDV Serverおよび影響を受ける製品の保有・稼働・バージョン状況を確認する</li><li>ベンダー一次情報および修正版・パッチの提供状況を確認する</li></ul>
+        </section>
+      </div>
+      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
+      <a class="article-source-link" href="https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html" target="_blank" rel="noopener noreferrer">元記事を読む</a>
+      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">CVE</span><span class="article-tag">KEV</span><span class="article-tag">ゼロデイ</span><span class="article-tag">悪用確認済み</span><span class="article-tag">認証</span></div>
+    </article>
+
+    <article class="card" id="article-8">
+      <h2 class="article-heading"><span class="article-index">8.</span><span class="article-title-stack"><a class="article-title-link" href="https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/" target="_blank" rel="noopener noreferrer" lang="en">Three Movable Type Vulnerabilities Exploited in Attacks</a></span></h2>
+      <p class="article-meta">SecurityWeek ・ 12/24 21:25</p>
+      <p class="article-assessment"><span class="assessment-item">重要度 <strong>中</strong></span> ・ <span class="assessment-item">確認目安 <strong>今週確認</strong></span></p>
+      <div class="ai-analysis">
+        <section class="article-section">
+          <h3>概要</h3>
+          <p>Movable TypeにOSコマンド実行や機微情報の取得を許す3つの脆弱性が存在し、攻撃での悪用が確認されています。</p>
+        </section>
+        <section class="article-section">
+          <h3>金融機関との関連</h3>
+          <p>金融機関における当該CMSの利用有無により影響が変わるため、利用している場合に限り適用性確認の対象となります。</p>
+        </section>
+        <section class="article-section">
+          <h3>確認すべきこと</h3>
+          <ul class="action-list"><li>Movable Typeの利用有無と対象バージョンの稼働状況を確認する</li><li>ベンダー一次情報と修正版・パッチの適用状況を確認する</li></ul>
+        </section>
+      </div>
+      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
+      <a class="article-source-link" href="https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/" target="_blank" rel="noopener noreferrer">元記事を読む</a>
+      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">悪用確認済み</span><span class="article-tag">パッチ</span></div>
+    </article>
+
+    <article class="card" id="article-9">
+      <h2 class="article-heading"><span class="article-index">9.</span><span class="article-title-stack"><a class="article-title-link" href="https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/" target="_blank" rel="noopener noreferrer" lang="en">ScyllaDB Cloud Breach Exposes Customer Data and Source Code</a></span></h2>
+      <p class="article-meta">SecurityWeek ・ 12/24 21:19</p>
+      <p class="article-assessment"><span class="assessment-item">重要度 <strong>中</strong></span> ・ <span class="assessment-item">確認目安 <strong>今週確認</strong></span></p>
+      <div class="ai-analysis">
+        <section class="article-section">
+          <h3>概要</h3>
+          <p>脅威アクターがゼロデイ脆弱性を悪用してScyllaDBの開発、CI/CD、および本番環境へアクセスし、顧客データとソースコードが露出しました。</p>
+        </section>
+        <section class="article-section">
+          <h3>金融機関との関連</h3>
+          <p>ScyllaDB Cloudを利用している場合に限り、影響や関連するデータ露出の有無を確認する対象となります。</p>
+        </section>
+        <section class="article-section">
+          <h3>確認すべきこと</h3>
+          <ul class="action-list"><li>ScyllaDB Cloudの利用有無と影響範囲を確認する</li><li>提供者からの公式情報およびセキュリティ通知を確認する</li></ul>
+        </section>
+      </div>
+      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
+      <a class="article-source-link" href="https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/" target="_blank" rel="noopener noreferrer">元記事を読む</a>
+      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">ゼロデイ</span><span class="article-tag">インシデント</span><span class="article-tag">情報漏えい</span><span class="article-tag">クラウド</span><span class="article-tag">SaaS</span></div>
+    </article>
+
+    <article class="card" id="article-10">
+      <h2 class="article-heading"><span class="article-index">10.</span><span class="article-title-stack"><a class="article-title-link" href="https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html" target="_blank" rel="noopener noreferrer" lang="en">Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure</a></span></h2>
+      <p class="article-meta">The Hacker News ・ 12/24 18:24</p>
+      <p class="article-assessment"><span class="assessment-item">重要度 <strong>中</strong></span> ・ <span class="assessment-item">確認目安 <strong>今週確認</strong></span></p>
+      <div class="ai-analysis">
+        <section class="article-section">
+          <h3>概要</h3>
+          <p>JFrogの調査により、Hugging Face上の40件を超える組織的なリポジトリが悪用され、悪意あるpickleペイロードや細工されたモデルファイルなどを用いてAIモデルインフラへの攻撃がテストされていたことが明らかになりました。</p>
+        </section>
+        <section class="article-section">
+          <h3>金融機関との関連</h3>
+          <p>AIモデルインフラやHugging Face等の外部AIプラットフォームを利用している場合に限り、関連する外部モデルやリポジトリの利用リスク評価の対象になります。</p>
+        </section>
+        <section class="article-section">
+          <h3>確認すべきこと</h3>
+          <ul class="action-list"><li>AIインフラや外部プラットフォームで利用しているモデルおよびリポジトリの利用有無を棚卸しする</li><li>外部から取得したモデルファイルやコンポーネントに関するセキュリティリスクの評価基準を確認する</li></ul>
+        </section>
+      </div>
+      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
+      <a class="article-source-link" href="https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html" target="_blank" rel="noopener noreferrer">元記事を読む</a>
+      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">AI</span><span class="article-tag">サプライチェーン</span></div>
+    </article>
+
+    <article class="card" id="article-11">
+      <h2 class="article-heading"><span class="article-index">11.</span><span class="article-title-stack"><a class="article-title-link" href="https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/" target="_blank" rel="noopener noreferrer" lang="en">Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner</a></span></h2>
+      <p class="article-meta">SecurityWeek ・ 12/24 15:29</p>
+      <p class="article-assessment"><span class="assessment-item">重要度 <strong>中</strong></span> ・ <span class="assessment-item">確認目安 <strong>今週確認</strong></span></p>
+      <div class="ai-analysis">
+        <section class="article-section">
+          <h3>概要</h3>
+          <p>オープンソースのメンテナーは、10月以降にAnthropicのOSSスキャナーから送信された8万5000件超のレポートのうち、約4分の1にあたる2万1000件の修正を行いました。</p>
+        </section>
+        <section class="article-section">
+          <h3>金融機関との関連</h3>
+          <p>金融機関におけるオープンソースソフトウェアや外部コンポーネントの利用状況によっては、依存関係の管理や脆弱性修正の動向として確認の対象になります。</p>
+        </section>
+        <section class="article-section">
+          <h3>確認すべきこと</h3>
+          <ul class="action-list"><li>自社システムで利用しているオープンソースコンポーネントや外部依存関係の棚卸し状況を確認する</li><li>利用中のオープンソースプロジェクトにおけるパッチ適用状況やベンダーからの更新情報を確認する</li></ul>
+        </section>
+      </div>
+      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
+      <a class="article-source-link" href="https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/" target="_blank" rel="noopener noreferrer">元記事を読む</a>
+      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">AI</span><span class="article-tag">サプライチェーン</span><span class="article-tag">パッチ</span></div>
+    </article>
+
+    <article class="card" id="article-12">
+      <h2 class="article-heading"><span class="article-index">12.</span><span class="article-title-stack"><a class="article-title-link" href="https://www.fsa.go.jp/inter/ios/20261224/20261224.html" target="_blank" rel="noopener noreferrer" lang="ja">国際関係,証券監督者国際機構（IOSCO）による「耐量子計算機暗号への移行に関する声明」について公表しました。</a></span></h2>
+      <p class="article-meta">金融庁 ・ 12/24 13:30</p>
+      <p class="article-assessment"><span class="assessment-item is-accent">重要度 高</span> ・ <span class="assessment-item">確認目安 <strong>参考</strong></span></p>
+      <div class="ai-analysis">
+        <section class="article-section">
+          <h3>概要</h3>
+          <p>金融庁は、証券監督者国際機構（IOSCO）が公表した「耐量子計算機暗号への移行に関する声明」について情報提供を行いました。</p>
+        </section>
+        <section class="article-section">
+          <h3>金融機関との関連</h3>
+          <p>証券分野を中心に、将来的な暗号技術の移行やセキュリティ対策の見直しに関連する国際的な動向として影響します。</p>
+        </section>
+        <section class="article-section">
+          <h3>確認すべきこと</h3>
+          <ul class="action-list"><li>IOSCOの声明内容を確認し、耐量子計算機暗号への移行に向けた動向を把握する</li></ul>
+        </section>
+      </div>
+      <p class="article-attribution">金融庁ウェブサイトをもとにMonomi Digestが加工。利用日: 2026-12-25</p>
+      <a class="article-source-link" href="https://www.fsa.go.jp/inter/ios/20261224/20261224.html" target="_blank" rel="noopener noreferrer">元記事を読む</a>
+      <div class="article-tags"><span class="article-tags-label">関連タグ</span><span class="article-tag">規制</span><span class="article-tag">ガイドライン</span></div>
+    </article>
+
+    <article class="card" id="article-13">
+      <h2 class="article-heading"><span class="article-index">13.</span><span class="article-title-stack"><a class="article-title-link" href="https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html" target="_blank" rel="noopener noreferrer" lang="en">ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories</a></span></h2>
+      <p class="article-meta">The Hacker News ・ 12/24 23:06</p>
+      <p class="article-assessment"><span class="assessment-item">重要度 <strong>低</strong></span> ・ <span class="assessment-item">確認目安 <strong>参考</strong></span></p>
+      <div class="ai-analysis">
+        <section class="article-section">
+          <h3>概要</h3>
+          <p>オーストラリアの政府系ウェブサイトの停止、ニュースルームの機密情報提供ラインの乗っ取り疑惑、悪意あるAIモデルリポジトリ、大規模なボットネットなど複数の異なるセキュリティに関する話題や事例が報じられています。</p>
+        </section>
+        <section class="article-section">
+          <h3>金融機関との関連</h3>
+          <p>金融機関への直接的な関係や具体的な影響範囲は記事から確認できません。</p>
+        </section>
+      </div>
+      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
+      <a class="article-source-link" href="https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html" target="_blank" rel="noopener noreferrer">元記事を読む</a>
+    </article>
+
+    <article class="card" id="article-14">
+      <h2 class="article-heading"><span class="article-index">14.</span><span class="article-title-stack"><a class="article-title-link" href="https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/" target="_blank" rel="noopener noreferrer" lang="en">Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal</a></span></h2>
+      <p class="article-meta">SecurityWeek ・ 12/24 17:59</p>
+      <p class="article-assessment"><span class="assessment-item">重要度 <strong>低</strong></span> ・ <span class="assessment-item">確認目安 <strong>参考</strong></span></p>
+      <div class="ai-analysis">
+        <section class="article-section">
+          <h3>概要</h3>
+          <p>パロアルトネットワークスがTerra Securityを約5億ドルで買収すると報じられました。この買収により、TerraのAIを活用したペネトレーションテストおよびレッドチーミング機能がCortexプラットフォームに統合されます。</p>
+        </section>
+        <section class="article-section">
+          <h3>金融機関との関連</h3>
+          <p>金融機関への直接的な関係は確認できず、セキュリティベンダーの製品戦略や市場動向に関する参考情報にとどまります。</p>
+        </section>
+      </div>
+      <p class="article-attribution">Monomi Digestが公式RSSの概要をもとに生成したAI分析です。詳細と正確性は元記事で確認してください。原文の転載・代替を目的とするものではありません。</p>
+      <a class="article-source-link" href="https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/" target="_blank" rel="noopener noreferrer">元記事を読む</a>
+    </article></div>
+  <div class="sources">
+    <details>
+      <summary>収集元 (13ソース)</summary>
+      <ul><li>金融庁</li><li>JPCERT/CC</li><li>IPA</li><li>NIST</li><li>Microsoft Security</li><li>Mandiant</li><li>Google TAG</li><li>NCSC</li><li>Krebs on Security</li><li>The Hacker News</li><li>Cisco Talos</li><li>CISA KEV</li><li>SecurityWeek</li></ul>
+    </details>
+  </div>
+  <nav class="archive-nav archive-bottom-nav" aria-label="日別ダイジェスト下部ナビゲーション"><div class="archive-nav-group archive-direction-nav"><a class="archive-link archive-prev-link" href="2026-12-24.html">← 前のダイジェスト</a></div><div class="archive-nav-group archive-global-nav"><a class="archive-link" href="index.html">過去のダイジェスト</a><a class="archive-link" href="../index.html">最新のダイジェスト</a></div></nav>
+  <footer class="site-footer">
+    <p class="analytics-notice">本サイトは閲覧状況の把握にCloudflare Web Analyticsを利用しています。Cloudflareは、CookieやlocalStorageを使用せず、個々の訪問者を追跡しないと説明しています。ページビュー、参照元、国、デバイス種別等を集計し、解析用スクリプトをstatic.cloudflareinsights.comから読み込み、計測データをcloudflareinsights.comへ送信します。</p>
+  </footer>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "61817bf1677944c191c8933b207fdc7d"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

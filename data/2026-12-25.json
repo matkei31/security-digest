@@ -1,0 +1,906 @@
+{
+  "schema_version": 2,
+  "digest_date": "2026-12-25",
+  "generated_at": "2026-12-25T11:39:27.497949+09:00",
+  "generator": {
+    "application": "security-digest",
+    "model": "gemini-2.5-flash",
+    "article_prompt_version": "article-analysis-v8",
+    "brief_prompt_version": "today-brief-extractive-v2"
+  },
+  "run": {
+    "status": "success",
+    "overwrite_policy": "replace",
+    "total_items": 14,
+    "ai_attempted_count": 14,
+    "ai_success_count": 14,
+    "ai_fallback_count": 0,
+    "ai_failed_count": 0,
+    "ai_not_attempted_count": 0,
+    "policy_excluded_count": 0,
+    "ai_eligible_count": 14
+  },
+  "counts": {
+    "importance": {
+      "高": 8,
+      "中": 4,
+      "低": 2,
+      "未判定": 0
+    },
+    "urgency": {
+      "本日確認": 4,
+      "今週確認": 7,
+      "参考": 3,
+      "未判定": 0
+    },
+    "category": {
+      "脆弱性・パッチ": 7,
+      "攻撃・脅威動向": 1,
+      "インシデント": 1,
+      "規制・ガバナンス": 1,
+      "クラウド・サプライチェーン": 0,
+      "AI・新技術リスク": 2,
+      "その他": 2,
+      "未判定": 0
+    }
+  },
+  "brief": {
+    "status": "success",
+    "model": "deterministic-extractive",
+    "prompt_version": "today-brief-extractive-v2",
+    "overview": "Brief対象14件｜重要度「高」8件｜本日確認4件｜今週確認7件\nBrief対象の記事のうち、本日中に適用性または初動要否を確認する記事が4件あります。",
+    "important_highlights": [
+      "PaperCutは、インターネットに公開されたNG/MF印刷管理ソフトウェアの複数のゼロデイ脆弱性が、AIを活用した多段階攻撃によって積極的に悪用されていると警告しました。",
+      "CISAはQuantum CatDVの2件のゼロデイ脆弱性に対する緊急修正を命令しました。これらの脆弱性を悪用されると、攻撃者に管理者アカウントを作成され、アプリケーションへアクセスされるおそれがあります。",
+      "CISAは2026年12月23日、実悪用が確認されたとしてMovable Typeの脆弱性（CVE-2026-144980）をKEVカタログへ追加しました。JPCERT/CCからもMovable Typeにおける複数の脆弱性に関する注意喚起が公開されています。"
+    ],
+    "discussion_points": [
+      "PaperCutは、インターネットに公開されたNG/MF印刷管理ソフトウェアの複数のゼロデイ脆弱性が、AIを活用した多段階攻撃によって積極的に悪用されていると警告しました。\nPaperCut NG/MF製品を利用し、インターネットに公開している場合に適用性評価の対象となります。",
+      "CISAはQuantum CatDVの2件のゼロデイ脆弱性に対する緊急修正を命令しました。これらの脆弱性を悪用されると、攻撃者に管理者アカウントを作成され、アプリケーションへアクセスされるおそれがあります。\nQuantum CatDVを利用している場合に限り、適用性確認の対象となります。金融機関における当該製品の利用有無は記事から確認できません。"
+    ],
+    "check_items": [
+      "インターネット公開されたPaperCut NG/MFサーバーの利用有無・バージョン・外部露出を確認する",
+      "Quantum CatDVの利用有無と対象バージョン・外部露出を確認する"
+    ],
+    "error_type": null
+  },
+  "items": [
+    {
+      "id": "sha256:d99f24c7d7d13030b48c91392be88056b0d1d0b5c18955c7d220c7d536bd6306",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "canonical_url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "published_at": "2026-12-25T01:02:30+09:00",
+      "fetched_at": "2026-12-25T11:35:37.312647+09:00",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "raw_title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "raw_excerpt": null,
+      "content_hash": "sha256:96723e60a5d2c28528e949b50cd3dc258984e50f6aa922253d771b5283fc41d9",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-25T11:35:38.899690+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "製品の複数の未パッチの脆弱性およびその活発な悪用・ゼロデイ攻撃に関する警告が主題であるため。",
+        "tags": [
+          "ゼロデイ",
+          "悪用確認済み",
+          "パッチ",
+          "AI"
+        ],
+        "importance": "高",
+        "urgency": "本日確認",
+        "summary": "PaperCutは、インターネットに公開されたNG/MF印刷管理ソフトウェアの複数のゼロデイ脆弱性が、AIを活用した多段階攻撃によって積極的に悪用されていると警告しました。",
+        "financial_impact": "PaperCut NG/MF製品を利用し、インターネットに公開している場合に適用性評価の対象となります。",
+        "recommended_actions": [
+          "インターネット公開されたPaperCut NG/MFサーバーの利用有無・バージョン・外部露出を確認する",
+          "ベンダー一次情報の公開状況やパッチ・緩和策の有無を確認する",
+          "サーバーログ等において不審な活動や侵害兆候の有無を確認する"
+        ],
+        "reason": "重要度は、インターネット公開される広範な業務製品の未パッチの脆弱性と活発な悪用により適用性評価の優先度が高いため「高」です。確認目安は、進行中の積極的な悪用とゼロデイ攻撃に対する時間的根拠があるため「本日確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:355e25057fd518ae5f96e14cec366ca5554952e9f13c9c905b19785f8d26451a",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "published_at": "2026-12-24T23:09:37+09:00",
+      "fetched_at": "2026-12-25T11:35:37.312647+09:00",
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "raw_title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "raw_excerpt": null,
+      "content_hash": "sha256:0165205b6e92d699b88d7295cd307a343c2dd86f1d15ec881ebe18ae142affe3",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-25T11:35:55.508424+09:00",
+        "category": "攻撃・脅威動向",
+        "category_version": "v1",
+        "category_reason": "複数の決済ページを標的とした大規模なカードスキミングキャンペーンの手法や動向が主題であるため。",
+        "tags": [
+          "インシデント",
+          "サプライチェーン"
+        ],
+        "importance": "高",
+        "urgency": "今週確認",
+        "summary": "税務や社会保障などのポータルサイトを含む8カ国300以上の決済ページを標的として、カードスキミングローダーが設置される広範な攻撃キャンペーンが確認されました。",
+        "financial_impact": "オンライン決済機能や外部の支払いポータルを運用している場合に関係しますが、金融機関固有の決済基盤に対する直接的な被害や侵害の有無は記事から確認できません。",
+        "recommended_actions": [
+          "自社が運営または外部委託している決済ページや関連ポータルにおける不正なスクリプトの有無を確認する",
+          "ベンダーやプラットフォーム事業者からの脅威情報およびセキュリティ勧告を確認する"
+        ],
+        "reason": "重要度は、多数の公共・決済ポータルを標的とした大規模なカードスキミング攻撃でサプライチェーンおよび決済関連の脅威として適用性評価の優先度が高いため「高」です。確認目安は、進行中のキャンペーンであるが即時対応を要する具体的期限や直近のKEV新規追加などの時間的根拠がないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:08ed2dd594a42345258aff3e3a8ed1fec76a7f465705d05a02e6cc2f66f178a8",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "canonical_url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "published_at": "2026-12-24T23:06:20+09:00",
+      "fetched_at": "2026-12-25T11:35:37.312647+09:00",
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "raw_title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "raw_excerpt": null,
+      "content_hash": "sha256:1253dcf3dc5c5eff486e8a7c95daec5d91a3052d7edb80c1b9efe683f7ed9aa7",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-25T11:36:11.810697+09:00",
+        "category": "その他",
+        "category_version": "v1",
+        "category_reason": "複数の異なるセキュリティ上の話題や脅威動向をまとめた週次まとめ・概況記事であるため。",
+        "tags": [],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "オーストラリアの政府系ウェブサイトの停止、ニュースルームの機密情報提供ラインの乗っ取り疑惑、悪意あるAIモデルリポジトリ、大規模なボットネットなど複数の異なるセキュリティに関する話題や事例が報じられています。",
+        "financial_impact": "金融機関への直接的な関係や具体的な影響範囲は記事から確認できません。",
+        "recommended_actions": [],
+        "reason": "重要度は、個別の具体的な対策対象や脆弱性が乏しく、一般的な状況把握や参考情報の域を出ないため「低」です。確認目安は、短期的な対応期限や即時アクションを要する新しい事実や脆弱性の記載がないため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:06498c5f43186a01bb8844a9f2dde11720801d986470b887d6dd6afb72b98b48",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+      "canonical_url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+      "published_at": "2026-12-24T21:34:14+09:00",
+      "fetched_at": "2026-12-25T11:35:37.312647+09:00",
+      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+      "raw_title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+      "raw_excerpt": null,
+      "content_hash": "sha256:9ee11d5365a43b0455e323f9ef62cd514fa0c028e7c560fa2ff2a6decbc54f41",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-25T11:36:28.050272+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "CISAが特定の製品におけるゼロデイ脆弱性の修正を命令した内容が主題であるため。",
+        "tags": [
+          "KEV",
+          "ゼロデイ",
+          "悪用確認済み",
+          "パッチ"
+        ],
+        "importance": "高",
+        "urgency": "本日確認",
+        "summary": "CISAはQuantum CatDVの2件のゼロデイ脆弱性に対する緊急修正を命令しました。これらの脆弱性を悪用されると、攻撃者に管理者アカウントを作成され、アプリケーションへアクセスされるおそれがあります。",
+        "financial_impact": "Quantum CatDVを利用している場合に限り、適用性確認の対象となります。金融機関における当該製品の利用有無は記事から確認できません。",
+        "recommended_actions": [
+          "Quantum CatDVの利用有無と対象バージョン・外部露出を確認する",
+          "ベンダー一次情報と修正版・パッチの提供状況を確認する"
+        ],
+        "reason": "重要度は、管理者を不正作成可能なゼロデイ脆弱性で適用性評価の優先度が高いため「高」です。確認目安は、CISAから緊急修正の命令が出されている時間的根拠があるため「本日確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:8b3267b39a54f637824b12a4f735d4ac788c77adeee7f9bc1a0acbf1cd5d2a83",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+      "canonical_url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+      "published_at": "2026-12-24T21:25:47+09:00",
+      "fetched_at": "2026-12-25T11:35:37.312647+09:00",
+      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+      "raw_title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+      "raw_excerpt": null,
+      "content_hash": "sha256:0c85b605185918f91168e01a9e884e8d9ed1e9813699e0befd529ac8d5820be3",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-25T11:36:44.347535+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "Movable Type製品における複数の脆弱性と実際の悪用が主題であるため。",
+        "tags": [
+          "悪用確認済み",
+          "パッチ"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "Movable TypeにOSコマンド実行や機微情報の取得を許す3つの脆弱性が存在し、攻撃での悪用が確認されています。",
+        "financial_impact": "金融機関における当該CMSの利用有無により影響が変わるため、利用している場合に限り適用性確認の対象となります。",
+        "recommended_actions": [
+          "Movable Typeの利用有無と対象バージョンの稼働状況を確認する",
+          "ベンダー一次情報と修正版・パッチの適用状況を確認する"
+        ],
+        "reason": "重要度は、対象製品の利用範囲が限定的であり影響が依存するため「中」です。確認目安は、悪用が確認されているものの直近のKEV新規追加には含まれず即時対応の時間的根拠が乏しいため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:9e617e06c644f87c25256af2e11c79952e4fdba6b842d1e8074f0562c4179f9a",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+      "canonical_url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+      "published_at": "2026-12-24T21:19:04+09:00",
+      "fetched_at": "2026-12-25T11:35:37.312647+09:00",
+      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "raw_title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "raw_excerpt": null,
+      "content_hash": "sha256:72278db586912ee581142fa0d70e0845ffd794d2ad9753c7dc16dbd310d53f12",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-25T11:37:00.711744+09:00",
+        "category": "インシデント",
+        "category_version": "v1",
+        "category_reason": "ゼロデイ脆弱性を悪用した実際の侵害とデータ露出が主題であるためインシデントに分類します。",
+        "tags": [
+          "ゼロデイ",
+          "インシデント",
+          "情報漏えい",
+          "クラウド",
+          "SaaS"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "脅威アクターがゼロデイ脆弱性を悪用してScyllaDBの開発、CI/CD、および本番環境へアクセスし、顧客データとソースコードが露出しました。",
+        "financial_impact": "ScyllaDB Cloudを利用している場合に限り、影響や関連するデータ露出の有無を確認する対象となります。",
+        "recommended_actions": [
+          "ScyllaDB Cloudの利用有無と影響範囲を確認する",
+          "提供者からの公式情報およびセキュリティ通知を確認する"
+        ],
+        "reason": "重要度は、特定のクラウドサービスプロバイダにおける侵害事象であり、適用範囲が限定的であるため「中」です。確認目安は、実際の侵害事例であるが即時対応を要する追加の期限や適用根拠が記事から確認できないため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:512773064f91325065acc40b250154451eaf91d8f8735cedea90553d9fd7d9b0",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "canonical_url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "published_at": "2026-12-24T18:24:19+09:00",
+      "fetched_at": "2026-12-25T11:35:37.312647+09:00",
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "raw_title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "raw_excerpt": null,
+      "content_hash": "sha256:31da3699d8bda31ef1c630fc0972184cc5b230c86605330853f79d4099f12521",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-25T11:37:17.370234+09:00",
+        "category": "AI・新技術リスク",
+        "category_version": "v1",
+        "category_reason": "AIモデルインフラストラクチャを標的とした攻撃キャンペーンや悪用リポジトリが主題であるため。",
+        "tags": [
+          "AI",
+          "サプライチェーン"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "JFrogの調査により、Hugging Face上の40件を超える組織的なリポジトリが悪用され、悪意あるpickleペイロードや細工されたモデルファイルなどを用いてAIモデルインフラへの攻撃がテストされていたことが明らかになりました。",
+        "financial_impact": "AIモデルインフラやHugging Face等の外部AIプラットフォームを利用している場合に限り、関連する外部モデルやリポジトリの利用リスク評価の対象になります。",
+        "recommended_actions": [
+          "AIインフラや外部プラットフォームで利用しているモデルおよびリポジトリの利用有無を棚卸しする",
+          "外部から取得したモデルファイルやコンポーネントに関するセキュリティリスクの評価基準を確認する"
+        ],
+        "reason": "重要度は、AIインフラストラクチャを狙った攻撃キャンペーンに関するものであり適用性の評価価値はあるものの金融機関との直接的関係が限定的なため「中」です。確認目安は、具体的な実悪用による即時対応期限の記載はないものの通常の評価プロセスへ載せるべき情報であるため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:ce0a01345b9eb5a20a05eb29b748ca46cde937c8481ff8979724d34db9a57d5f",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "canonical_url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "published_at": "2026-12-24T18:24:16+09:00",
+      "fetched_at": "2026-12-25T11:35:37.312647+09:00",
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "raw_title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "raw_excerpt": null,
+      "content_hash": "sha256:bc24b174129f24c26d622820a39dc10b94adf68c3dfaab13db1d6cfb85e468f3",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-25T11:37:33.972162+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "Trellix HX製品群における複数の重大な脆弱性と実悪用が主題であるため。",
+        "tags": [
+          "CVE",
+          "悪用確認済み",
+          "認証",
+          "パッチ"
+        ],
+        "importance": "高",
+        "urgency": "今週確認",
+        "summary": "欧州のサイバーセキュリティ機関は、Trellix HXアプライアンスに影響を与える3つの重大な脆弱性が現在活発に悪用されていると警告しました。この中にはCVSSスコア10.0のコマンド実行欠陥や、ホストヘッダーインジェクションによる認証バイパス（CVE-2026-107101、CVSS 9.2）が含まれています。",
+        "financial_impact": "Trellix HX製品を利用している場合に限り、適用性確認の対象となります。金融機関における具体的な利用有無は記事から確認できません。",
+        "recommended_actions": [
+          "Trellix HXアプライアンスの利用有無と影響バージョン・外部露出を確認する",
+          "ベンダー一次情報と修正版・パッチ・緩和策の提供状況を確認する"
+        ],
+        "reason": "重要度は、CVSS 10.0を含む複数の重大な脆弱性が実悪用されている製品の欠陥であり、適用性評価の優先度が高いため「高」です。確認目安は、直近のKEV新規追加には含まれないものの実悪用が報告されているため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:57a0989869bbdcd4055868a40aab33ce720a4cd83f04772e8d4baaa15f48acc7",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+      "canonical_url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+      "published_at": "2026-12-24T17:59:53+09:00",
+      "fetched_at": "2026-12-25T11:35:37.312647+09:00",
+      "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+      "raw_title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+      "raw_excerpt": null,
+      "content_hash": "sha256:665317b562765bfb541fcfef0a97dfaf4774f8fe0163790d362006067eb62818",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-25T11:37:50.235030+09:00",
+        "category": "その他",
+        "category_version": "v1",
+        "category_reason": "サイバーセキュリティ企業の企業買収に関する報道であり、特定の脆弱性、インシデント、脅威動向、規制、クラウド・サプライチェーン、AIの悪用・直接的リスクのいずれにも該当しないため。",
+        "tags": [],
+        "importance": "低",
+        "urgency": "参考",
+        "summary": "パロアルトネットワークスがTerra Securityを約5億ドルで買収すると報じられました。この買収により、TerraのAIを活用したペネトレーションテストおよびレッドチーミング機能がCortexプラットフォームに統合されます。",
+        "financial_impact": "金融機関への直接的な関係は確認できず、セキュリティベンダーの製品戦略や市場動向に関する参考情報にとどまります。",
+        "recommended_actions": [],
+        "reason": "重要度は、一般的な企業の買収報道であり固有のトリアージ根拠に乏しいため「低」です。確認目安は、短期的な対応期限やアクションがなく知識更新が中心となるため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:1fcad30fa6f8001aa066e279243f0225971fa4d00c04f567819576b888a7dc70",
+      "source_id": "jpcert_cc",
+      "source_name": "JPCERT/CC",
+      "source_type": "CERT・注意喚起",
+      "source_tier": "Tier 1",
+      "collection_method": "rss",
+      "language": "ja",
+      "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
+      "canonical_url": "https://www.jpcert.or.jp/at/2026/at260042.html",
+      "published_at": "2026-12-24T16:40:00+09:00",
+      "fetched_at": "2026-12-25T11:35:37.312647+09:00",
+      "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (更新)",
+      "raw_title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (更新)",
+      "raw_excerpt": null,
+      "content_hash": "sha256:9685988dc5282f5b349088a55305cdbe664fa48bf5572878a5ceaabb264cb22c",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "feed_summary",
+        "effective_mode": "feed_summary",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-25T11:38:06.569445+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "Movable Type製品における複数のCVE脆弱性およびパッチ適用に関する注意喚起が主題であるためです。",
+        "tags": [
+          "CVE",
+          "KEV",
+          "悪用確認済み",
+          "パッチ"
+        ],
+        "importance": "高",
+        "urgency": "本日確認",
+        "summary": "CISAは2026年12月23日、実悪用が確認されたとしてMovable Typeの脆弱性（CVE-2026-144980）をKEVカタログへ追加しました。JPCERT/CCからもMovable Typeにおける複数の脆弱性に関する注意喚起が公開されています。",
+        "financial_impact": "Movable Typeをウェブ基盤やオウンドメディア等で利用している場合に限り、適用性確認の対象になります。",
+        "recommended_actions": [
+          "Movable Typeの利用有無と対象バージョン・構成を棚卸しする",
+          "ベンダー一次情報と修正版・パッチの適用状況を確認する",
+          "悪用や不正アクセスの有無を関連ログから確認する"
+        ],
+        "reason": "重要度は、CVSS9.3を含む重大な脆弱性を含み、CMS基盤等の用途で広く利用される製品の欠陥で適用性評価の優先度が高いため「高」です。確認目安は、CISA KEVへ直近3日以内に新規追加されたCVEが含まれており時間的根拠があるため「本日確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": [
+          {
+            "cve_id": "CVE-2026-139968",
+            "nvd": {
+              "status": "found",
+              "retrieval": "live",
+              "fetched_at": "2026-12-25T02:35:37Z",
+              "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+              "vuln_status": "Deferred",
+              "published_at": "2026-12-23T06:18:08Z",
+              "last_modified_at": "2026-12-23T18:19:16Z",
+              "cvss": {
+                "version": "4.0",
+                "base_score": 9.3,
+                "base_severity": "CRITICAL",
+                "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                "source": "vultures@jpcert.or.jp",
+                "type": "Secondary"
+              }
+            },
+            "kev": {
+              "status": "not_listed",
+              "retrieval": "live",
+              "fetched_at": "2026-12-25T02:35:37Z",
+              "date_added": null
+            }
+          },
+          {
+            "cve_id": "CVE-2026-144980",
+            "nvd": {
+              "status": "found",
+              "retrieval": "live",
+              "fetched_at": "2026-12-25T02:35:37Z",
+              "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+              "vuln_status": "Analyzed",
+              "published_at": "2026-12-23T06:18:08Z",
+              "last_modified_at": "2026-12-24T05:18:59Z",
+              "cvss": {
+                "version": "4.0",
+                "base_score": 8.7,
+                "base_severity": "HIGH",
+                "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                "source": "vultures@jpcert.or.jp",
+                "type": "Secondary"
+              }
+            },
+            "kev": {
+              "status": "listed",
+              "retrieval": "live",
+              "fetched_at": "2026-12-25T02:35:37Z",
+              "date_added": "2026-12-23"
+            }
+          },
+          {
+            "cve_id": "CVE-2026-150519",
+            "nvd": {
+              "status": "found",
+              "retrieval": "live",
+              "fetched_at": "2026-12-25T02:35:37Z",
+              "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150519",
+              "vuln_status": "Deferred",
+              "published_at": "2026-12-23T06:18:15Z",
+              "last_modified_at": "2026-12-23T18:19:18Z",
+              "cvss": {
+                "version": "4.0",
+                "base_score": 6.9,
+                "base_severity": "MEDIUM",
+                "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                "source": "vultures@jpcert.or.jp",
+                "type": "Secondary"
+              }
+            },
+            "kev": {
+              "status": "not_listed",
+              "retrieval": "live",
+              "fetched_at": "2026-12-25T02:35:37Z",
+              "date_added": null
+            }
+          },
+          {
+            "cve_id": "CVE-2026-154040",
+            "nvd": {
+              "status": "found",
+              "retrieval": "live",
+              "fetched_at": "2026-12-25T02:35:37Z",
+              "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154040",
+              "vuln_status": "Deferred",
+              "published_at": "2026-12-23T06:18:15Z",
+              "last_modified_at": "2026-12-23T18:19:19Z",
+              "cvss": {
+                "version": "4.0",
+                "base_score": 6.9,
+                "base_severity": "MEDIUM",
+                "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                "source": "vultures@jpcert.or.jp",
+                "type": "Secondary"
+              }
+            },
+            "kev": {
+              "status": "not_listed",
+              "retrieval": "live",
+              "fetched_at": "2026-12-25T02:35:37Z",
+              "date_added": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "sha256:1d81e82624abee63893b676d1c4affce2779b5756880f793cbdc593370391c80",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "canonical_url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "published_at": "2026-12-24T15:32:03+09:00",
+      "fetched_at": "2026-12-25T11:35:37.312647+09:00",
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "raw_title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "raw_excerpt": null,
+      "content_hash": "sha256:b502d207ea89bb5bc30813a637b87a96af87b545c49c663a0894b02f99d432ef",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-25T11:38:22.969518+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "WindowsのSMB署名における未修正の脆弱性に関する警告が主題であるため。",
+        "tags": [
+          "パッチ",
+          "認証"
+        ],
+        "importance": "高",
+        "urgency": "本日確認",
+        "summary": "Microsoftは、Windows 11およびWindows Serverにおいて、SMB署名を回避する未修正の欠陥が存在すると警告しました。攻撃者はAES-GMACアルゴリズムで署名されたセッションを傍受し、アカウントなしでセッション通信を偽造してファイルを操作可能です。",
+        "financial_impact": "Windows 11およびWindows Serverを組織内で利用している場合、ファイル共有トラフィックに関わる共通基盤として適用性確認の対象になります。",
+        "recommended_actions": [
+          "該当するWindows 11およびWindows Serverの利用有無と外部露出・稼働状況を確認する",
+          "Microsoftからの一次情報やセキュリティアドバイザリ、回避策の公開状況を確認する"
+        ],
+        "reason": "重要度は、広く利用されるOSのコア機能における未修正の深刻な欠陥で適用性評価の優先度が高いため「高」です。確認目安は、未修正の脆弱性に関する公式警告が公開され初動要否の確認が必要なため「本日確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:6bdec2ca564572cbff77986757488b51807048fc57594eacb721719cf1c92b57",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+      "canonical_url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+      "published_at": "2026-12-24T15:29:15+09:00",
+      "fetched_at": "2026-12-25T11:35:37.312647+09:00",
+      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+      "raw_title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+      "raw_excerpt": null,
+      "content_hash": "sha256:45897bf4800bd774cd0a649f1c8f7c71c7eda753f498218342f174c2fe161fc8",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-25T11:38:39.631585+09:00",
+        "category": "AI・新技術リスク",
+        "category_version": "v1",
+        "category_reason": "AIツールであるAnthropicのOSSスキャナーが検出したオープンソースの脆弱性修正に関する動向が主題であるため。",
+        "tags": [
+          "AI",
+          "サプライチェーン",
+          "パッチ"
+        ],
+        "importance": "中",
+        "urgency": "今週確認",
+        "summary": "オープンソースのメンテナーは、10月以降にAnthropicのOSSスキャナーから送信された8万5000件超のレポートのうち、約4分の1にあたる2万1000件の修正を行いました。",
+        "financial_impact": "金融機関におけるオープンソースソフトウェアや外部コンポーネントの利用状況によっては、依存関係の管理や脆弱性修正の動向として確認の対象になります。",
+        "recommended_actions": [
+          "自社システムで利用しているオープンソースコンポーネントや外部依存関係の棚卸し状況を確認する",
+          "利用中のオープンソースプロジェクトにおけるパッチ適用状況やベンダーからの更新情報を確認する"
+        ],
+        "reason": "重要度は、多数のオープンソースの脆弱性修正に関する動向であり、金融機関におけるサプライチェーン全体の依存関係や適用性評価に関連するため「中」です。確認目安は、短期的な悪用や切迫した期限の記述はないものの、依存するオープンソースの状況を通常手順で確認するため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:345cdcb168dd43d053d430519ad95aa035df5fe5f4bf44af0a9e58d9c4702c31",
+      "source_id": "the_hacker_news",
+      "source_name": "The Hacker News",
+      "source_type": "報道・メディア",
+      "source_tier": "Tier 2",
+      "collection_method": "rss",
+      "language": "en",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "published_at": "2026-12-24T14:48:28+09:00",
+      "fetched_at": "2026-12-25T11:35:37.312647+09:00",
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "raw_title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "raw_excerpt": null,
+      "content_hash": "sha256:538f35d8c5768639f401a0e236949538d9e8a6ec6f471a09d72a0926b0d8a5c4",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "limited_feed_analysis",
+        "effective_mode": "limited_feed_analysis",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-25T11:38:56.122937+09:00",
+        "category": "脆弱性・パッチ",
+        "category_version": "v1",
+        "category_reason": "製品の脆弱性とCISA KEVカタログへの追加および悪用が主題であるため。",
+        "tags": [
+          "CVE",
+          "KEV",
+          "ゼロデイ",
+          "悪用確認済み",
+          "認証"
+        ],
+        "importance": "高",
+        "urgency": "今週確認",
+        "summary": "米CISAは、Quantum CatDV Serverなどに影響する脆弱性を含む複数の脆弱性について、実悪用が確認されたとしてKnown Exploited Vulnerabilitiesカタログへ追加しました。本件では認証不備などの欠陥により管理者アカウントの作成やファイル書き込みが可能になるおそれがあります。",
+        "financial_impact": "Quantum CatDV Server製品を自社環境や関連システムで利用している場合に限り、適用性確認の対象になります。",
+        "recommended_actions": [
+          "Quantum CatDV Serverおよび影響を受ける製品の保有・稼働・バージョン状況を確認する",
+          "ベンダー一次情報および修正版・パッチの提供状況を確認する"
+        ],
+        "reason": "重要度は、CVSSスコア9.1を含む重大な脆弱性であり広範な影響が懸念される製品の欠陥であるため「高」です。確認目安は、CISA KEVへの追加や実悪用が報告されているものの直近3暦日以内の新規追加には該当せず、通常のプロセスに基づく確認が妥当なため「今週確認」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    },
+    {
+      "id": "sha256:4acd266d57127ba111680991dc66c5e47b3353b92f21d2dfc21eb4a4daf429fd",
+      "source_id": "fsa",
+      "source_name": "金融庁",
+      "source_type": "規制・監督",
+      "source_tier": "Tier 1",
+      "collection_method": "rss",
+      "language": "ja",
+      "url": "https://www.fsa.go.jp/inter/ios/20261224/20261224.html",
+      "canonical_url": "https://www.fsa.go.jp/inter/ios/20261224/20261224.html",
+      "published_at": "2026-12-24T13:30:00+09:00",
+      "fetched_at": "2026-12-25T11:35:37.312647+09:00",
+      "title": "国際関係,証券監督者国際機構（IOSCO）による「耐量子計算機暗号への移行に関する声明」について公表しました。",
+      "raw_title": "国際関係,証券監督者国際機構（IOSCO）による「耐量子計算機暗号への移行に関する声明」について公表しました。",
+      "raw_excerpt": null,
+      "content_hash": "sha256:557c53d3882723bec8515025a80d9f8edc891c0fa0cb61fa73c4c42a9aabdd50",
+      "rule_flags": [],
+      "policy": {
+        "configured_mode": "structured_open",
+        "effective_mode": "structured_open",
+        "ai_eligible": true,
+        "downgrade_reason": null,
+        "attribution_url": null
+      },
+      "analysis": {
+        "status": "success",
+        "model": "gemini-2.5-flash",
+        "prompt_version": "article-analysis-v8",
+        "generated_at": "2026-12-25T11:39:12.497368+09:00",
+        "category": "規制・ガバナンス",
+        "category_version": "v1",
+        "category_reason": "証券監督者国際機構（IOSCO）による暗号移行に関する国際的な声明・方針の公表が主題であるため。",
+        "tags": [
+          "規制",
+          "ガイドライン"
+        ],
+        "importance": "高",
+        "urgency": "参考",
+        "summary": "金融庁は、証券監督者国際機構（IOSCO）が公表した「耐量子計算機暗号への移行に関する声明」について情報提供を行いました。",
+        "financial_impact": "証券分野を中心に、将来的な暗号技術の移行やセキュリティ対策の見直しに関連する国際的な動向として影響します。",
+        "recommended_actions": [
+          "IOSCOの声明内容を確認し、耐量子計算機暗号への移行に向けた動向を把握する"
+        ],
+        "reason": "重要度は、金融分野の規制や監督方針に直接関係する国際機関の重要な声明であり、中長期的な検討の優先度が高いため「高」です。確認目安は、具体的な対応期限や短期的な対応指示が示されたものではなく、知識更新や中長期検討が中心となるため「参考」です。",
+        "error_type": null,
+        "http_status": null
+      },
+      "facts": {
+        "cves": []
+      }
+    }
+  ]
+}
